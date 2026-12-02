@@ -6,9 +6,9 @@ tags: [ai-safety, pause, pacing, anthropic, openai, regulation, recursive-self-i
 newsletter: weekly
 ---
 
-# Anthropic and OpenAI slow down, and ask for laws to make everyone do it
+# Anthropic and OpenAI say they are slowing down; Anthropic asks for laws
 
-On 30 November 2026, the heads of both leading US labs published posts saying they had slowed their own frontier work, and asked governments to make limits binding on everyone. Anthropic has paused the general release of new frontier models and delayed pretraining its next model by at least six weeks. OpenAI proposed limits on how capable superintelligence can become.
+On 30 November 2026, the heads of both leading US labs published posts saying they had slowed their own frontier work, and called for limits; Anthropic asked governments to make them binding by law. Anthropic has paused the general release of new frontier models and delayed pretraining its next model by at least six weeks. OpenAI proposed limits on how capable superintelligence can become.
 
 > **Rufus's note (2026-12-01):**
 > [My reply to their posts](https://x.com/rufuspollock/status/2127719818262626364): "Decisions of AI pace and safety cannot rest with corporations. Where is the OpenAI support for regulation through democratic oversight and international cooperation? What bills are they lobbying for?"
