@@ -1,4 +1,6 @@
 ---
+newsletter_sent: 2026-11-25
+newsletter_url: https://wayintoai.com/weekly/2026-w48
 created: 2026-11-20
 original_date: 2026-11-18
 author: Koray Kavukcuoglu, Google DeepMind

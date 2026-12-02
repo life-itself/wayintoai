@@ -1,4 +1,6 @@
 ---
+newsletter_sent: 2026-11-25
+newsletter_url: https://wayintoai.com/weekly/2026-w48
 created: 2026-11-24
 original_date: 2026-11-23
 author: Nathan Wilmers, Maxim Massenkoff, Peter McCrory (Anthropic Economics)
