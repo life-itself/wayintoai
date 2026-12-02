@@ -1,6 +1,6 @@
 ---
-newsletter_sent: 2026-11-18
-newsletter_url: https://wayintoai.com/weekly/2026-w47
+newsletter_sent: 2026-11-25
+newsletter_url: https://wayintoai.com/weekly/2026-w48
 created: 2026-10-09
 tags: [moc, guide, ai-safety, ai-risk, loss-of-control, recursive-self-improvement, resignation, frontier-ai, warnings]
 ---
