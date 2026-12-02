@@ -52,6 +52,14 @@ https://www.youtube.com/shorts/rOWKmYk4_eQ
 
 The checks ran on an inert export, out of reach of any malicious code in the sources. What is still missing is a human-readable account: the statement says it looks forward to the mathematical community explaining "the new ideas in this proof". Terence Tao had called it an "(enormous) Lean-only proof". The Tao "strip mining" line in the X summary comes from his September comment on [[openai-navier-stokes-millennium-proof]], not from this claim.
 
+## James Maynard: "there are gems in this proof"
+
+Fields Medallist James Maynard (2022), one of the leading experts on prime numbers, discussed the proof on Numberphile ("No-one was close to solving The Riemann Hypothesis", 27 Nov 2026). His verdict is strong evidence that this is a real breakthrough, not only a machine-checked curiosity. As [excerpted on X](https://x.com/Fabien_Mikol/status/2126471601936113859):
+
+> There are gems in this proof of the Riemann hypothesis, notably a simpler and more concrete proof of the Weil conjectures than Pierre Deligne's; on that basis alone, this proof is already extraordinary.
+
+https://www.youtube.com/watch?v=FMJrEzK1wz4
+
 ## Why it matters
 
 The Riemann Hypothesis is perhaps the most famous open problem in mathematics. It is one of the Clay Millennium Prize Problems, and [[proofatlas]] ranks it #2. With the proof certified, it is the biggest result yet in the [[ai-and-mathematics]] run. It would also be the first flagship result credited to Claude and not OpenAI. Alpöge was already on that list: he disproved the Jacobian conjecture in July and was on the Navier–Stokes team that disputed OpenAI's priority. It also shows the shift Tao and the Fields Medallists warned about in [[tao-fields-medalists-ai-mathematics-declaration]]: complete machine proofs that no one, not even their human co-author, fully understands yet.

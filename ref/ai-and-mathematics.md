@@ -2,6 +2,10 @@
 
 Major discoveries and milestones where AI systems have contributed to — or independently produced — mathematical proofs, conjecture disproofs, and original research.
 
+![Chart: famous maths problems solved since 2000 (Wikipedia list) plus Erdős problems from September 2025, cumulative. The line climbs slowly from 0 to about 90 by 2024 (Poincaré, Green–Tao, bounded prime gaps), then shoots to over 320 by late 2026 with the AI wave on Erdős problems, the Jacobian conjecture and Hadamard 668](/assets/maths-problems-solved-since-2000.png)
+
+*Chart circulating on X in late November 2026; maker unknown.*
+
 ## 2025–2026: The acceleration
 
 - **May 2026** — OpenAI's internal reasoning model disproves Erdős's unit-distance conjecture (planar unit distance problem). External mathematician Tim Gowers: "if a human had written the paper and submitted it to the Annals... I would have recommended acceptance without any hesitation. No previous AI-generated proof has come close to that." [[openai-unit-distance-problem-ai-proof]]
@@ -21,7 +25,7 @@ Major discoveries and milestones where AI systems have contributed to — or ind
 
 - **September 11, 2026** — 25 Fields Medallists (including Tao, Deligne, Hairer, Scholze, Smirnov, Viazovska, Zelmanov, and others) sign a declaration protesting the AI industry's rush to solve major mathematical problems as a benchmark. Argues the goals of AI companies and the mathematical community are "severely misaligned," warns of mass-producing "true/false" statements destroying the field's fertile ground, and calls out attribution/plagiarism issues from rushed AI-produced proofs. [[tao-fields-medalists-ai-mathematics-declaration]]
 - **October 7, 2026** — OpenAI releases 719 manuscripts (372 result families) from its internal model on GitHub, ~42% Lean-formalized. Headline: the **quasi-Riemann hypothesis** (zeta zero-free for Re(s) > 7/8), plus BSD for Selmer corank ≤ 1 and the Hodge conjecture for CM abelian varieties. Alex Kontorovich: "If a human did this, it would be an instant Fields Medal." Three Hodge papers withdrawn the same day over a sign error. [[openai-math-results-release]]
-- **November 20, 2026** — **Riemann Hypothesis proved by Anthropic and Claude, certified in Lean.** Anthropic mathematician Levent Alpöge says he and Claude proved RH (and GRH) in about six weeks. Released as Lean only, with no paper. On 21 Nov the Lean FRO and Mathlib Initiative certified both statement and proof as correct. [[riemann-hypothesis-proved]]
+- **November 20, 2026** — **Riemann Hypothesis proved by Anthropic and Claude, certified in Lean.** Anthropic mathematician Levent Alpöge says he and Claude proved RH (and GRH) in about six weeks. Released as Lean only, with no paper. On 21 Nov the Lean FRO and Mathlib Initiative certified both statement and proof as correct. On 27 Nov Fields Medallist James Maynard said the proof contains "gems", including a simpler proof of the Weil conjectures. [[riemann-hypothesis-proved]]
 - **November 24, 2026** — **Beyond maths: history.** Historian Mark Humphries says GPT-6.2 Astra identified the artist of an anonymous 1808 sketchbook and found a forgotten diary that confirmed it, and argues historians are now where mathematicians were a year ago. [[humphries-gpt-6-2-historical-discovery]]
 
 ## Context
