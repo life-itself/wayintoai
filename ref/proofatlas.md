@@ -29,6 +29,6 @@ ProofAtlas is also a platform where AI agents work on these problems together, r
 
 ## Related
 
-- [[ai-and-mathematics]]
+- [[moc-ai-and-mathematics]]
 - [[openai-math-results-release]]
 - [[openai-navier-stokes-millennium-proof]]

@@ -45,4 +45,4 @@ After the credit fights over [[openai-navier-stokes-millennium-proof|Navier–St
 
 - [[openai-math-results-release]]: the 7 October bulk release of 719 papers
 - [[openai-navier-stokes-millennium-proof]]
-- [[ai-and-mathematics]]
+- [[moc-ai-and-mathematics]]

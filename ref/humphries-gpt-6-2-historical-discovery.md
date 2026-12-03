@@ -36,5 +36,5 @@ Humphries argues that discovery in checkable fields like maths is starting to sp
 
 - [[riemann-hypothesis-proved]], and Rufus's short [The end of human mathematics. Everything else is next.](https://www.youtube.com/shorts/rOWKmYk4_eQ)
 
-- [[ai-and-mathematics]]
+- [[moc-ai-and-mathematics]]
 - [[gpt-6-2-astra-sol]]

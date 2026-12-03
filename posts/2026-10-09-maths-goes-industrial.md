@@ -25,7 +25,7 @@ The same release also claims the full Birch–Swinnerton-Dyer formula for a larg
 
 ## The pace is the story
 
-I [said this in September](/posts/2026-09-10-the-pace-is-the-story) and it's even more true now. Look at the [last five months](/ref/ai-and-mathematics):
+I [said this in September](/posts/2026-09-10-the-pace-is-the-story) and it's even more true now. Look at the [last five months](/ref/moc-ai-and-mathematics):
 
 - **May:** an OpenAI model disproves Erdős's unit-distance conjecture. Tim Gowers says he would have recommended it for the Annals.
 - **July:** a cascade. Decades-old conjectures fall almost daily, many of them to ordinary people prompting public models.

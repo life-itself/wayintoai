@@ -57,14 +57,14 @@ He calls the paper perhaps beyond what a human could have come up with, but not 
 
 ## Why this matters
 
-Navier–Stokes is not another decades-old niche conjecture — it is a **flagship** unsolved problem, one of the six Millennium Problems still open. Doing it (if verified) in **88 hours** with a swarm of agents, using a model that **did not exist two weeks earlier**, is a step change from the [[ai-is-rewriting-mathematics|July–August run of results]] and OpenAI's own [[ai-and-mathematics|Astra 10-problem announcement]].
+Navier–Stokes is not another decades-old niche conjecture — it is a **flagship** unsolved problem, one of the six Millennium Problems still open. Doing it (if verified) in **88 hours** with a swarm of agents, using a model that **did not exist two weeks earlier**, is a step change from the [[ai-is-rewriting-mathematics|July–August run of results]] and OpenAI's own [[moc-ai-and-mathematics|Astra 10-problem announcement]].
 
 The dispute is now part of the story, not a footnote: the same episode raises (a) whether a lab can **scoop** an identified research route using superior compute and rumour, (b) whether **customer drafts in Codex** are safe from a vendor racing the same problem, and (c) whether **"solved by AI" corrodes the field** even when the answer is right.
 
 ## See also
 
 - [Post: This is definitely getting towards superintelligence](/posts/2026-09-10-the-pace-is-the-story) — the pace, not the proof, is the headline
-- [[ai-and-mathematics]] — running timeline of AI mathematical milestones (Navier–Stokes added)
+- [[moc-ai-and-mathematics]] — running timeline of AI mathematical milestones (Navier–Stokes added)
 - [[ai-is-rewriting-mathematics]] — Nofil's July–August timeline and the "mathematicians crashing out" reaction
 - [[openai-unit-distance-problem-ai-proof]] — May 2026 Erdős unit-distance disproof, the previous "first"
 

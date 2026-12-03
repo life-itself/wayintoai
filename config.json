@@ -3,7 +3,10 @@
   "image": "/assets/social-card.jpg",
   "showSidebar": false,
   "showEditLink": true,
-  "umami": {"websiteId": "cc030eb6-95b4-4012-85d4-9adcb871d4d8", "src": "https://umami.lifeitself.org/script.js"},
+  "umami": {
+    "websiteId": "cc030eb6-95b4-4012-85d4-9adcb871d4d8",
+    "src": "https://umami.lifeitself.org/script.js"
+  },
   "nav": {
     "logo": "assets/logo-160.png",
     "title": "Way Into AI",
@@ -63,5 +66,11 @@
     "/post-pipeline",
     "/sandbox"
   ],
-  "favicon": "/assets/favicon.png"
+  "favicon": "/assets/favicon.png",
+  "redirects": [
+    {
+      "from": "/ref/ai-and-mathematics",
+      "to": "/ref/moc-ai-and-mathematics"
+    }
+  ]
 }
