@@ -18,8 +18,8 @@ On 2 Dec 2026 the NSA told operators of US national security systems to "immedia
 
 - **NSA press release** (2 Dec 2026): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 - **Best explainer**: Filippo Valsorda, "What to make of the NSA advisory": https://words.filippo.io/nsa-advisory/
-- **Cloudflare CEO Matthew Prince**: https://x.com/eastdakota/status/2128329678633287903 and https://x.com/eastdakota/status/2128354776698192372
-- **Industry joint statement** (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle): https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+- **Cloudflare CEO Matthew Prince** (3 Dec 2026): https://x.com/eastdakota/status/2128329678633287903
+- **Industry joint statement** (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, SpaceX): https://x.com/Cloudflare/status/2128329287031800088 and https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
 - **Coverage**: [heise](https://www.heise.de/en/news/NSA-warns-of-AI-discoveries-Military-urged-to-switch-to-post-quantum-now-11547427.html), [Gizmodo](https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325), [CSO Online](https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html)
 
 ## What the NSA said
@@ -38,9 +38,13 @@ Valsorda, a leading cryptography engineer, reads between the lines:
 - The post-quantum standards ML-KEM and ML-DSA are "doing fine". Move to them "ASAP", e.g. hybrid X25519MLKEM768 for key exchange.
 - This is about a classical attack found by AI, not a quantum computer: the NSA treats quantum as a separate, existing concern.
 
-## Cloudflare's CEO: "a big deal"
+## Cloudflare's CEO: "Do not ignore this"
 
-Matthew Prince went further than the NSA. Per heise, he said Cloudflare had been briefed; he could not share details, but it was a big deal and the warning should not be underestimated. He added that the second warning was important enough to be handled strictly separately from the first.
+Matthew Prince, quoting the industry joint statement:
+
+> Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.
+
+"Post-AI" is the key phrase: the threat is AI, not quantum computers. The joint statement he quotes, from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle and SpaceX, says they "strongly support the guidance issued by the U.S. government" to move to post-quantum algorithms.
 
 ## Why interesting
 
@@ -51,7 +55,7 @@ If Valsorda is right, the encryption behind most HTTPS, SSH, Signal and WhatsApp
 ## Caveats
 
 - Nothing is publicly confirmed as broken. The "256-bit curves are weak" claim is Valsorda's inference.
-- The NSA page blocks automated fetching; quotes here are as reported by Valsorda, Gizmodo and CSO Online. Prince's words are heise's paraphrase of his posts.
+- The NSA page blocks automated fetching; NSA quotes here are as reported by Valsorda, Gizmodo and CSO Online.
 
 ## Related
 

@@ -16,7 +16,7 @@ In 2026 AI models went from helping with cryptography to discovering things in i
 | Date | Entry | What happened |
 | --- | --- | --- |
 | 16 Oct 2026 | [[anthropic-ecdsa-curve-origins\|Claude traces the NIST curve seeds]] | A 29-year mystery about where the P-256 curve constants came from, solved by a model in under half an hour. Not a break. |
-| 2 Dec 2026 | [[nsa-post-quantum-advisory\|NSA: move to post-quantum now]] | NSA cites "recent discoveries" disclosed by AI companies. Filippo Valsorda reads it as 256-bit elliptic curves likely broken or weakened; Cloudflare's CEO calls it a big deal. |
+| 2 Dec 2026 | [[nsa-post-quantum-advisory\|NSA: move to post-quantum now]] | NSA cites "recent discoveries" disclosed by AI companies. Filippo Valsorda reads it as 256-bit elliptic curves likely broken or weakened; Cloudflare's CEO: "Do not ignore this", and calls post-quantum "maybe more appropriately called post-AI". |
 
 ## Themes
 
