@@ -57,4 +57,4 @@ The two eSecurity Planet rows are secondary reports and I have not checked them 
 
 ---
 
-*Grows as more AI-enabled attacks are documented. Related: [[moc-ai-security-incidents]], [[moc-ai-risk-warnings]].*
+*Grows as more AI-enabled attacks are documented. Related: [[moc-ai-security-incidents]], [[moc-ai-risk-warnings]], [[moc-ai-and-cryptography]].*
