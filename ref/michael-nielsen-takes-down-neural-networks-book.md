@@ -3,6 +3,8 @@ created: 2026-12-02
 original_date: 2026-11-27
 author: Michael Nielsen
 tags: [ai-safety, change-of-heart, michael-nielsen, deep-learning, frontier-labs]
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # Michael Nielsen takes down his neural networks book
