@@ -14,7 +14,7 @@ message, sender, exact eligible audience and immediate timing. Editorial
 Run from `/Users/rgrp/src/life-itself/wayintoai` on the existing operator machine.
 The private profile is `~/.config/crm/newsletter-profiles/way-into-ai.json`.
 It uses the existing production audience and sender
-`Way Into AI <wayintoai@lifeitself.org>`. Credentials, audience details,
+`Way Into AI Weekly <wayintoai@lifeitself.org>` (the sender name carries the brand, so subjects stay unbranded). Credentials, audience details,
 authorization records and the issue ledger stay outside Git. The profile's
 authorization reference records the scope; it is not final send approval.
 
