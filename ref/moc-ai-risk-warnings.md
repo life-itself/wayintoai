@@ -59,6 +59,7 @@ The warnings have reached US politics: bills to ban superintelligence or require
 ## Related
 
 - [[moc-ai-change-of-heart]]: people newly worried since August 2026, and the labs slowing down
+- [[moc-ai-pause-movement]]: the groups organising to pause or stop AI
 
 - [[moc-ai-security-incidents]]
 - [[ai-risk-us-midterms]]
