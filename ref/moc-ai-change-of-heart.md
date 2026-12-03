@@ -1,6 +1,8 @@
 ---
 created: 2026-12-02
 tags: [moc, ai-safety, ai-risk, sentiment, change-of-heart, pause, frontier-ai]
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # The mood shifts: who is newly worried about AI

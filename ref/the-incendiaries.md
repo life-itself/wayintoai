@@ -2,6 +2,8 @@
 created: 2026-12-02
 tags: [fiction, thriller, ai-race, substack, ai-risk]
 featured: true
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # The Incendiaries

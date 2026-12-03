@@ -1,11 +1,11 @@
 ---
-newsletter_sent: 2026-11-25
-newsletter_url: https://wayintoai.com/weekly/2026-w48
 created: 2026-11-21
 author: Levent Alpöge
 tags: [ai, mathematics, riemann-hypothesis, claude, anthropic, lean, proofs, formal-verification]
 newsletter: standalone
 featured: true
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # Riemann Hypothesis proved by Anthropic and Claude, certified in Lean

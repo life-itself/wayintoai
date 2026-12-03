@@ -3,6 +3,8 @@ created: 2026-12-02
 original_date: 2026-11-26
 author: OpenRouter
 tags: [ai-economics, jevons-paradox, token-prices, ai-spend, openrouter, data]
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # OpenRouter: Jevons paradox is holding, but weakening

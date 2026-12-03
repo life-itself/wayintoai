@@ -5,6 +5,8 @@ order: 1
 date: 2026-10-16
 status: v1
 authors: [rufus-pollock]
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # Post-its and filing cabinets: how to organise shared work

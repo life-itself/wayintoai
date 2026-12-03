@@ -4,6 +4,8 @@ original_date: 2026-11-30
 author: Dario Amodei (Anthropic); Sam Altman and Greg Brockman (OpenAI)
 tags: [ai-safety, pause, pacing, anthropic, openai, regulation, recursive-self-improvement, dario-amodei, sam-altman]
 newsletter: weekly
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # Anthropic and OpenAI say they are slowing down; Anthropic asks for laws

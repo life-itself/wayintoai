@@ -2,6 +2,8 @@
 created: 2026-12-02
 original_date: 2026-11-23
 tags: [ai-safety, activism, hunger-strike, anthropic, protest, recursive-self-improvement, stop-ai]
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # Hunger strike outside Anthropic

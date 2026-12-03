@@ -3,6 +3,8 @@ created: 2026-12-02
 original_date: 2026-11-24
 author: Nate Silver
 tags: [ai-pace, change-of-heart, nate-silver, ai-coding, ai-risk]
+newsletter_sent: 2026-12-03
+newsletter_url: https://wayintoai.com/weekly/2026-w49
 ---
 
 # Nate Silver: "AI is moving way too fast"
