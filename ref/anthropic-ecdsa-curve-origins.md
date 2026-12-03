@@ -34,6 +34,8 @@ It is also a counterpoint to the maths story ([[openai-math-results-release]]): 
 
 ## Related
 
+- [[moc-ai-and-cryptography]]
+- [[nsa-post-quantum-advisory]]
 - [[moc-ai-security-incidents]]
 - [[openai-math-results-release]]
 - [[aisi-gpt-6-astra-supply-chain-attacks]]
