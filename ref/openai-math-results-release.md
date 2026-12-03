@@ -72,7 +72,7 @@ Early rumours put the release at 400 solved problems, which made Zhang think of 
 
 - Our take: [Maths is being industrialised, and it's making mathematicians dizzy](/posts/2026-10-09-maths-goes-industrial)
 
-- [[ai-and-mathematics]]
+- [[moc-ai-and-mathematics]]
 - [[openai-navier-stokes-millennium-proof]]: same internal model, September 2026
 - [[tao-fields-medalists-ai-mathematics-declaration]]
 - [[openai-unit-distance-problem-ai-proof]]

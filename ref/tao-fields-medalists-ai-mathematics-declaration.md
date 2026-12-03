@@ -23,4 +23,4 @@ A declaration signed by **25 Fields Medallists** (including Tao, Avila, Bhargava
 - Economist: [Top mathematicians are outraged by OpenAI's methods](https://www.economist.com/science-and-technology/2026/09/11/top-mathematicians-are-outraged-by-openais-methods) (Sep 11, 2026)
 - James Maynard interview: https://www.youtube.com/shorts/R9VQnNv5SoI
 - Related: [[openai-navier-stokes-millennium-proof]] — the Navier–Stokes result that triggered this
-- Related: [[ai-and-mathematics|AI and Mathematics]] — MOC
+- Related: [[moc-ai-and-mathematics|AI and Mathematics]] — MOC

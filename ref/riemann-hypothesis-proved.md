@@ -64,10 +64,10 @@ https://www.youtube.com/watch?v=FMJrEzK1wz4
 
 ## Why it matters
 
-The Riemann Hypothesis is perhaps the most famous open problem in mathematics. It is one of the Clay Millennium Prize Problems, and [[proofatlas]] ranks it #2. With the proof certified, it is the biggest result yet in the [[ai-and-mathematics]] run. It would also be the first flagship result credited to Claude and not OpenAI. Alpöge was already on that list: he disproved the Jacobian conjecture in July and was on the Navier–Stokes team that disputed OpenAI's priority. It also shows the shift Tao and the Fields Medallists warned about in [[tao-fields-medalists-ai-mathematics-declaration]]: complete machine proofs that no one, not even their human co-author, fully understands yet.
+The Riemann Hypothesis is perhaps the most famous open problem in mathematics. It is one of the Clay Millennium Prize Problems, and [[proofatlas]] ranks it #2. With the proof certified, it is the biggest result yet in the [[moc-ai-and-mathematics]] run. It would also be the first flagship result credited to Claude and not OpenAI. Alpöge was already on that list: he disproved the Jacobian conjecture in July and was on the Navier–Stokes team that disputed OpenAI's priority. It also shows the shift Tao and the Fields Medallists warned about in [[tao-fields-medalists-ai-mathematics-declaration]]: complete machine proofs that no one, not even their human co-author, fully understands yet.
 
 ## See also
 
-- [[ai-and-mathematics]]: map of AI maths milestones
+- [[moc-ai-and-mathematics]]: map of AI maths milestones
 - [[anthropic-formal-verification]]
 - [[ai-is-rewriting-mathematics]]
