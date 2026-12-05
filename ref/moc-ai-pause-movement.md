@@ -41,7 +41,7 @@ ControlAI asks for a ban rather than a pause, and works on lawmakers directly. I
 - Its Artificial Superintelligence Security Bill was introduced by Labour MP Alex Sobel as a Ten-Minute Rule Bill in September 2026, and more than 70 MPs and peers wrote to the Prime Minister asking him to back a ban ([TheNextWeb](https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill)).
 - It says it has briefed over 400 lawmakers in the US, UK, Canada and Germany, and that about half of the UK ones it briefs go on to back it. These are its own figures.
 
-Connor Leahy joined as US Director after closing his company Conjecture in 2026. The Guardian reports that ControlAI is funded by Jaan Tallinn. As founder Andrea Miotti puts it, "a national bill does not solve the international problem" ([TIME](https://time.com/article/2026/09/08/ban-superintelligence-ai-uk-us-lawmakers/)).
+Connor Leahy joined as US Director after closing his company Conjecture in 2026. The Guardian reports that ControlAI is funded by [[jaan-tallinn|Jaan Tallinn]], who led Anthropic's first funding round. As founder Andrea Miotti puts it, "a national bill does not solve the international problem" ([TIME](https://time.com/article/2026/09/08/ban-superintelligence-ai-uk-us-lawmakers/)).
 
 ## Direct action: StopAI and Stop the AI Race
 
@@ -76,6 +76,7 @@ The pause groups are one strand of a much broader pushback against the AI indust
 
 - [[moc-ai-risk-warnings]]: the insiders and experts calling to slow down
 - [[moc-ai-change-of-heart]]: people newly worried since August 2026
+- [[jaan-tallinn]]: led Anthropic's first round, now calling for a training moratorium
 - [[pauseai-london-march-nov-2026]]
 - [[anthropic-hunger-strike-nov-2026]]
 - [[garymarcus-pause-openai-now]]
