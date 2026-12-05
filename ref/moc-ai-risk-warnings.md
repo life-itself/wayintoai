@@ -28,6 +28,10 @@ Outsiders' warnings are easy to wave away as fear or ignorance. It's harder to w
 - **Jakub Pachocki** (Chief Scientist, OpenAI), September 2026: [[an-alien-mind-pachocki|"An Alien Mind"]]. "No lab has solved alignment and monitoring to a sufficient degree to continue responsibly scaling at maximum speed for much longer." It came out alongside OpenAI's own [[openai-research-acceleration-view-inside|evidence of research acceleration]].
 - **Sam Altman and Dario Amodei at the UN Security Council**, October 2026. Bengio reports both said "We need to slow down." His reply: "The actions taken by the CEOs of the big labs are not the actions of leaders who truly believe they have a choice."
 
+## The money behind the labs
+
+- **Jaan Tallinn** (led Anthropic's Series A; early DeepMind investor and board member), December 2026: [[jaan-tallinn]]. On the BBC he called for a moratorium on training new models: without government action, "I'd expect human extinction."
+
 ## People who left
 
 - **Daniel Kokotajlo** (ex-OpenAI governance researcher; left in 2024 and refused the non-disparagement agreement): lead author of [[ai-2027|AI 2027]] (April 2025). It is a month-by-month scenario in which labs automate AI research, superintelligence arrives by late 2027, and the race ending is human extinction. It is the most widely read concrete forecast of AI risk.
