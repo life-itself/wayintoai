@@ -19,3 +19,7 @@ Rich Sutton’s argument that AI progress ultimately comes from general methods 
 The Bitter Lesson observes a recurring pattern in AI: approaches built around human domain knowledge may help in the short term, but are eventually surpassed by simpler general methods that make effective use of growing computation.
 
 Sutton draws this lesson from chess, Go, speech recognition, and computer vision. The practical implication is to favor methods that continue to improve through search, learning, and scale rather than encoding our own understanding of a domain into a system.
+
+## Applied
+
+- [[bitter-lesson-agent-memory]]: the same lesson for agent memory. A raw event log plus agentic search beats hand-built memory systems (Dec 2026).
