@@ -6,7 +6,7 @@ tags: [ai, mathematics, computer-science, complexity-theory, algebraic-complexit
 
 # Claude proves VP ≠ VNP over every field
 
-A paper credited only to Claude proves that VP ≠ VNP over every field, the algebraic version of P ≠ NP posed by Leslie Valiant in 1979. Anthropic published it with a Lean proof on 23 November 2026. It does not settle P vs NP itself.
+A paper credited only to Claude proves that VP ≠ VNP over every field, the algebraic version of P ≠ NP posed by Leslie Valiant in 1979. Anthropic published it with a Lean proof on 23 November 2026, the same day OpenAI released its own proof. It does not settle P vs NP itself.
 
 ![First page of the paper "VP ≠ VNP over every field", by Claude, Anthropic](/assets/claude-vp-vnp-paper.png)
 
@@ -16,6 +16,7 @@ A paper credited only to Claude proves that VP ≠ VNP over every field, the alg
 
 - **Paper**: [paper.pdf](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf), *VP ≠ VNP over every field* (70 pages, full proof in the appendix)
 - **README and Lean proof**: [anthropics/formal-math/vp-vnp](https://github.com/anthropics/formal-math/tree/main/vp-vnp)
+- **OpenAI's proof**: *VP and VNP are different* (23 Nov), superseded by *Paths, trees and grids separate Valiant's hierarchy* (24 Nov), in [openai/math](https://github.com/openai/math)
 
 ## What it shows
 
@@ -29,4 +30,12 @@ Claude proves it does: any circuit for the permanent of an m × m matrix needs m
 
 The README says the result "was discovered by an internal research Claude model", and both paper and Lean proof "were written by AI models, and no human mathematician has checked the proof". `Statement.lean` states the results and imports only Mathlib; CI re-checks the proof with Comparator and the independent nanoda kernel.
 
-That caveat is stronger than for later releases: for the [[claude-invariant-subspace-problem|invariant subspace result]] nine days later, Anthropic researchers did read and confirm the argument. See [[moc-ai-and-mathematics]].
+## OpenAI got there the same day
+
+OpenAI also proved VP ≠ VNP. Its manuscript *VP and VNP are different* was released on 23 November 2026, the same day as Claude's, and OpenAI says the result was obtained on 6 November. A day later OpenAI added *Paths, trees and grids separate Valiant's hierarchy* and *Circuit lower bounds for Hamiltonian cycle and the permanent*, which it says subsume the first paper. The new witness is a "state sum" on an n × n grid that needs circuits of size n^Ω((log n)^(1/12)). The proofs are in Lean too ([history](https://github.com/openai/math/blob/main/history.md), [repo](https://github.com/openai/math)).
+
+This is the second time in a month the two labs landed the same major result within a day: the same happened with the Exponential Time Hypothesis ([[claude-eth-refuted]]).
+
+## How sure is it?
+
+Anthropic's "no human mathematician has checked the proof" is a weaker claim than for Claude's later release: for the [[claude-invariant-subspace-problem|invariant subspace result]] nine days later, Anthropic researchers did read and confirm the argument. See [[moc-ai-and-mathematics]].
