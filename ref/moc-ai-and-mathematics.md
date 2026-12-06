@@ -32,6 +32,7 @@ Major discoveries and milestones where AI systems have contributed to — or ind
 - **November 24, 2026** — **Beyond maths: history.** Historian Mark Humphries says GPT-6.2 Astra identified the artist of an anonymous 1808 sketchbook and found a forgotten diary that confirmed it, and argues historians are now where mathematicians were a year ago. [[humphries-gpt-6-2-historical-discovery]]
 - **November 30, 2026** — **Four lattice cryptography papers from Claude.** Quasi-polynomial quantum algorithms for module lattice problems, including Module-LWE, plus reductions that strengthen lattice hardness. Every main theorem is in Lean. "Galactic": not practical against ML-KEM or ML-DSA. [[claude-lattice-cryptography-papers]]
 - **December 2, 2026** — **Claude, alone, solves the invariant subspace problem on Hilbert space.** Anthropic publishes a paper and Lean proof of a bounded operator on ℓ² with no non-trivial closed invariant subspace, settling a famous open problem in functional analysis. The byline is just "Claude, Anthropic": an internal Claude model found the result and wrote the Lean proof, and Anthropic researchers checked it and helped with presentation. It follows other Claude-only results in the same repo: refuting the Exponential Time Hypothesis (Oct), VP ≠ VNP (Nov 23) and lattice cryptography (Nov 30). [[claude-invariant-subspace-problem]]
+- **December 4, 2026** — **"Riemann felt like the herald."** Fields Medallist Jacob Tsimerman tells NPR's *Machine Gods* that OpenAI's October results left him with no career to go back to, and that the Riemann proof meant "if they can do this, anything is possible". [[jacob-tsimerman-riemann-herald]]
 
 ## Context
 
@@ -49,5 +50,6 @@ These are not AI "solving math" in the sense of finding entirely new branches or
 - [[claude-eth-refuted]] — Oct 27, 2026: Claude refutes the Exponential Time Hypothesis
 - [[claude-vp-vnp]] — Nov 23, 2026: Claude proves VP ≠ VNP over every field
 - [[claude-lattice-cryptography-papers]] — Nov 30, 2026: four Claude lattice cryptography papers, Lean-checked
+- [[jacob-tsimerman-riemann-herald]] — Dec 4, 2026: Fields Medallist Jacob Tsimerman: "Riemann felt like the herald" of an unrecognizable world
 - [[proofatlas]] — LLM-ranked top 500 open maths problems, with status notes on AI resolution claims
 - [[agent-psychosis]] — the psychological dimension of human-AI interaction in expert domains
