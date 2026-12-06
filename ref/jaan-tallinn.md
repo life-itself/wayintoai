@@ -1,6 +1,6 @@
 ---
 created: 2026-12-05
-original_date: 2026-12-05  # date of the X post; BBC broadcast date unconfirmed
+original_date: 2026-12-05  # BBC article and clips out 5 Dec; interview on Sunday with Laura Kuenssberg, 6 Dec 2026
 author: Jaan Tallinn (interviews)
 newsletter: weekly
 image: /assets/jaan-tallinn-bbc-kuenssberg-extinction.jpg
@@ -16,7 +16,7 @@ The man who led Anthropic's first funding round, and was an early investor in an
 
 <video controls preload="metadata" poster="/assets/jaan-tallinn-bbc-kuenssberg-extinction.jpg" src="/assets/jaan-tallinn-bbc-kuenssberg-extinction.mp4"></video>
 
-*Clip: Tallinn on BBC One's Sunday with Laura Kuenssberg (11 s), via [@WallStreetB0Ts on X](https://x.com/WallStreetB0Ts/status/2129217981158707387), 5 Dec 2026. Archived here for reference, with attribution.*
+*Clip: Tallinn on BBC One's Sunday with Laura Kuenssberg (11 s, 6 Dec 2026), via [@WallStreetB0Ts on X](https://x.com/WallStreetB0Ts/status/2129217981158707387), 5 Dec 2026. Archived here for reference, with attribution.*
 
 > **Kuenssberg:** You say no government in the world really has an idea of what is coming if they don't act. What do you mean by that? What is coming then, if there isn't action?
 >
@@ -33,7 +33,7 @@ The man who led Anthropic's first funding round, and was an early investor in an
 ## Links
 
 - **The X post with both clips** (5 Dec 2026): https://x.com/WallStreetB0Ts/status/2129217981158707387
-- **BBC: "Anthropic investor calls for global AI regulations or risk extinction"** (late Nov/early Dec 2026): https://www.bbc.com/news/articles/c6wy48yv4xw7o ([Superpower Daily summary](https://superpowerdaily.com/posts/anthropic-investor-jaan-tallinn-urges-ai-training-pause-over-loss-of-control-risks), 5 Dec 2026)
+- **BBC: "Keep AI under human control or risk extinction, Anthropic investor warns"** (Laura Kuenssberg and James Gregory, 5 Dec 2026): https://www.bbc.com/news/articles/c6wy48yv4xw7o
 - **WSJ: "He's Completely Terrified of AI—and He's About to Make Billions Off It"** (Kate Clark, Sep 2026): https://www.wsj.com/tech/ai/jaan-tallinn-anthropic-ai-f513f181 ([ERR summary](https://news.err.ee/1610151223/wsj-estonian-tech-guru-terrified-of-ai-yet-set-to-make-billions), [AI Weekly summary](https://aiweekly.co/alerts/anthropics-series-a-lead-tallinn-terrified-of-ai-he-funded))
 - **Anthropic's $124M Series A, led by Tallinn** (TechCrunch, May 2021): https://techcrunch.com/2021/05/28/anthropic-is-the-new-ai-research-outfit-from-openais-dario-amodei-and-it-has-124m-to-burn
 - **Wikipedia**: https://en.wikipedia.org/wiki/Jaan_Tallinn
@@ -63,7 +63,7 @@ He is open that the two halves of his life pull against each other. His reasonin
 - **2023.** Says he has not met anyone in the labs who puts the risk of "blowing up the planet" below 1% (the 41-second clip above).
 - **October 2025.** Signs the FLI [Statement on Superintelligence](https://superintelligence-statement.org) calling for a prohibition on superintelligence.
 - **September 2026: WSJ profile.** "Terrified" of AI, about to make billions from the Anthropic IPO.
-- **Late 2026: BBC** (as reported by Superpower Daily). Calls for a moratorium on training new models while existing ones stay in use, because AI is starting to build better AI "without human involvement". "I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it."
+- **December 2026: BBC.** Calls for a moratorium on training new models while existing ones stay in use. Capabilities are "accelerating exponentially, exactly because the AI capabilities themselves are feeding back into creating more AI capabilities and faster, so that process needs to stop." Governments have more awareness, "but I think they're still like nowhere". He credits the Trump administration for stopping the public release of one of Anthropic's most advanced models. "I don't think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it."
 
 ## Related
 
