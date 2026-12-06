@@ -48,7 +48,7 @@ Matthew Prince, quoting the industry joint statement:
 
 ## Why interesting
 
-This is the first time a government security agency has changed cryptography policy because of what AI found. It follows a run of AI cryptography results: Claude tracing the NIST curve seeds in October ([[anthropic-ecdsa-curve-origins]]), and Anthropic publishing four lattice cryptography papers on 30 Nov that it says an internal research Claude model discovered. The NSA has not said which discovery prompted the advisory.
+This is the first time a government security agency has changed cryptography policy because of what AI found. It follows a run of AI cryptography results: Claude tracing the NIST curve seeds in October ([[anthropic-ecdsa-curve-origins]]), and Anthropic publishing four lattice cryptography papers on 30 Nov that it says an internal research Claude model discovered ([[claude-lattice-cryptography-papers]]). The NSA has not said which discovery prompted the advisory.
 
 If Valsorda is right, the encryption behind most HTTPS, SSH, Signal and WhatsApp traffic needs replacing now, not over the next decade. And "harvest now, decrypt later" applies: traffic recorded today may be readable once the attack is known.
 

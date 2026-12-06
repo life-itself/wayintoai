@@ -45,9 +45,9 @@ The same repository holds earlier results credited to Claude alone, each with a 
 
 | Added | Result |
 |---|---|
-| 27 Oct 2026 | Refutes the Exponential Time Hypothesis (`eth/`) |
-| 23 Nov 2026 | VP ≠ VNP: lower bounds for permanent and Hamiltonian cycle circuits (`vp-vnp/`) |
-| 30 Nov 2026 | Four papers on lattice problems and lattice-based cryptography (`lattices/`) |
+| 27 Oct 2026 | [[claude-eth-refuted\|Refutes the Exponential Time Hypothesis]] |
+| 23 Nov 2026 | [[claude-vp-vnp\|VP ≠ VNP]]: lower bounds for permanent and Hamiltonian cycle circuits |
+| 30 Nov 2026 | [[claude-lattice-cryptography-papers\|Four papers on lattice cryptography]] |
 | 2 Dec 2026 | Invariant subspace problem on ℓ² (`isp-hilbert-spaces/`) |
 
 *Source: [anthropics/formal-math README](https://github.com/anthropics/formal-math) and commit dates.*
