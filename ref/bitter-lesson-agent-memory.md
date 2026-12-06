@@ -39,4 +39,48 @@ In practice, yes: mostly the conversation transcript, stored verbatim. The essay
 - **One log per thread:** messages carry no thread ID. Each thread gets its own SQLite file, so a message belongs to whichever thread's file it was written to. In the single-log setup, all of a user's history goes into one "main" thread and the agent searches only that one. The multi-session variant keeps one file per session plus a shared index (`sessions` and `turns` tables keyed by `session_id`), so the agent can search across sessions.
 - **What goes in, per benchmark:** past messages are written into the journal as plain events, with no LLM processing. DolphinBench stores each user message as a `MessageLog` event (`{ seq, date, content }`). BEAM stores each turn as a `TurnLog` (`{ seq, role, content, … }`). LongMemEval stores each past session as a `SessionLog`.
 - **Is it more than chat?** In principle. The journal also records the agent's own runtime events (tool calls and results, effects, retries), and the CL-Bench example finds schema details at "event positions 67-68", which looks like earlier tool output. But for the recall benchmarks, what the agent searches is essentially the earlier conversation, stored as rows in SQLite.
+- **"SQLite log" vs database:** a SQLite log is an ordinary SQLite database file used append-only. A normal database holds current state: rows get updated and deleted, so the past is overwritten (`user.city` goes from London to Paris and London is gone). A log adds a new numbered row for each thing that happens and never edits one, so the history stays ("lives in London" at row 12, "moved to Paris" at row 340). "Log" is how the file is used; SQLite is the storage, which gives you SQL and full-text search over that history. Tardigrade's table is roughly `events(seq, event as JSON)`, plus a full-text (FTS5) index over the same rows.
 - **No new retrieval technology:** this is old-school search over a transcript (keyword search plus SQL), driven by a strong model. The point is how far that gets you without the usual memory machinery. Compare [[artem-grep-is-dead]], which went the other way (a search index on top of notes).
+
+### Example: several chats archived this way
+
+A hypothetical sketch. This is not how Claude or ChatGPT actually store chats.
+
+```
+ Claude / ChatGPT sidebar             One SQLite file per chat (thread)
+ ────────────────────────             ─────────────────────────────────────────
+
+ Chat A "Plan Lisbon trip" ─────────► chat-A.sqlite
+                                      ┌─────┬──────────────────────────────────┐
+                                      │ seq │ event (JSON, verbatim)           │
+                                      ├─────┼──────────────────────────────────┤
+                                      │  1  │ {user: "Plan 4 days in Lisbon"}  │
+                                      │  2  │ {assistant: "Day 1: Alfama..."}  │
+                                      │  3  │ {tool_call: search("trams")}     │
+                                      │  4  │ {tool_result: "Tram 28 runs..."} │
+                                      │  5  │ {user: "I'm vegetarian btw"}     │
+                                      │  …  │ append only, never edited        │
+                                      └─────┴──────────────────────────────────┘
+                                        + full-text index over the same rows
+
+ Chat B "Fix my Python bug" ────────► chat-B.sqlite   (same shape)
+ Chat C "Draft cover letter" ───────► chat-C.sqlite   (same shape)
+
+ Optional, for cross-chat memory:
+                                      index.sqlite
+                                      ┌──────────────────────────────────────┐
+                                      │ sessions(session_id, date, preview)  │
+                                      │ turns(session_id, seq, role, content)│
+                                      └──────────────────────────────────────┘
+                                        copied in from every chat file
+                                        (one file to search all chats at once)
+
+
+ Later, new chat D: "Book me a dinner in Lisbon"
+ ──────────────────────────────────────────────
+   agent ──search("vegetarian OR Lisbon")──► index.sqlite ──► hit: chat A, seq 5
+         ──read(chat A, seq 1..6)─────────► chat-A.sqlite ──► "I'm vegetarian btw"
+         ──► answers with veggie restaurants. No summary or "memory" was ever written.
+```
+
+Contrast with ChatGPT's memory feature, which pulls out a fact such as "User is vegetarian" while you chat and saves it. That is the compress-early approach the essay argues against: store nothing extra, and search the raw history only when a question needs it.
