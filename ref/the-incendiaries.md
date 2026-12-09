@@ -11,7 +11,7 @@ newsletter_url: https://wayintoai.com/weekly/2026-w49
 
 *The Incendiaries* is Rufus Pollock's novel, a thriller about AI published as a Substack serial, launched in late November 2026. Its premise: "One Friday, missiles launch from three countries and no government ordered them. A thriller about AI, and a race neither side can slow."
 
-![The Incendiaries on Substack](https://screenshotit.app/https://incendiaries.substack.com/)
+![Cover of The Incendiaries](/assets/the-incendiaries-cover.jpg)
 
 ## Links
 
