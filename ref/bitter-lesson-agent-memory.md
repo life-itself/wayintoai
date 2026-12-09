@@ -2,6 +2,8 @@
 created: 2026-12-06
 author: Arjun Kumar
 tags: [agent-memory, ai-agents, harness, search, benchmarks, bitter-lesson]
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # The bitter lesson for agent memory

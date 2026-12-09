@@ -3,6 +3,8 @@ created: 2026-12-03
 author: NSA
 newsletter: weekly
 tags: [nsa, cryptography, post-quantum, pqc, security, elliptic-curves, ai-discovery, cloudflare, anthropic, openai, google]
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # NSA tells national security systems to move to post-quantum cryptography now, citing AI discoveries

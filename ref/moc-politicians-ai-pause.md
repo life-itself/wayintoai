@@ -1,6 +1,8 @@
 ---
 created: 2026-12-09
 tags: [moc, ai-pause, ai-policy, politics, us-politics, uk-politics, superintelligence, regulation]
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Politicians backing an AI pause

@@ -3,8 +3,8 @@ created: 2026-12-02
 author: Rufus Pollock
 tags: [fiction, thriller, ai-race, substack, ai-risk]
 featured: true
-newsletter_sent: 2026-12-03
-newsletter_url: https://wayintoai.com/weekly/2026-w49
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # The Incendiaries

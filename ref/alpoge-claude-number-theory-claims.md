@@ -4,6 +4,8 @@ original_date: 2026-12-07
 author: Levent Alpöge
 tags: [ai, mathematics, number-theory, claude, anthropic, lean, abc-conjecture, mordell, vojta, zilber-pink, diophantine-geometry]
 newsletter: weekly
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Alpöge and Claude claim abc, effective Mordell, Vojta and more
