@@ -63,6 +63,7 @@ The reported attempted firebombing of Sam Altman's home in April 2026 put PauseA
 
 - **US:** Bernie Sanders and Greg Casar's Ban Artificial Superintelligence Act (September 2026) would pause advanced AI development until federal safety rules exist, and permanently ban superintelligence. PauseAI US backs it, and MIRI supports its goal. See [[ai-risk-us-midterms]].
 - **UK:** the most advanced parliamentary campaign anywhere, via ControlAI and the Sobel bill, which also asks the UK to pursue an international agreement.
+- **Who in politics backs a pause:** senators Cory Booker and Elissa Slotkin joined in December 2026. See [[moc-politicians-ai-pause]].
 
 ## Pause, ban or halt?
 
@@ -78,6 +79,7 @@ The pause groups are one strand of a much broader pushback against the AI indust
 - [[moc-ai-change-of-heart]]: people newly worried since August 2026
 - [[jaan-tallinn]]: led Anthropic's first round, now calling for a training moratorium
 - [[pauseai-london-march-nov-2026]]
+- [[moc-politicians-ai-pause]]: elected politicians backing a pause or ban
 - [[anthropic-hunger-strike-nov-2026]]
 - [[garymarcus-pause-openai-now]]
 - [[ai-risk-us-midterms]]

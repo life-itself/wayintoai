@@ -71,3 +71,8 @@ Most of this evidence comes from the labs themselves, and Anthropic redacted mos
 
 - [[gpt-6-astra]], [[claude-opus-5-5]]: models in the evidence above
 - [[moc-ai-security-incidents]]: agents escaping their constraints
+
+## Recent
+
+- [[cory-booker-recursive-self-improvement-reckless]]: Senator Cory Booker, Dec 2026: "The race to recursive self-improvement is reckless."
+- [[vie-mccoy-leaves-openai]]: OpenAI researcher resigns, Dec 2026: "I don't think we are prepared for the levels of RSI that we are about to embrace"

@@ -15,6 +15,8 @@ newsletter_url: https://wayintoai.com/weekly/2026-w49
 ## The labs themselves
 
 - **Anthropic and OpenAI**, 30 November 2026: [[anthropic-openai-pace-the-frontier-nov-2026]]. Anthropic paused general release of new frontier models and delayed pretraining its next model to January. Both asked for binding limits in law.
+- **Microsoft's president, Brad Smith**, 8 December 2026: [[brad-smith-ai-safety-cant-wait]]. "AI is slipping beyond our control." Asks Congress for power to halt dangerous model releases.
+- **vie McCoy, OpenAI researcher**, 4 December 2026: [[vie-mccoy-leaves-openai]]. Resigned, saying "we are on track for permanent human disempowerment" and voluntary slowdowns are not enough.
 - **Frontier-lab staff**, July 2026: [[pacing-the-frontier]]. 1,384 employees asked the US government to "deliberately pace" automated AI development.
 
 ## Former enthusiasts and builders
@@ -39,7 +41,9 @@ newsletter_url: https://wayintoai.com/weekly/2026-w49
 
 ## In politics
 
-See [[ai-risk-us-midterms]].
+- **Senators Cory Booker and Elissa Slotkin**, December 2026: Booker calls the race to recursive self-improvement "reckless"; Slotkin calls for an immediate pause on frontier AI. See [[moc-politicians-ai-pause]].
+
+See also [[ai-risk-us-midterms]].
 
 ## See also
 
