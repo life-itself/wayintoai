@@ -4,6 +4,8 @@ original_date: 2026-12-07
 author: Elissa Slotkin
 tags: [ai-pause, ai-policy, us-politics, senate, elissa-slotkin, frontier-ai, data-centers, chips]
 newsletter: weekly
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Senator Elissa Slotkin calls for an immediate pause on frontier AI

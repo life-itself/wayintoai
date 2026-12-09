@@ -3,6 +3,8 @@ created: 2026-12-09
 original_date: 2026-12-07
 tags: [ai-risk, capability-gap, ai-skills, prompting, public-perception]
 newsletter: weekly
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Why many people don't see AI's power, or its danger

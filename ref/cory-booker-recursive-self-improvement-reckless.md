@@ -3,6 +3,8 @@ created: 2026-12-09
 original_date: 2026-12-03
 author: Cory Booker
 tags: [ai-pause, ai-policy, us-politics, senate, cory-booker, recursive-self-improvement]
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Senator Cory Booker: "The race to recursive self-improvement is reckless"

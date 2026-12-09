@@ -5,6 +5,8 @@ author: Jaan Tallinn (interviews)
 newsletter: weekly
 image: /assets/jaan-tallinn-bbc-kuenssberg-extinction.jpg
 tags: [jaan-tallinn, anthropic, deepmind, investors, ai-risk, existential-risk, pause, extinction, ai-safety-funding, survival-and-flourishing-fund, controlai, people]
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Jaan Tallinn: without government action, "I'd expect human extinction"

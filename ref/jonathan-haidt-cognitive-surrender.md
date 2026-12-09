@@ -3,6 +3,8 @@ created: 2026-12-09
 original_date: 2026-12-01
 author: Jonathan Haidt
 tags: [education, cognitive-offloading, cognitive-surrender, jonathan-haidt, children, wisdom]
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Jonathan Haidt: AI is "the neutron bomb for education"

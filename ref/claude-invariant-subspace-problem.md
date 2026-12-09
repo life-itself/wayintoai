@@ -3,6 +3,8 @@ created: 2026-12-03
 author: Claude (Anthropic)
 tags: [ai, mathematics, claude, anthropic, lean, proofs, formal-verification, functional-analysis, operator-theory, invariant-subspace-problem]
 newsletter: weekly
+newsletter_sent: 2026-12-09
+newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---
 
 # Claude solves the invariant subspace problem on Hilbert space
