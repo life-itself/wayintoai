@@ -7,7 +7,7 @@ image: /assets/anthropic-rsi-pace-fig2-paths-to-300.png
 tags: [anthropic, anthropic-institute, recursive-self-improvement, acceleration, intelligence-explosion, aeci, economics, pacing, ai-safety, major-news]
 ---
 
-# Anthropic economists: better than even odds AI is "vastly more capable than the best humans" by end of 2028
+# Anthropic economists: superhuman AI likely by end of 2028
 
 Six economists at the Anthropic Institute, led by Charles Jones of "ideas are getting harder to find" fame, fit a growth model to Anthropic's own capability index. Without deliberate pacing, the index passes 300 by end of 2028 in 69% of the scenarios they run. That is as far beyond today's frontier as today's frontier is beyond GPT-2. Their own bottom line: "a better than even chance that by the end of 2028, AI will be vastly more capable than the best humans at most cognitive tasks."
 
