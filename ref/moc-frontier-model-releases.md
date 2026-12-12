@@ -58,6 +58,7 @@ Claude Mythos 5.1, which has restricted access, scores 60.9% on Terminal-Bench 4
 | 2026-11-09 | [[claude-fable-5-2]] + Mythos 5.2 | Anthropic | "A step above Opus 5.5" on almost everything; big gains on long agentic tasks (Remote Labor Index 17.9% → 41.3%); $8 / $40; Opus 5.5 stays the default | [^fable-5-2] |
 | 2026-11-18 | [[gpt-6-2-astra-sol]] | OpenAI | Near-frontier scores at a fraction of the cost per task (vendor figures); Astra is OpenAI's first released model at "High" for AI self-improvement | [^gpt-6-2] |
 | 2026-11-18 | [[gemini-4-neon]] | Google DeepMind | Middle tier: #3 on Artificial Analysis index, #1 on its coding-agent index, 32% cheaper per task than Carbon; $3 / $15 | [^neon] |
+| 2026-12-11 | [[gpt-6-3-astra]] | OpenAI | Leads most rows of OpenAI's table at the lowest cost per task (Terminal-Bench 4.1: 67.3% at $4.40 vs Fable 5.2's 65.8% at $49.98); native audio and video; persistent mode runs up to 24 hours; $8 / $40 | [^gpt-6-3] |
 
 ### 2024–2025 (Claude, for context)
 
@@ -107,3 +108,4 @@ Where a row links to a reference entry here, that entry holds the fuller write-u
 [^carbon]: [Gemini 4 Carbon: our next frontier model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/), Google, 2026-10-28.
 [^hydrogen]: [Introducing Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/), Google, 2026-11-12.
 [^neon]: [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/), Google, 2026-11-18.
+[^gpt-6-3]: [Introducing GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), OpenAI, 2026-12-11.

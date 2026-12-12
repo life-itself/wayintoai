@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" font-family="IBM Plex Mono, ui-monospace, monospace" role="img" aria-labelledby="t d">
+<title id="t">Terminal-Bench 4.1: score against cost per task</title>
+<desc id="d">GPT-6.3 Astra 67.3% at $4.40; Claude Opus 5.5 65.8% at $14.30; Claude Fable 5.2 65.8% at $49.98; Gemini 4 Neon 61.2% at $5.82. OpenAI figures, medium effort.</desc>
+<rect width="720" height="420" fill="#ffffff"/>
+<text x="80" y="30" font-size="15" font-weight="600" fill="#1a1a1a">Terminal-Bench 4.1: higher score, lower cost</text>
+<text x="80" y="48" font-size="11" fill="#666">Score (%) vs cost per task (USD, log scale). OpenAI's figures.</text>
+<g stroke="#e6e6e6" stroke-width="1">
+<line x1="80" x2="680" y1="340" y2="340"/><line x1="80" x2="680" y1="284" y2="284"/><line x1="80" x2="680" y1="228" y2="228"/><line x1="80" x2="680" y1="172" y2="172"/><line x1="80" x2="680" y1="116" y2="116"/><line x1="80" x2="680" y1="60" y2="60"/>
+</g>
+<g font-size="11" fill="#666" text-anchor="end">
+<text x="72" y="344">60</text><text x="72" y="288">62</text><text x="72" y="232">64</text><text x="72" y="176">66</text><text x="72" y="120">68</text><text x="72" y="64">70</text>
+</g>
+<g font-size="11" fill="#666" text-anchor="middle">
+<text x="80" y="360">$3</text><text x="182" y="360">$5</text><text x="321" y="360">$10</text><text x="460" y="360">$20</text><text x="644" y="360">$50</text>
+<text x="380" y="388">Cost per task (log scale)</text>
+</g>
+<g stroke="#ffffff" stroke-width="2">
+<circle cx="213" cy="306" r="6" fill="#9a9a9a"/>
+<circle cx="393" cy="178" r="6" fill="#9a9a9a"/>
+<circle cx="644" cy="178" r="6" fill="#9a9a9a"/>
+<circle cx="157" cy="136" r="7" fill="#2140c4"/>
+</g>
+<g font-size="12" fill="#1a1a1a">
+<text x="169" y="132" font-weight="600">GPT-6.3 Astra</text><text x="169" y="148" fill="#555">67.3% · $4.40</text>
+<text x="225" y="302">Gemini 4 Neon</text><text x="225" y="318" fill="#555">61.2% · $5.82</text>
+<text x="393" y="160" text-anchor="middle">Claude Opus 5.5</text><text x="393" y="202" text-anchor="middle" fill="#555">65.8% · $14.30</text>
+<text x="634" y="160" text-anchor="end">Claude Fable 5.2</text><text x="634" y="202" text-anchor="end" fill="#555">65.8% · $49.98</text>
+</g>
+<text x="80" y="410" font-size="10" fill="#888">Source: openai.com/index/introducing-gpt-6-3-astra (Dec 2026). Medium effort for Astra.</text>
+</svg>
