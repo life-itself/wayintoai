@@ -11,7 +11,7 @@ featured: true
 
 On 12 December 2026 OpenAI added twelve manuscripts from its internal model to its [maths repo](https://github.com/openai/math). They claim three of the biggest open problems in number theory: **Schanuel's conjecture** (one consequence: e and π are algebraically independent), the **abc conjecture** (with a computable constant for ordinary integers), and the **Extended Riemann Hypothesis**, which includes the ordinary Riemann Hypothesis. OpenAI says Lean proves the core claims.
 
-If that holds up, the Riemann Hypothesis has two separate machine-checked proofs from two rival labs: Anthropic's via Levent Alpöge and Claude on 20 November ([[riemann-hypothesis-proved]]), already certified by the Lean FRO, and now OpenAI's, not yet independently checked.
+If that holds up, the Riemann Hypothesis has two independent machine-checked proofs from two rival labs: Anthropic's via Levent Alpöge and Claude on 20 November ([[riemann-hypothesis-proved]]), already certified by the Lean FRO, and now OpenAI's, which OpenAI says uses a "very different" argument and has not yet been checked by outsiders.
 
 > **Rufus's note (2026-12-13):**
 > Massive maths drop from OpenAI. They have also independently proved ERH, with a formal proof that Alpöge had not released. This implies RH.
@@ -28,11 +28,12 @@ If that holds up, the Riemann Hypothesis has two separate machine-checked proofs
 
 | Family | Headline | In Lean? |
 |---|---|---|
-| 384 | **Extended Riemann Hypothesis**: for every number field, all nontrivial zeros of its Dedekind zeta function lie on Re(s) = 1/2. The rationals give the **Riemann Hypothesis**. Also GRH for primitive Dirichlet characters, the same for finite-order Hecke L-functions, and for Artin L-functions all zeros and poles in the strip on the line | Yes, all of these |
+| 384 | **Extended Riemann Hypothesis**: for every number field, all nontrivial zeros of its Dedekind zeta function lie on Re(s) = 1/2. The rationals give the **Riemann Hypothesis**. Also GRH for primitive Dirichlet characters, the same for finite-order Hecke L-functions, and for Artin L-functions all zeros and poles in the strip on the line (poles on the line not ruled out) | Yes, all of these |
 | 382 | **Schanuel's conjecture**, over ℂ and its p-adic analogue for every prime. A consequence: **e and π are algebraically independent**: e + π and eπ are transcendental | Yes |
 | 382 | **π, ζ(3), ζ(5), … are algebraically independent**, so every odd zeta value is transcendental. Before, only ζ(3) was known to be irrational (Apéry, 1978), plus partial results such as infinitely many odd values being irrational. Also Zagier's dimension formula for multiple zeta values | Yes |
 | 382 | The **four exponentials conjecture**; **Leopoldt's conjecture** (open since 1962) and Gross–Kuz'min for every number field and prime | Yes |
-| 382 | **Tarski's question**: the theory of the real numbers with exponentiation is decidable, i.e. an algorithm can settle any yes/no question in it | No (paper only) |
+| 382 | **Sharp approximation bounds** (Roth-type) for periods such as π: every irrational real period has irrationality exponent two | Yes |
+| 382 | **Tarski's question**: the theory of the real numbers with exponentiation is decidable, i.e. an algorithm can settle any yes/no question in it. Macintyre and Wilkie showed in 1996 that this follows from Schanuel | No (paper only) |
 | 382 | The **Mumford–Tate conjecture** for abelian varieties | No (paper only) |
 | 383 | **abc over every number field**. For ordinary integers the constant is computable: for coprime a + b = c and rational ε > 0, the best K in c ≤ K·rad(abc)^(1+ε) can be computed (rad = product of the distinct primes dividing abc) | Yes |
 | 383 | An effective **truncated Vojta** inequality for points of bounded degree (a form of Vojta's conjecture, not all of it), **Lang's** geometric conjecture and **strong Bombieri–Lang** | Yes |
@@ -51,11 +52,27 @@ The release has a pointed note. On 7 December Alpöge announced that he, an unna
 
 > N.B. on December 7, 2026, Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the problems treated here … We wanted to share our own approach, especially the remarkable connection it reveals between number theory and the Euclidean geometry of tensors.
 
-So as of 12 December, OpenAI has published papers and Lean proofs for results that Anthropic's side has only stated. OpenAI does not say how its ERH proof works or whether it differs from Alpöge's route. It is the third time the two labs have landed on the same result within days, after ETH ([[claude-eth-refuted]]) and VP ≠ VNP ([[claude-vp-vnp]]).
+So as of 12 December, OpenAI has published papers and Lean proofs for results that Anthropic's side has only stated. It is the third time the two labs have landed on the same result within days, after ETH ([[claude-eth-refuted]]) and VP ≠ VNP ([[claude-vp-vnp]]).
+
+## How it compares with Alpöge's RH proof and ERH claim
+
+| | Alpöge and Claude (Anthropic) | OpenAI |
+|---|---|---|
+| **What is proved** | RH and GRH (20 Nov). ERH claimed on 7 Dec, statements only | ERH for every number field, which gives RH, GRH for Dirichlet characters, and Hecke and Artin L-functions |
+| **Form** | Lean only, about 17 million lines; no paper (Claude's draft "book" ran past 250,000 pages) | A 145-page paper plus Lean |
+| **Checked by outsiders?** | Yes: Lean FRO and Mathlib Initiative certified RH on 21 Nov. The ERH proof is not out | Not yet |
+| **Method** | Stepanov's method from function fields, with a chain of theta lifts (automorphic forms on higher-rank groups) playing the role of multiplicity | Also modelled on Stepanov, via Bombieri's simplification, but with a tensor (a many-indexed array) in place of the determinant |
+| **Time taken** | About six weeks, 6 Oct to 16 Nov | Not stated; papers dated 11 Dec |
+
+Both start from the same old idea: Stepanov and Bombieri's proof of the Riemann hypothesis for curves over finite fields, where you build a function that vanishes to high order at every point you want to count. The hard part over the integers is getting that "multiplicity". Alpöge's answer is a chain of theta lifts; OpenAI's is tensors. OpenAI's paper says its argument is "very different" from Alpöge's, "even when specialized to ℚ", and that the work was "conducted independently of any knowledge about the proofs" behind his 7 Dec announcement, which have not been released. It makes "no claims of priority".
+
+The paper also notes that AI-assisted proofs of ERH for totally real and CM fields were announced by others in early December, e.g. [B. Liu, arXiv:2612.00545](https://arxiv.org/abs/2612.00545).
+
+So the comparison runs both ways. Alpöge's RH proof is the verified one, but no human can read it. OpenAI's covers more (all number fields) and comes with a paper humans can read, but nobody outside OpenAI has checked it yet.
 
 ## Why it matters
 
-- **A second proof of the Riemann Hypothesis.** Alpöge's Lean proof was certified in November. Now a different model at a rival lab has its own, with a paper alongside it. Once checked, it adds confidence, and gives mathematicians a second shot at the human-readable account that is still missing.
+- **A second, independent proof of the Riemann Hypothesis.** Alpöge's Lean proof was certified in November. Now a different model at a rival lab has its own, by a different argument, with a readable paper alongside it. If it checks out, that is two routes to RH, and the first human-readable one.
 - **Transcendence was one of the field's most stubborn corners.** That e + π is transcendental is one of the best-known "obvious but unprovable" facts in mathematics. Schanuel's conjecture, from the 1960s, settles that and a huge range of similar questions about e, π and logarithms at once.
 - **abc, with a twist.** Mochizuki's 2012 claim of abc is still not accepted by most experts. This one is in Lean, and for ordinary integers effective: it gives a way to compute the bound, so in principle some Diophantine questions become calculations.
 - **Famous conjectures are falling in weeks.** Since 7 October the two labs have claimed quasi-RH, RH, GRH and now ERH, abc, a form of Vojta and Schanuel, though only some are independently verified, and big problems like BSD in general, twin primes and Goldbach remain open. See [[moc-ai-and-mathematics]].
