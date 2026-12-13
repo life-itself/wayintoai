@@ -4,6 +4,7 @@ original_date: 2026-12-08
 author: Brad Smith
 tags: [ai-safety, ai-policy, regulation, microsoft, brad-smith, frontier-ai, congress, change-of-heart]
 newsletter: weekly
+featured: true
 newsletter_sent: 2026-12-09
 newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---

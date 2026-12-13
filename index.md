@@ -39,6 +39,15 @@ showEditLink: false
 <section class="wai__section">
 <h2>Recently selected</h2>
 <div class="wai__list">
+<a href="/ref/openai-schanuel-abc-erh-12-dec"><span class="wai__date">12 Dec 2026</span><span class="wai__title">OpenAI proves Schanuel, abc and the Extended Riemann Hypothesis, with Lean</span><span class="wai__kind">understand</span></a>
+<a href="/ref/gpt-6-3-astra"><span class="wai__date">11 Dec 2026</span><span class="wai__title">GPT-6.3 Astra: top scores at a fraction of the cost, plus native audio and video</span><span class="wai__kind">understand</span></a>
+<a href="/ref/anthropic-acceleration-in-ai-capabilities"><span class="wai__date">10 Dec 2026</span><span class="wai__title">Anthropic economists: superhuman AI likely by end of 2028</span><span class="wai__kind">understand</span></a>
+<a href="/ref/brad-smith-ai-safety-cant-wait"><span class="wai__date">8 Dec 2026</span><span class="wai__title">Microsoft's president: “AI is slipping beyond our control”</span><span class="wai__kind">understand</span></a>
+<a href="/ref/elissa-slotkin-ai-pause"><span class="wai__date">7 Dec 2026</span><span class="wai__title">Senator Elissa Slotkin calls for an immediate pause on frontier AI</span><span class="wai__kind">understand</span></a>
+<a href="/ref/jaan-tallinn"><span class="wai__date">5 Dec 2026</span><span class="wai__title">Jaan Tallinn: without government action, “I'd expect human extinction”</span><span class="wai__kind">understand</span></a>
+<a href="/ref/openai-smooth-4d-poincare-disproof"><span class="wai__date">4 Dec 2026</span><span class="wai__title">OpenAI disproves the smooth four-dimensional Poincaré conjecture</span><span class="wai__kind">understand</span></a>
+<a href="/ref/anthropic-openai-pace-the-frontier-nov-2026"><span class="wai__date">30 Nov 2026</span><span class="wai__title">Anthropic and OpenAI say they are slowing down; Anthropic asks for laws</span><span class="wai__kind">understand</span></a>
+<a href="/ref/anthropic-working-with-ai"><span class="wai__date">23 Nov 2026</span><span class="wai__title">Working with AI: the value comes from reorganising, and workers resist</span><span class="wai__kind">understand</span></a>
 <a href="/ref/riemann-hypothesis-proved"><span class="wai__date">21 Nov 2026</span><span class="wai__title">The Riemann Hypothesis is proved, by Anthropic's Levent Alpöge and Claude, and certified in Lean</span><span class="wai__kind">understand</span></a>
 <a href="/ref/gemini-4-neon"><span class="wai__date">18 Nov 2026</span><span class="wai__title">Google launches Gemini 4 Neon: near-frontier, a third cheaper than Carbon</span><span class="wai__kind">understand</span></a>
 <a href="/ref/openai-eth-kakeya-yang-mills"><span class="wai__date">26 Oct 2026</span><span class="wai__title">OpenAI says its AI settled three major open problems</span><span class="wai__kind">understand</span></a>

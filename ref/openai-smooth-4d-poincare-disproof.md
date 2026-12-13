@@ -4,6 +4,7 @@ original_date: 2026-12-04
 author: OpenAI
 tags: [ai, mathematics, openai, proofs, lean, formal-verification, topology, four-manifolds, poincare-conjecture, exotic-spheres, khovanov-homology]
 newsletter: weekly
+featured: true
 newsletter_sent: 2026-12-09
 newsletter_url: https://wayintoai.com/weekly/2026-w50
 ---

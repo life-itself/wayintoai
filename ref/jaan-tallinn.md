@@ -3,6 +3,7 @@ created: 2026-12-05
 original_date: 2026-12-05  # BBC article and clips out 5 Dec; interview on Sunday with Laura Kuenssberg, 6 Dec 2026
 author: Jaan Tallinn (interviews)
 newsletter: weekly
+featured: true
 image: /assets/jaan-tallinn-bbc-kuenssberg-extinction.jpg
 tags: [jaan-tallinn, anthropic, deepmind, investors, ai-risk, existential-risk, pause, extinction, ai-safety-funding, survival-and-flourishing-fund, controlai, people]
 newsletter_sent: 2026-12-09
