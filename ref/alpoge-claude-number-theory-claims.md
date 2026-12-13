@@ -10,6 +10,8 @@ newsletter_url: https://wayintoai.com/weekly/2026-w50
 
 # Alpöge and Claude claim abc, effective Mordell, Vojta and more
 
+**Update (12 Dec 2026):** OpenAI released papers and Lean proofs covering the same problems (abc, Vojta, effective Zilber–Pink, ERH), noting Alpöge's announcement. See [[openai-schanuel-abc-erh]].
+
 On 7 December 2026, two and a half weeks after the Riemann Hypothesis, Anthropic mathematician Levent Alpöge said that he, an unnamed colleague and Claude had obtained a sweep of the deepest open problems in number theory, starting with the abc conjecture. So far he has released only the statements, in Lean, with no proofs.
 
 > **Rufus's note (2026-12-09):**
