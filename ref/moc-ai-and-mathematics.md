@@ -35,7 +35,7 @@ Major discoveries and milestones where AI systems have contributed to — or ind
 - **December 4, 2026** — **"Riemann felt like the herald."** Fields Medallist Jacob Tsimerman tells NPR's *Machine Gods* that OpenAI's October results left him with no career to go back to, and that the Riemann proof meant "if they can do this, anything is possible". [[jacob-tsimerman-riemann-herald]]
 - **December 4, 2026** — **OpenAI disproves the smooth four-dimensional Poincaré conjecture.** Six papers give two independent constructions of "exotic" four-spheres (via Khovanov homology and via nonabelian monopoles), including infinitely many of them, with a Lean proof that one exists. Open since the 1970s; not itself a Millennium problem (Perelman's 3D case was). [[openai-smooth-4d-poincare-disproof]]
 - **December 7, 2026** — **Alpöge and Claude claim abc, effective Mordell, Vojta and more.** In an X post, Anthropic's Levent Alpöge says he, an unnamed colleague and Claude obtained abc over number fields, effective Roth and Mordell, Vojta, effective Zilber–Pink and new proofs of ERH and Artin. Only Lean statements are out so far, no proofs. [[alpoge-claude-number-theory-claims]]
-- **December 12, 2026** — **OpenAI proves Schanuel, abc and the Extended Riemann Hypothesis, with Lean.** Twelve papers from its internal model. ERH includes RH, so this is a second Lean proof of the Riemann Hypothesis, from a rival lab (not yet independently certified). A consequence of Schanuel: e and π are algebraically independent. abc comes with a computable constant for ordinary integers. It covers several problems Alpöge stated on 7 Dec, with proofs. [[openai-schanuel-abc-erh]]
+- **December 12, 2026** — **OpenAI proves Schanuel, abc and the Extended Riemann Hypothesis, with Lean.** Twelve papers from its internal model. ERH includes RH, so this is a second Lean proof of the Riemann Hypothesis, from a rival lab (not yet independently certified). A consequence of Schanuel: e and π are algebraically independent. abc comes with a computable constant for ordinary integers. It covers several problems Alpöge stated on 7 Dec, with proofs. [[openai-schanuel-abc-erh-12-dec]]
 
 ## Context
 
@@ -55,7 +55,7 @@ These are not AI "solving math" in the sense of finding entirely new branches or
 - [[claude-lattice-cryptography-papers]] — Nov 30, 2026: four Claude lattice cryptography papers, Lean-checked
 - [[openai-smooth-4d-poincare-disproof]] — Dec 4, 2026: OpenAI disproves the smooth 4D Poincaré conjecture, with Lean proof
 - [[alpoge-claude-number-theory-claims]] — Dec 7, 2026: Alpöge and Claude claim abc, effective Mordell, Vojta (statements only so far)
-- [[openai-schanuel-abc-erh]] — Dec 12, 2026: OpenAI proves Schanuel, abc and ERH (so RH again), with Lean
+- [[openai-schanuel-abc-erh-12-dec]] — Dec 12, 2026: OpenAI proves Schanuel, abc and ERH (so RH again), with Lean
 - [[jacob-tsimerman-riemann-herald]] — Dec 4, 2026: Fields Medallist Jacob Tsimerman: "Riemann felt like the herald" of an unrecognizable world
 - [[proofatlas]] — LLM-ranked top 500 open maths problems, with status notes on AI resolution claims
 - [[agent-psychosis]] — the psychological dimension of human-AI interaction in expert domains
