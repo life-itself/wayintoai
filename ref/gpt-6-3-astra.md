@@ -3,6 +3,7 @@ created: 2026-12-12
 original_date: 2026-12-11
 author: OpenAI
 newsletter: weekly
+featured: true
 image: /assets/gpt-6-3-astra-terminal-bench-cost.svg
 tags: [openai, gpt-6, model-release, frontier-models, benchmarks, pricing, efficiency, multimodal, video, audio, long-running-agents, cybersecurity, ai-self-improvement, alignment, major-news]
 ---

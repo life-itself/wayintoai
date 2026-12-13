@@ -5,6 +5,7 @@ created: 2026-11-24
 original_date: 2026-11-23
 author: Nathan Wilmers, Maxim Massenkoff, Peter McCrory (Anthropic Economics)
 newsletter: weekly
+featured: true
 image: /assets/anthropic-working-with-ai-fig1.jpg
 tags: [anthropic, ai-work, organisations, productivity, labour-market, adoption, enterprise, research, major-news]
 ---

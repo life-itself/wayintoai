@@ -3,6 +3,7 @@ created: 2026-12-11
 original_date: 2026-12-10
 author: Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory (Anthropic Institute)
 newsletter: weekly
+featured: true
 image: /assets/anthropic-rsi-pace-fig2-paths-to-300.png
 tags: [anthropic, anthropic-institute, recursive-self-improvement, acceleration, intelligence-explosion, aeci, economics, pacing, ai-safety, major-news]
 ---
