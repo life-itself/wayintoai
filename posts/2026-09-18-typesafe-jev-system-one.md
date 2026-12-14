@@ -3,7 +3,6 @@ title: Jev makes the case for AI inside ordinary software
 description: TypeSafe's new System One model puts fast, typed decisions at the center of AI automation—and makes a compelling case for keeping code in charge.
 date: 2026-09-18
 tags: [ai-models, automation, structured-outputs]
-featured: true
 newsletter: standalone
 newsletter_sent: 2026-10-05
 newsletter_url: https://wayintoai.com/weekly/2026-w40

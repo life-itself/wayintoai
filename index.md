@@ -43,24 +43,17 @@ showEditLink: false
 <a href="/ref/gpt-6-3-astra"><span class="wai__date">11 Dec 2026</span><span class="wai__title">GPT-6.3 Astra: top scores at a fraction of the cost, plus native audio and video</span><span class="wai__kind">understand</span></a>
 <a href="/ref/anthropic-acceleration-in-ai-capabilities"><span class="wai__date">10 Dec 2026</span><span class="wai__title">Anthropic economists: superhuman AI likely by end of 2028</span><span class="wai__kind">understand</span></a>
 <a href="/ref/brad-smith-ai-safety-cant-wait"><span class="wai__date">8 Dec 2026</span><span class="wai__title">Microsoft's president: “AI is slipping beyond our control”</span><span class="wai__kind">understand</span></a>
-<a href="/ref/elissa-slotkin-ai-pause"><span class="wai__date">7 Dec 2026</span><span class="wai__title">Senator Elissa Slotkin calls for an immediate pause on frontier AI</span><span class="wai__kind">understand</span></a>
 <a href="/ref/jaan-tallinn"><span class="wai__date">5 Dec 2026</span><span class="wai__title">Jaan Tallinn: without government action, “I'd expect human extinction”</span><span class="wai__kind">understand</span></a>
 <a href="/ref/openai-smooth-4d-poincare-disproof"><span class="wai__date">4 Dec 2026</span><span class="wai__title">OpenAI disproves the smooth four-dimensional Poincaré conjecture</span><span class="wai__kind">understand</span></a>
 <a href="/ref/anthropic-openai-pace-the-frontier-nov-2026"><span class="wai__date">30 Nov 2026</span><span class="wai__title">Anthropic and OpenAI say they are slowing down; Anthropic asks for laws</span><span class="wai__kind">understand</span></a>
-<a href="/ref/anthropic-working-with-ai"><span class="wai__date">23 Nov 2026</span><span class="wai__title">Working with AI: the value comes from reorganising, and workers resist</span><span class="wai__kind">understand</span></a>
 <a href="/ref/riemann-hypothesis-proved"><span class="wai__date">21 Nov 2026</span><span class="wai__title">The Riemann Hypothesis is proved, by Anthropic's Levent Alpöge and Claude, and certified in Lean</span><span class="wai__kind">understand</span></a>
 <a href="/ref/gemini-4-neon"><span class="wai__date">18 Nov 2026</span><span class="wai__title">Google launches Gemini 4 Neon: near-frontier, a third cheaper than Carbon</span><span class="wai__kind">understand</span></a>
-<a href="/ref/openai-eth-kakeya-yang-mills"><span class="wai__date">26 Oct 2026</span><span class="wai__title">OpenAI says its AI settled three major open problems</span><span class="wai__kind">understand</span></a>
 <a href="/ref/anthropic-ipo-s1"><span class="wai__date">26 Oct 2026</span><span class="wai__title">Anthropic files for IPO at a ~$2 trillion valuation</span><span class="wai__kind">understand</span></a>
 <a href="/ref/black-october-2026"><span class="wai__date">23 Oct 2026</span><span class="wai__title">Black October: AI's security apocalypse arrives</span><span class="wai__kind">understand</span></a>
-<a href="/ref/anthropic-employment-at-anthropic"><span class="wai__date">23 Oct 2026</span><span class="wai__title">At Anthropic, agents now work six hours for every human hour</span><span class="wai__kind">understand</span></a>
 <a href="/posts/2026-10-09-maths-goes-industrial"><span class="wai__date">9 Oct 2026</span><span class="wai__title">Maths is being industrialised, and it's making mathematicians dizzy</span><span class="wai__kind">understand</span></a>
 <a href="/ref/moc-personal-agents"><span class="wai__date">6 Oct 2026</span><span class="wai__title">Always-on personal AI agents: a guide</span><span class="wai__kind">understand</span></a>
-<a href="/posts/2026-09-18-typesafe-jev-system-one"><span class="wai__date">18 Sep 2026</span><span class="wai__title">Jev makes the case for AI inside ordinary software</span><span class="wai__kind">understand</span></a>
 <a href="/posts/2026-09-10-the-pace-is-the-story"><span class="wai__date">10 Sep 2026</span><span class="wai__title">This is definitely getting towards superintelligence</span><span class="wai__kind">understand</span></a>
 <a href="/posts/2026-08-26-run-multiple-threads-in-claude"><span class="wai__date">26 Aug 2026</span><span class="wai__title">How do I run multiple threads in Claude at the same time?</span><span class="wai__kind">use</span></a>
-<a href="/posts/2026-08-20-is-claude-getting-worse-vs-codex"><span class="wai__date">20 Aug 2026</span><span class="wai__title">Is Claude getting worse (at least compared to Codex)?</span><span class="wai__kind">use</span></a>
-<a href="/posts/2026-08-15-track-claude-code-codex-usage"><span class="wai__date">15 Aug 2026</span><span class="wai__title">How I track Claude Code and Codex usage in real time</span><span class="wai__kind">use</span></a>
 </div>
 <p class="wai__more"><a href="/posts">All posts</a> <a href="/logs">The daily log</a></p>
 </section>
