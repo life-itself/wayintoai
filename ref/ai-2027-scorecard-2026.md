@@ -1,6 +1,7 @@
 ---
 created: 2026-12-14
 author: Rufus Pollock
+newsletter: weekly
 tags: [ai-2027, forecasting, scorecard, ai-futures-project, timelines, recursive-self-improvement, ai-risk, daniel-kokotajlo]
 ---
 
