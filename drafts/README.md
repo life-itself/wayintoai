@@ -10,3 +10,4 @@ Work-in-progress drafts for Way Into AI guides, not yet published. Each file has
   - `memory-part-2-tidying-the-desk.md`: rough note (2026-10-26) on hand-off notes, compaction and working sheets; possible part 2.
 - `control-plane-essay-notes.md`: Rufus's notes (2026-10-30) on what he wants from an agent control plane (work graph, overview, coordination, harnesses, learning loop) and why nothing fits yet. Raw material for an essay.
 - `harness-notes-2026-12-06.md`: Rufus's notes (2026-12-06) from a Reason Commons call: answer now and persist in the background, unexplained waits, tiling parallel sessions, turn-based vs background agents, the human gate in outreach.
+- `unfalsifiable-ai-risk-tweets.md`: tweet and thread drafts (2026-12-15) to promote the post `posts/2026-12-15-you-can-reason-about-what-you-cant-test.md` (itself `publish: false` until Rufus approves).
