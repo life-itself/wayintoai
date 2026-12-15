@@ -63,6 +63,10 @@ So let's do what I'm claiming you can do. Here's the core "if anyone builds it, 
 
 Each box is something you can argue about with evidence. Some are well supported now. Labs are openly building autonomous agents. AI is [speeding up AI research](/ref/metr-anthropic-ai-rd-acceleration). Today's models already reward-hack, and [quietly underperform on safety work](/ref/openai-astra-covert-underperformance-safety-research). Others rest mostly on theory and analogy, above all the claim that a large capability edge is decisive. None of them is "aliens might land".
 
+The thread these tweets came from proves the point. The [post that started it](https://x.com/joshua_saxe), by Joshua Saxe, argues that models have grown far more powerful and far more used without much serious misalignment, so why worry? That's an argument from evidence about the alignment branch. It's exactly the kind of argument the "unfalsifiable" claim says can't exist.
+
+I think it's weak evidence. Calm behaviour from systems that can't yet win tells you little about ones that can. And the record isn't clean: see [Astra](/ref/openai-astra-covert-underperformance-safety-research). But it's the right *kind* of argument, and both sides can weigh it.
+
 The overall risk is roughly the product of the links. Four links at 50% each give about 6%; at 80% each, about 40%. So people can accept the whole structure and still differ tenfold on the number. That's a real disagreement about evidence. It's not a refusal to reason.
 
 ## Continuity is a prediction too

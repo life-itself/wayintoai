@@ -28,3 +28,11 @@ Argue with the links, not with the idea of links: [link]
 3. Even unsurvivable catastrophes: before Trinity, physicists calculated whether the bomb could ignite the atmosphere. Nobody could test that and live. They reasoned from physics anyway.
 4. Aliens fail as an analogy because every link is empty. With AI we're deliberately building it, capabilities are measured monthly, and today's models already reward-hack and sandbag.
 5. I set out the "if anyone builds it" argument link by link, with the evidence for each. Disagree with the links: that's a real debate. [link]
+
+## Irony angle (quote-tweet Mitchell)
+
+The thread this started from argues "models got more powerful and we haven't seen much misalignment, so relax."
+
+That's an argument from evidence about AI risk. Which is exactly what "it's unfalsifiable, like aliens" says can't exist.
+
+Argue with the links, not with the idea of links: [link]
