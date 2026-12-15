@@ -1,15 +1,14 @@
 ---
 title: "\"Unfalsifiable\" is not the same as \"unknowable\": how to reason about AI risk"
-description: A popular argument says AI catastrophe can't be falsified, so it's like worrying that aliens will land tomorrow. That misreads how science and policy reason about things they can't run as an experiment. You break the big claim into links, and most of the links have evidence.
+description: "How can you put a number on p(doom) for something that has never happened? The same way we reason about anything we can't run in a lab: break the big claim into steps, and weigh the evidence for each. Sceptics who call AI risk unfalsifiable are holding it to a standard no forecast could meet."
 date: 2026-12-15
 authors: [rufus-pollock]
 tags: [ai-risk, epistemics, falsifiability, p-doom, ai-safety]
-publish: false
 ---
 
-I keep getting into the same argument on X. It goes like this: you can't falsify a prediction of AI catastrophe, so it isn't a serious claim. It's speculation about the future, and you can't reason about that.
+"What's your p(doom)?" is a common question in AI circles: your probability that AI leads to catastrophe. And a common sceptical reply is: how can you possibly put a number on that? It has never happened. You can't run the experiment. It's speculation about the future, and you can't reason about that.
 
-Here's a clear recent example. Melanie Mitchell, quoting Sayash Kapoor, who is quoting Arvind Narayanan in a debate with Ajeya Cotra:
+I keep getting into this argument on X. Here's a clear recent example. Melanie Mitchell, quoting Sayash Kapoor, who is quoting Arvind Narayanan in a debate with Ajeya Cotra:
 
 ![Melanie Mitchell quoting Sayash Kapoor on the "aliens might land tomorrow" analogy for AI catastrophic risk](/assets/mitchell-kapoor-aliens-falsifiability-tweet-2026-12.png)
 
@@ -38,6 +37,17 @@ Very little of what we know comes from rerunning the thing itself, the way you c
 
 That last one is the everyday version. You reason by analogy from cases close enough to share the same mechanisms.
 
+## How reasoning about the untestable works
+
+So how *do* we reason about things we can't run in a lab? The same way every time:
+
+1. **Build a model.** Spell out how you think the outcome would come about, as a chain of steps.
+2. **Find evidence for each step.** Some steps you can test directly. Others you can observe in the world, check against close analogies, or derive from theory you trust.
+3. **Combine.** How likely is the whole chain, given how strong each step is?
+4. **Update.** As new evidence arrives on any step, revise.
+
+Each step on its own is ordinary, checkable reasoning. Only the whole is out of reach of a single experiment. This is what a p(doom) number is, or should be: the output of that process, not a mood.
+
 ## Even catastrophes you can't survive to observe
 
 The objection has one special twist: if the catastrophe happens, we're all dead, so we never see the result. True. But that isn't unique to AI, and it's an argument for thinking *harder* in advance, not less.
@@ -54,16 +64,13 @@ AI is the opposite. We are *deliberately building* the thing. Companies say open
 
 So the analogy assumes its conclusion. It treats the AI-risk argument as evidence-free, which is exactly the thing in dispute.
 
-## The argument, link by link
+## Applying it to AI risk
 
-So let's do what I'm claiming you can do. Here's the core "if anyone builds it, everyone dies" argument as a map: twelve premises in four branches, each feeding a conclusion, and all four conclusions needed for the catastrophe.
-
-![Argument map of catastrophic risk from AI: four branches (capability, alignment, outcome, response) of three premises each lead to four conclusions, which together lead to permanent loss of human control. Dashed boxes below show the main objections and which premises they attack.](/assets/ai-catastrophic-risk-argument-map-2026-12.svg)
-*The full map, with the evidence and a strength rating for every box, is on its own page: [the case for catastrophic risk from AI, as an argument map](/ref/ai-catastrophic-risk-argument-map).*
+So let's do what I'm claiming you can do. I've set out the core "if anyone builds it, everyone dies" argument as an [argument map](/ref/ai-catastrophic-risk-argument-map): twelve premises in four branches (capability, alignment, outcome, response), with the evidence and a strength rating for each, and the main objections marked against the step they attack.
 
 Each box is something you can argue about with evidence. Some are well supported now. Labs are openly building autonomous agents. AI is [speeding up AI research](/ref/metr-anthropic-ai-rd-acceleration). Today's models already reward-hack, and [quietly underperform on safety work](/ref/openai-astra-covert-underperformance-safety-research). Others rest mostly on theory and analogy, above all the claim that a large capability edge is decisive. None of them is "aliens might land".
 
-The overall risk is roughly the product of the links. Four links at 50% each give about 6%; at 80% each, about 40%. So people can accept the whole structure and still differ tenfold on the number. That's a real disagreement about evidence. It's not a refusal to reason.
+That is also where p(doom) numbers come from. The overall risk is roughly the product of the links. Four links at 50% each give about 6%; at 80% each, about 40%. So people can accept the whole structure and still differ tenfold on the number. That's a real disagreement about evidence. It's not a refusal to reason.
 
 ## "But nothing bad has happened yet"
 
@@ -87,4 +94,6 @@ The better answer is the one Narayanan half gives: build the continuous measures
 
 ## The short version
 
-"You can't falsify it" is true of the whole and false of the parts. Science, engineering and policy reason about untestable wholes all the time, by breaking them into testable pieces. AI risk is no different. Argue with the links, not with the idea that there can be links.
+"You can't falsify it" is true of the whole and false of the parts. Science, engineering and policy reason about untestable wholes all the time, by breaking them into testable pieces. AI risk is no different.
+
+Calling it unfalsifiable holds it to a standard no forecast of a one-off catastrophe could meet, then blames it for failing. Argue with the links, not with the idea that there can be links.
