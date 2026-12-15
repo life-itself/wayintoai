@@ -3,14 +3,13 @@ created: 2026-12-15
 title: "The case for catastrophic risk from AI, as an argument map"
 description: The core argument that advanced AI could cause humans to permanently lose control, broken into twelve premises and four conclusions, with the evidence for each link and where sceptics push back.
 tags: [ai-risk, argument-map, ai-safety, alignment, loss-of-control, p-doom, epistemics]
-publish: false
 ---
 
 # The case for catastrophic risk from AI, as an argument map
 
 **Thesis:** We are building AI agents more capable than us before we can check or control what they are trying to do. If that continues, there is a serious chance that humans permanently lose control of the future.
 
-People often say this argument is unfalsifiable, "like saying aliens might land tomorrow". It isn't. It breaks into links, and each link is a claim that evidence can strengthen or weaken. Here they are. (The longer reply to the aliens analogy is in [this post](/posts/2026-12-15-you-can-reason-about-what-you-cant-test).)
+People often say this argument is unfalsifiable, "like saying aliens might land tomorrow". It isn't. It breaks into links, and each link is a claim that evidence can strengthen or weaken. Here they are. (For how this kind of reasoning works in general, and where p(doom) numbers come from, see ["Unfalsifiable" is not the same as "unknowable"](/posts/2026-12-15-you-can-reason-about-what-you-cant-test).)
 
 ![Argument map. Four branches (capability, alignment, outcome, response), each with three premises, lead to four conclusions. All four together lead to catastrophe: humans permanently lose control of their future. Below, the escape routes sceptics argue for, each marked with the premises it attacks.](/assets/ai-catastrophic-risk-argument-map-2026-12.svg)
 *Solid boxes are premises, blue boxes conclusions. Dashed boxes are the main objections, placed under the branch they attack.*
