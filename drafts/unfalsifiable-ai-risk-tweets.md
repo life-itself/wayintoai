@@ -36,3 +36,31 @@ The thread this started from argues "models got more powerful and we haven't see
 That's an argument from evidence about AI risk. Which is exactly what "it's unfalsifiable, like aliens" says can't exist.
 
 Argue with the links, not with the idea of links: [link]
+
+## Reply to Melanie Mitchell (impossible-standard angle)
+
+All under 280 characters.
+
+**A (recommended).** This sets a bar no risk analysis could clear, then blames AI risk for failing it.
+
+You can't falsify a pandemic or a nuclear war in advance either. You reason from evidence about each step.
+
+That's what the AI risk argument does. Pick a step and argue with it.
+
+**B.** You're asking for a test only the catastrophe itself could run, then calling it a flaw that we can't run it.
+
+No risk analysis passes that test: not climate, not pandemics, not nuclear war.
+
+You test the links instead. AI risk's links have evidence. Aliens' don't.
+
+**C.** "Unfalsifiable" here just means "we can't run the experiment without the catastrophe."
+
+That's true of every serious risk. You don't falsify the whole; you test the parts.
+
+Aliens have no parts with evidence. AI risk does: we're building it, and measuring it every month.
+
+**D.** What standard would AI risk analysis have to meet to satisfy you?
+
+If the answer is "observe the catastrophe first", no risk analysis ever qualifies. Not asteroids, not pandemics, not Trinity igniting the atmosphere.
+
+We reason from evidence about the steps. So does this.
