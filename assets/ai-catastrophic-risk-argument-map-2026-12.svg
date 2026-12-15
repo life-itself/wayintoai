@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 636" width="1080" height="636" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" role="img" aria-labelledby="t d">
+<title id="t">The core argument for catastrophic risk from AI, as a map</title>
+<desc id="d">Four branches each with three premises lead to four intermediate conclusions, which together lead to the final conclusion. A Capability: P1 labs are building autonomous agents, not just tools; P2 capability keeps rising with no ceiling seen; P3 AI now speeds up AI research; so C1 superhuman AI agents are plausible within years. B Alignment: P4 we train these systems but cannot specify their goals; P5 most goals reward gaining power and avoiding shutdown; P6 tests cannot yet tell aligned from seeming aligned; so C2 superhuman agents will likely have unintended goals, undetected. C Outcome: P7 a large capability edge is decisive in conflict; P8 we are giving AI the access it would need; P9 losing control would be hard to reverse; so C3 misaligned superhuman AI would likely take control for good. D Response: P10 competition rewards speed over caution; P11 warning signs are ambiguous and have not slowed things; P12 safety and governance move slower than capability; so C4 by default we will not fix this in time. All four together: catastrophe, permanent loss of human control. Where sceptics push back: progress stalls (P2, P3); tools, not agents (P1, P5); alignment by default (P4, C2); we can catch it (P6); defence keeps pace (P7, P9); slow takeoff, warnings heeded (P3, P11); governance works (P10, C4).</desc>
+<style>
+  .bg{fill:#fbfbf9}
+  .t1{fill:#1b1b1d}.tm{fill:#5f5f66}.hd{fill:#5f5f66;font-size:11px;letter-spacing:.08em}
+  .ta{fill:#2140c4}.tf{fill:#fbfbf9}.tag{fill:#5f5f66;font-size:10px}.taga{fill:#2140c4;font-size:10px}
+  .and{fill:#5f5f66;font-size:11px;font-style:italic}
+  .bp{fill:#ffffff;stroke:#c4c4bf;stroke-width:1}
+  .bc{fill:#ffffff;stroke:#2140c4;stroke-width:1.5}
+  .bf{fill:#2140c4;stroke:#2140c4}
+  .be{fill:none;stroke:#c4c4bf;stroke-width:1;stroke-dasharray:4 3}
+  .ar{stroke:#5f5f66;stroke-width:1.2;fill:none}
+  #h path{fill:#5f5f66}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0e0e10}.t1{fill:#e9e9e6}.tm,.hd,.tag,.and{fill:#a5a5ad}
+    .ta,.taga{fill:#93a6ff}.tf{fill:#0e0e10}
+    .bp{fill:#16161a;stroke:#4a4a50}.bc{fill:#16161a;stroke:#93a6ff}
+    .bf{fill:#93a6ff;stroke:#93a6ff}.be{stroke:#4a4a50}
+    .ar{stroke:#a5a5ad}#h path{fill:#a5a5ad}
+  }
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect class="bg" width="1080" height="636"/>
+<text class="hd" x="24.0" y="30">A · CAPABILITY</text>
+<text class="hd" x="287.0" y="30">B · ALIGNMENT</text>
+<text class="hd" x="550.0" y="30">C · OUTCOME</text>
+<text class="hd" x="813.0" y="30">D · RESPONSE</text>
+<rect class="bp" x="24.0" y="44.0" width="243.0" height="66.0"/>
+<text class="t1" x="34.0" y="65.0">Labs are building</text>
+<text class="t1" x="34.0" y="81.0">autonomous agents, not</text>
+<text class="t1" x="34.0" y="97.0">just tools</text>
+<text class="tag" x="261.0" y="56.0" text-anchor="end">P1</text>
+<rect class="bp" x="24.0" y="122.0" width="243.0" height="50.0"/>
+<text class="t1" x="34.0" y="143.0">Capability keeps rising</text>
+<text class="t1" x="34.0" y="159.0">with no ceiling seen</text>
+<text class="tag" x="261.0" y="134.0" text-anchor="end">P2</text>
+<rect class="bp" x="24.0" y="200.0" width="243.0" height="50.0"/>
+<text class="t1" x="34.0" y="221.0">AI now speeds up AI</text>
+<text class="t1" x="34.0" y="237.0">research</text>
+<text class="tag" x="261.0" y="212.0" text-anchor="end">P3</text>
+<path class="ar" d="M145.5,268.0 L145.5,300.0" marker-end="url(#h)"/>
+<rect class="bc" x="24.0" y="302.0" width="243.0" height="66.0"/>
+<text class="ta" x="34.0" y="323.0" font-weight="600">Superhuman AI agents are</text>
+<text class="ta" x="34.0" y="339.0" font-weight="600">plausible within years</text>
+<text class="taga" x="261.0" y="314.0" text-anchor="end">C1</text>
+<rect class="bp" x="287.0" y="44.0" width="243.0" height="66.0"/>
+<text class="t1" x="297.0" y="65.0">We train these systems;</text>
+<text class="t1" x="297.0" y="81.0">we can't specify their</text>
+<text class="t1" x="297.0" y="97.0">goals</text>
+<text class="tag" x="524.0" y="56.0" text-anchor="end">P4</text>
+<rect class="bp" x="287.0" y="122.0" width="243.0" height="66.0"/>
+<text class="t1" x="297.0" y="143.0">Most goals reward gaining</text>
+<text class="t1" x="297.0" y="159.0">power and avoiding</text>
+<text class="t1" x="297.0" y="175.0">shutdown</text>
+<text class="tag" x="524.0" y="134.0" text-anchor="end">P5</text>
+<rect class="bp" x="287.0" y="200.0" width="243.0" height="66.0"/>
+<text class="t1" x="297.0" y="221.0">Tests can't yet tell</text>
+<text class="t1" x="297.0" y="237.0">aligned from seeming</text>
+<text class="t1" x="297.0" y="253.0">aligned</text>
+<text class="tag" x="524.0" y="212.0" text-anchor="end">P6</text>
+<path class="ar" d="M408.5,268.0 L408.5,300.0" marker-end="url(#h)"/>
+<rect class="bc" x="287.0" y="302.0" width="243.0" height="66.0"/>
+<text class="ta" x="297.0" y="323.0" font-weight="600">They will likely have</text>
+<text class="ta" x="297.0" y="339.0" font-weight="600">unintended goals,</text>
+<text class="ta" x="297.0" y="355.0" font-weight="600">undetected</text>
+<text class="taga" x="524.0" y="314.0" text-anchor="end">C2</text>
+<rect class="bp" x="550.0" y="44.0" width="243.0" height="50.0"/>
+<text class="t1" x="560.0" y="65.0">A large capability edge</text>
+<text class="t1" x="560.0" y="81.0">is decisive in conflict</text>
+<text class="tag" x="787.0" y="56.0" text-anchor="end">P7</text>
+<rect class="bp" x="550.0" y="122.0" width="243.0" height="50.0"/>
+<text class="t1" x="560.0" y="143.0">We are giving AI the</text>
+<text class="t1" x="560.0" y="159.0">access it would need</text>
+<text class="tag" x="787.0" y="134.0" text-anchor="end">P8</text>
+<rect class="bp" x="550.0" y="200.0" width="243.0" height="50.0"/>
+<text class="t1" x="560.0" y="221.0">Losing control would be</text>
+<text class="t1" x="560.0" y="237.0">hard to reverse</text>
+<text class="tag" x="787.0" y="212.0" text-anchor="end">P9</text>
+<path class="ar" d="M671.5,268.0 L671.5,300.0" marker-end="url(#h)"/>
+<rect class="bc" x="550.0" y="302.0" width="243.0" height="66.0"/>
+<text class="ta" x="560.0" y="323.0" font-weight="600">Misaligned superhuman AI</text>
+<text class="ta" x="560.0" y="339.0" font-weight="600">would take control for</text>
+<text class="ta" x="560.0" y="355.0" font-weight="600">good</text>
+<text class="taga" x="787.0" y="314.0" text-anchor="end">C3</text>
+<rect class="bp" x="813.0" y="44.0" width="243.0" height="50.0"/>
+<text class="t1" x="823.0" y="65.0">Competition rewards speed</text>
+<text class="t1" x="823.0" y="81.0">over caution</text>
+<text class="tag" x="1050.0" y="56.0" text-anchor="end">P10</text>
+<rect class="bp" x="813.0" y="122.0" width="243.0" height="66.0"/>
+<text class="t1" x="823.0" y="143.0">Warning signs are</text>
+<text class="t1" x="823.0" y="159.0">ambiguous and haven't</text>
+<text class="t1" x="823.0" y="175.0">slowed things</text>
+<text class="tag" x="1050.0" y="134.0" text-anchor="end">P11</text>
+<rect class="bp" x="813.0" y="200.0" width="243.0" height="66.0"/>
+<text class="t1" x="823.0" y="221.0">Safety and governance</text>
+<text class="t1" x="823.0" y="237.0">move slower than</text>
+<text class="t1" x="823.0" y="253.0">capability</text>
+<text class="tag" x="1050.0" y="212.0" text-anchor="end">P12</text>
+<path class="ar" d="M934.5,268.0 L934.5,300.0" marker-end="url(#h)"/>
+<rect class="bc" x="813.0" y="302.0" width="243.0" height="66.0"/>
+<text class="ta" x="823.0" y="323.0" font-weight="600">By default, we won't fix</text>
+<text class="ta" x="823.0" y="339.0" font-weight="600">this in time</text>
+<text class="taga" x="1050.0" y="314.0" text-anchor="end">C4</text>
+<path class="ar" d="M145.5,370.0 L372.0,410.0" marker-end="url(#h)"/>
+<path class="ar" d="M408.5,370.0 L484.0,410.0" marker-end="url(#h)"/>
+<path class="ar" d="M671.5,370.0 L596.0,410.0" marker-end="url(#h)"/>
+<path class="ar" d="M934.5,370.0 L708.0,410.0" marker-end="url(#h)"/>
+<text class="and" x="540.0" y="394.0" text-anchor="middle">all four together</text>
+<rect class="bf" x="260.0" y="412.0" width="560.0" height="34.0"/>
+<text class="tf" x="540.0" y="433.0" text-anchor="middle" font-weight="600">Catastrophe: humans permanently lose control of their future</text>
+<text class="hd" x="24" y="482">WHERE SCEPTICS PUSH BACK</text>
+<rect class="be" x="24.0" y="494.0" width="243.0" height="34.0"/>
+<text class="tm" x="34.0" y="515.0">Progress stalls</text>
+<text class="tag" x="261.0" y="506.0" text-anchor="end">vs P2,P3</text>
+<rect class="be" x="287.0" y="494.0" width="243.0" height="34.0"/>
+<text class="tm" x="297.0" y="515.0">Tools, not agents</text>
+<text class="tag" x="524.0" y="506.0" text-anchor="end">vs P1,P5</text>
+<rect class="be" x="287.0" y="536.0" width="243.0" height="34.0"/>
+<text class="tm" x="297.0" y="557.0">Alignment by default</text>
+<text class="tag" x="524.0" y="548.0" text-anchor="end">vs P4,C2</text>
+<rect class="be" x="287.0" y="578.0" width="243.0" height="34.0"/>
+<text class="tm" x="297.0" y="599.0">We can catch it</text>
+<text class="tag" x="524.0" y="590.0" text-anchor="end">vs P6</text>
+<rect class="be" x="550.0" y="494.0" width="243.0" height="34.0"/>
+<text class="tm" x="560.0" y="515.0">Defence keeps pace</text>
+<text class="tag" x="787.0" y="506.0" text-anchor="end">vs P7,P9</text>
+<rect class="be" x="813.0" y="494.0" width="243.0" height="50.0"/>
+<text class="tm" x="823.0" y="515.0">Slow takeoff,</text>
+<text class="tm" x="823.0" y="531.0">warnings heeded</text>
+<text class="tag" x="1050.0" y="506.0" text-anchor="end">vs P3,P11</text>
+<rect class="be" x="813.0" y="552.0" width="243.0" height="34.0"/>
+<text class="tm" x="823.0" y="573.0">Governance works</text>
+<text class="tag" x="1050.0" y="564.0" text-anchor="end">vs P10,C4</text>
+</svg>

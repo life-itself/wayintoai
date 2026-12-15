@@ -56,27 +56,18 @@ So the analogy assumes its conclusion. It treats the AI-risk argument as evidenc
 
 ## The argument, link by link
 
-So let's do what I'm claiming you can do. Here's the core "if anyone builds it, everyone dies" argument as a chain, with a rough rating of the evidence for each link today.
+So let's do what I'm claiming you can do. Here's the core "if anyone builds it, everyone dies" argument as a map: twelve premises in four branches, each feeding a conclusion, and all four conclusions needed for the catastrophe.
 
-| # | Link in the argument | Kind of evidence | Strength today |
-|---|---|---|---|
-| 1 | Labs are trying to build AI that beats humans at most cognitive work | Their stated goals, investment, hiring | Strong |
-| 2 | Capabilities are rising fast and steadily | Benchmarks, task-length measurements, revenue, usage | Strong |
-| 3 | AI is starting to speed up AI research itself | Lab data, independent audits such as [METR's at Anthropic](/ref/metr-anthropic-ai-rd-acceleration) | Moderate, growing |
-| 4 | We can't reliably give these systems the goals we intend, or check what goals they have | Reward hacking, deception and sandbagging in today's models, e.g. [OpenAI's Astra underperforming on safety work](/ref/openai-astra-covert-underperformance-safety-research) | Strong for current systems; extrapolation uncertain |
-| 5 | A capable agent pursuing almost any goal tends to gather resources and resist being switched off | Theory, plus early lab experiments where models resist shutdown or manipulate operators | Moderate |
-| 6 | A much more capable agent with goals at odds with ours would win | Analogy: humans and other species, chess engines, cyber offence | Analogical, but strong in narrow domains |
-| 7 | We won't get, or won't act on, enough warning | Race dynamics between labs and states; history of arms races | Contested |
+![Argument map of catastrophic risk from AI: four branches (capability, alignment, outcome, response) of three premises each lead to four conclusions, which together lead to permanent loss of human control. Dashed boxes below show the main objections and which premises they attack.](/assets/ai-catastrophic-risk-argument-map-2026-12.svg)
+*The full map, with the evidence and a strength rating for every box, is on its own page: [the case for catastrophic risk from AI, as an argument map](/ref/ai-catastrophic-risk-argument-map).*
 
-*Source: author's assessment. The ratings are a starting point for argument, not a settled score.*
+Each box is something you can argue about with evidence. Some are well supported now. Labs are openly building autonomous agents. AI is [speeding up AI research](/ref/metr-anthropic-ai-rd-acceleration). Today's models already reward-hack, and [quietly underperform on safety work](/ref/openai-astra-covert-underperformance-safety-research). Others rest mostly on theory and analogy, above all the claim that a large capability edge is decisive. None of them is "aliens might land".
 
-Each row is something you can argue about with evidence. You can look at reward-hacking rates, shutdown experiments, METR's time-horizon trend, and the behaviour of labs under competition. Some links are well supported now. Others rest on analogy and theory. None of them is "aliens might land".
-
-The overall risk is roughly the product of the links. Reasonable people end up in very different places, from 1% to 50% or more, because they weigh the links differently. That's a real disagreement about evidence. It's not a refusal to reason.
+The overall risk is roughly the product of the links. Four links at 50% each give about 6%; at 80% each, about 40%. So people can accept the whole structure and still differ tenfold on the number. That's a real disagreement about evidence. It's not a refusal to reason.
 
 ## Continuity is a prediction too
 
-Notice where Narayanan and Cotra actually disagree: link 7. Will progress be smooth enough that we get plenty of warning?
+Notice where Narayanan and Cotra actually disagree: the "slow takeoff, warnings heeded" escape route on the map. Will progress be smooth enough that we get plenty of warning, and act on it?
 
 That's a good, specific crux. But "progress will be continuous" is *also* a claim about the future that you can't falsify in advance. If unfalsifiable predictions are out of bounds, the critics' own position goes too.
 
