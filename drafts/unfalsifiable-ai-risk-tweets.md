@@ -29,13 +29,13 @@ Argue with the links, not with the idea of links: [link]
 4. Aliens fail as an analogy because every link is empty. With AI we're deliberately building it, capabilities are measured monthly, and today's models already reward-hack and sandbag.
 5. I set out the "if anyone builds it" argument link by link, with the evidence for each. Disagree with the links: that's a real debate. [link]
 
-## Irony angle (quote-tweet Mitchell)
+## Falling-man angle (reply to the "no misalignment yet" argument)
 
-The thread this started from argues "models got more powerful and we haven't seen much misalignment, so relax."
+"Models got more powerful and we haven't seen much misalignment, so what's the problem?"
 
-That's an argument from evidence about AI risk. Which is exactly what "it's unfalsifiable, like aliens" says can't exist.
+That's the man who jumps off a skyscraper and says, at every floor, "so far, so good."
 
-Argue with the links, not with the idea of links: [link]
+The real question: what warning signs would you expect before a crash, and are you seeing them?
 
 ## Reply to Melanie Mitchell (impossible-standard angle)
 
