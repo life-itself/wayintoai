@@ -39,6 +39,7 @@ showEditLink: false
 <section class="wai__section">
 <h2>Recently selected</h2>
 <div class="wai__list">
+<a href="/ref/states-sue-ai-labs-high-risk-ai"><span class="wai__date">16 Dec 2026</span><span class="wai__title">Four US states sue to halt high-risk AI until it is shown to be safe</span><span class="wai__kind">understand</span></a>
 <a href="/ref/openai-schanuel-abc-erh-12-dec"><span class="wai__date">12 Dec 2026</span><span class="wai__title">OpenAI proves Schanuel, abc and the Extended Riemann Hypothesis, with Lean</span><span class="wai__kind">understand</span></a>
 <a href="/ref/gpt-6-3-astra"><span class="wai__date">11 Dec 2026</span><span class="wai__title">GPT-6.3 Astra: top scores at a fraction of the cost, plus native audio and video</span><span class="wai__kind">understand</span></a>
 <a href="/ref/anthropic-acceleration-in-ai-capabilities"><span class="wai__date">10 Dec 2026</span><span class="wai__title">Anthropic economists: superhuman AI likely by end of 2028</span><span class="wai__kind">understand</span></a>
