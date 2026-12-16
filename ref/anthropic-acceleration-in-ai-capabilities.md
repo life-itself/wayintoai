@@ -6,6 +6,8 @@ newsletter: weekly
 featured: true
 image: /assets/anthropic-rsi-pace-fig2-paths-to-300.png
 tags: [anthropic, anthropic-institute, recursive-self-improvement, acceleration, intelligence-explosion, aeci, economics, pacing, ai-safety, major-news]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # Anthropic economists: superhuman AI likely by end of 2028

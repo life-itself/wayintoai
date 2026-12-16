@@ -5,6 +5,8 @@ author: OpenAI
 tags: [ai, mathematics, openai, proofs, lean, formal-verification, riemann-hypothesis, abc-conjecture, schanuel-conjecture, transcendence, number-theory, vojta, zilber-pink]
 newsletter: weekly
 featured: true
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # OpenAI proves Schanuel, abc and the Extended Riemann Hypothesis, with Lean

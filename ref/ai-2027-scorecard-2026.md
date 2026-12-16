@@ -3,6 +3,8 @@ created: 2026-12-14
 author: Rufus Pollock
 newsletter: weekly
 tags: [ai-2027, forecasting, scorecard, ai-futures-project, timelines, recursive-self-improvement, ai-risk, daniel-kokotajlo]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # AI 2027 at the end of 2026: how its predictions have held up

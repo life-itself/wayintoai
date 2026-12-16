@@ -6,6 +6,8 @@ newsletter: weekly
 featured: true
 image: /assets/states-v-openai-complaint-page-1-2026-12-16.png
 tags: [lawsuit, ai-policy, ai-regulation, us-politics, attorneys-general, openai, anthropic, google, meta, spacex, deepseek, alibaba, recursive-self-improvement, whistleblowing, loss-of-control, ai-pause, major-news]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # Four US states sue to halt high-risk AI until it is shown to be safe

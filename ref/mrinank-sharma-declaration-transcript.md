@@ -3,6 +3,8 @@ created: 2026-12-16
 original_date: 2026-12-16
 author: Mrinank Sharma
 tags: [anthropic, mrinank-sharma, declaration, transcript, primary-source, lawsuit, whistleblowing, responsible-scaling-policy, asl-3, ai-safety, lab-governance]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # Transcript: declaration of Mrinank Sharma, Exhibit 14 in Rhode Island v. OpenAI

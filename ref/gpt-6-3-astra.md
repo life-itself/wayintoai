@@ -6,6 +6,8 @@ newsletter: weekly
 featured: true
 image: /assets/gpt-6-3-astra-terminal-bench-cost.svg
 tags: [openai, gpt-6, model-release, frontier-models, benchmarks, pricing, efficiency, multimodal, video, audio, long-running-agents, cybersecurity, ai-self-improvement, alignment, major-news]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # GPT-6.3 Astra: top scores at a fraction of the cost, plus native audio and video

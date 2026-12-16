@@ -4,6 +4,8 @@ description: "How can you put a number on p(doom) for something that has never h
 date: 2026-12-15
 authors: [rufus-pollock]
 tags: [ai-risk, epistemics, falsifiability, p-doom, ai-safety]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 "What's your p(doom)?" is a common question in AI circles: your probability that AI leads to catastrophe. And a common sceptical reply is: how can you possibly put a number on that? It has never happened. You can't run the experiment. It's speculation about the future, and you can't reason about that.

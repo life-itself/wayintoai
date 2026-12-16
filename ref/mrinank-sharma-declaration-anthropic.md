@@ -4,6 +4,8 @@ original_date: 2026-12-16
 author: Mrinank Sharma
 newsletter: weekly
 tags: [anthropic, mrinank-sharma, whistleblowing, lawsuit, responsible-scaling-policy, asl-3, claude-opus-4, ai-safety, lab-governance, dario-amodei, change-of-heart, people]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # Anthropic's former safeguards lead, under oath: it is not trustworthy enough for the power it holds
