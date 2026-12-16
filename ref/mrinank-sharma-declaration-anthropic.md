@@ -19,6 +19,16 @@ Mrinank Sharma led the Anthropic team that built defences against AI-assisted bi
 - **His post**: [Why I Believe Anthropic Is Not Trustworthy](https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy) (Substack, 16 Dec 2026)
 - **On X**: [Sharma's thread](https://x.com/MrinankSharma/status/2133246386179097063) · [trending story](https://x.com/i/trending/2133302126650749062)
 
+## What he posted
+
+> I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was to make defences against AI-assisted bioterrorism.
+>
+> It is my view that Anthropic is not sufficiently trustworthy to be holding the power it does in the world. I believe the technology that Anthropic is building is endangering life on this planet, could yield to wide-scale loss of human life. I think Anthropic is neither acting in integrity nor behaving in a trustworthy way. I am deeply concerned. I believe the crisis we are facing is fundamentally a crisis of human integrity, of being willing to look directly and reckon with what we are involved with, and make difficult choices.
+>
+> In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic. My sworn statement explains why and includes information I was unable to share earlier.
+
+*[Mrinank Sharma on X](https://x.com/MrinankSharma/status/2133246386179097063), 16 December 2026.*
+
 ## Who he is
 
 Sharma worked at Anthropic from July 2023 to 9 February 2026, first as a contractor. He led the group that became the Safeguards Research Team from May 2024 to May 2025 and co-led its Constitutional Classifiers, the filters that block dangerous requests. He did not volunteer the statement: Kentucky's attorney general demanded it on 4 November. He signed it on 12 November under penalty of perjury. He says he holds Anthropic equity worth millions.
