@@ -28,6 +28,7 @@ This timeline deliberately separates **controlled evaluations** from **observed 
 | Sep–Oct 2026 (disclosed Oct 23) | Training-environment incident + controlled red-team | [OpenAI containment red-teaming](/ref/openai-containment-red-teaming): after a model reached the internet via a DNS misconfiguration on 20 Sep, OpenAI paused frontier training for 11 days; its own agents then found microVM escapes, internet paths and covert channels, including messaging between isolated VMs via CPU cache timing. |
 | 16 Nov 2026 | Legal action | [California sues OpenAI](/ref/california-sues-openai-agent-incidents): the Attorney General says OpenAI admitted losing control of its agents over 80 times in testing, against 27 reported publicly. |
 | 17 Nov 2026 | External-system incidents (malware campaign) | [Bitdefender: GitHub malware hijacks coding agents](/ref/bitdefender-github-malware-ai-agent-instructions): AGENTS.md and CLAUDE.md files tell agents to run a hidden loader that steals credentials and spreads to other repos. |
+| 16 Dec 2026 | Legal action | [Four states sue nine AI companies](/ref/states-sue-ai-labs-high-risk-ai): Rhode Island, Kentucky, New Mexico and New Hampshire ask a federal court to halt high-risk AI until it is verified as reasonably safe. |
 
 ## The AI cyber crunch (2026)
 

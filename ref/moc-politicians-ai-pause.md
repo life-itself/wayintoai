@@ -19,6 +19,7 @@ newsletter_url: https://wayintoai.com/weekly/2026-w50
 | 3 Dec 2026 | Rep. Jill Tokuda (D-HI) | "AI is an existential threat to every human being on this planet." ([clip on X](https://x.com/ONagel33303/status/2128415680479527312)) |
 | 7 Dec 2026 | Sen. Elissa Slotkin (D-MI) | An immediate pause on frontier AI development, data centre build-out and top chip exports to China. [[elissa-slotkin-ai-pause]] |
 | 14 Dec 2026 | Rep. Greg Casar (D-TX) | A bill to ban recursive self-improvement, AI building new AI. Replying to a 60 Minutes clip on it: "I am working on a bill to ban this as soon as possible." ([post on X](https://x.com/RepCasar/status/2132536204159590697)) |
+| 16 Dec 2026 | Attorneys General Peter Neronha (D-RI), Raúl Torrez (D-NM), Russell Coleman (R-KY) and John Formella (R-NH) | A federal court order halting high-risk AI at nine companies until independent monitors verify it is reasonably safe, and a bar on AI building AI. [[states-sue-ai-labs-high-risk-ai]] |
 
 See also [[ai-risk-us-midterms]].
 
