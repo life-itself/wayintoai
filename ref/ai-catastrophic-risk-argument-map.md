@@ -3,6 +3,8 @@ created: 2026-12-15
 title: "The case for catastrophic risk from AI, as an argument map"
 description: The core argument that advanced AI could cause humans to permanently lose control, broken into twelve premises and four conclusions, with the evidence for each link and where sceptics push back.
 tags: [ai-risk, argument-map, ai-safety, alignment, loss-of-control, p-doom, epistemics]
+newsletter_sent: 2026-12-16
+newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
 # The case for catastrophic risk from AI, as an argument map

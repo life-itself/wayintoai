@@ -6,7 +6,8 @@ the [CRM project guide](../../crm/guides/send-newsletter.md).
 
 An authorized operator or agent can prepare the issue and create an unsent
 Resend draft. Every send needs explicit human approval of the final rendered
-message, sender, exact eligible audience and immediate timing. Editorial
+message, sender, audience (everyone opted in to Way Into AI when Resend sends)
+and immediate timing. Editorial
 `status: approved` alone does not authorize a broadcast.
 
 ## Installed operator setup
@@ -14,7 +15,7 @@ message, sender, exact eligible audience and immediate timing. Editorial
 Run from `/Users/rgrp/src/life-itself/wayintoai` on the existing operator machine.
 The private profile is `~/.config/crm/newsletter-profiles/way-into-ai.json`.
 It uses the existing production audience and sender
-`Way Into AI Weekly <wayintoai@lifeitself.org>` (the sender name carries the brand, so subjects stay unbranded). Credentials, audience details,
+`Way Into AI Weekly <wayintoai@lifeitself.org>` (the sender name carries the brand, so subjects stay unbranded). Credentials,
 authorization records and the issue ledger stay outside Git. The profile's
 authorization reference records the scope; it is not final send approval.
 
@@ -52,17 +53,17 @@ To schedule instead of sending on approval, add
 09:00 in Copenhagen in summer time, which runs to late October, so 11:00
 there in October is 09:00Z) to `prepare`. Approval then covers that time, and `status`
 shows `scheduled` until it goes out. Run `send` at least a minute before the
-scheduled time. Recipients are fixed when `send` runs, not when the email goes
+scheduled time. Resend picks the recipients when the email goes
 out. Cancelling after `send` is final for the issue key, so
 pick the time before approving. See the CRM guide for details.
 
 Review the returned private `preview.html`, neighboring `email.txt` and
 `review.json`. Check links resolve (including the public issue page), any
 table at 375px phone width, caveats survive, the body is in the word range,
-and in `review.json` the sender, subject, exact eligible addresses, exclusions
+and in `review.json` the sender, subject, `audience` Topic (Way Into AI)
 and `scheduledAt` (`null`, or the intended time). A local preview does
-not prove inbox rendering. Do not put audience-bearing output in Git or shared
-logs.
+not prove inbox rendering. Resend filters by opt-in, unsubscribe and suppression
+itself, so there is no recipient list or count to check.
 
 ## Approval, send and recovery
 
@@ -78,8 +79,11 @@ node "$newsletter_cli" send --newsletter way-into-ai --issue-key weekly-2026-w40
 node "$newsletter_cli" status --newsletter way-into-ai --issue-key weekly-2026-w40
 ```
 
-Any content, audience, mapping or timing change requires fresh review and
-approval. On timeout or unknown outcome, use `status` for the same issue and
+Any content, mapping or timing change requires fresh review and
+approval. If Resend refuses a send, the CLI prints
+the reason and keeps the approval: fix the cause and run `send` again. Broadcasts
+are blocked for the whole account when it has more contacts than the Resend plan
+allows (1,000 as of 2026-12-16). On timeout or unknown outcome, use `status` for the same issue and
 retain the ledger. Never create a new key or repeat a provider send to recover.
 Provider acceptance and broadcast `sent` are distinct from recipient delivery.
 
@@ -101,4 +105,4 @@ from preparation through sending; update sent metadata afterward. Follow-up
 
 The routine can automate preparation, unsent drafting, checks, receipt recording
 after real approval, sending and bookkeeping. Human approval of the exact
-message and current audience remains the send gate.
+message remains the send gate.
