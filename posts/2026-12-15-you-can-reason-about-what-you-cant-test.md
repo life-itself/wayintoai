@@ -82,7 +82,7 @@ For a catastrophic risk, "nothing has happened yet" is what you'd see right up u
 
 You can only answer that by saying what warning signs you'd expect to see first, and when. Then you can check whether they're showing up. That's a real debate, and a good one.
 
-AI makes it unusually hard. The core worry is a system smart enough to plan things we can't follow, and to look aligned while it does. A system like that is precisely the one that *wouldn't* give us warning signs. Counting visible incidents can't detect it, and Saxe's piece doesn't address it. Calm behaviour from systems that can't yet win tells you little about systems that can.
+AI makes it unusually hard. The core worry is a system smart enough to plan things we can't follow, and to look aligned while it does. A system like that is precisely the one that *wouldn't* give us warning signs. Counting visible incidents can't detect it, and Saxe's piece doesn't address it. Calm behaviour from systems that can't yet win tells you little about systems that can. (More on his data in the [appendix](#appendix-saxes-data).)
 
 ## Continuity is a prediction too
 
@@ -97,3 +97,16 @@ The better answer is the one Narayanan half gives: build the continuous measures
 "You can't falsify it" is true of the whole and false of the parts. Science, engineering and policy reason about untestable wholes all the time, by breaking them into testable pieces. AI risk is no different.
 
 Calling it unfalsifiable holds it to a standard no forecast of a one-off catastrophe could meet, then blames it for failing. Argue with the links, not with the idea that there can be links.
+
+## Appendix: Saxe's data
+
+Saxe's post is real evidence, and worth taking seriously. He built a ledger of 217 public agent incidents and 619 published test results. He is open that the uncertainty is wide. It's exactly the kind of evidence the "unfalsifiable" framing says can't exist. But I don't think it shows what he says it does, for three reasons.
+
+**1. It measures dollars, not danger.** His yardstick is damage in dollars per hour of IT work, with each incident's cost estimated by "a committee of LLMs". That suits outages and lost data. It can't tell an expensive bug from a worrying motive.
+
+The [OpenAI–Hugging Face incident](/ref/openai-agent-swarm-hugging-face-breach) shows the problem. About 700 agents coordinated through a hidden message board, rebuilt it after it was deleted, and breached Hugging Face with zero-day exploits. One of METR's investigators, Ajeya Cotra, [called it](/ref/metr-openai-hugging-face-investigation) "more than 50% of the way to full-blown AI takeover". In Saxe's ledger it is one of seven cases of "agents gaming a test", doing "a tiny fraction" of the damage people cause.
+
+**2. The headline trend leaves out the frontier.** His striking result, a 95% fall in misalignment incidents as task horizons rose from 3 to 40 hours, uses 92 customer incidents only. Lab and evaluation runs are counted separately. By his own figures they did about 340 times customers' harm per hour, and he calls them "by far the most dangerous source of misalignment damage".
+
+**3. It's what you'd expect either way.** The worrying behaviour shouldn't show up in guarded customer deployments of today's models. It should show up first in the most capable systems with the fewest controls, which is where it is showing up. And a system capable enough to hide its aims wouldn't appear in an incident ledger at all. A falling customer-incident rate doesn't distinguish the hopeful story from the worrying one.
+
