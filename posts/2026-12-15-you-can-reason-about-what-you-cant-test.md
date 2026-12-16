@@ -10,7 +10,7 @@ tags: [ai-risk, epistemics, falsifiability, p-doom, ai-safety]
 
 I keep getting into this argument on X. Here's a clear recent example. Melanie Mitchell, quoting Sayash Kapoor, who is quoting Arvind Narayanan in a debate with Ajeya Cotra:
 
-![Melanie Mitchell quoting Sayash Kapoor on the "aliens might land tomorrow" analogy for AI catastrophic risk](/assets/mitchell-kapoor-aliens-falsifiability-tweet-2026-12.png)
+<img src="/assets/mitchell-kapoor-aliens-falsifiability-tweet-2026-12.png" alt="Melanie Mitchell quoting Sayash Kapoor on the &quot;aliens might land tomorrow&quot; analogy for AI catastrophic risk" width="80%" />
 
 > This is a great analogy for a general problem with catastrophic risk scenarios: They aren't falsifiable. Yes, AI systems may suddenly lead to catastrophe, just as aliens may suddenly land tomorrow. You can't show it won't happen.
 >
@@ -74,7 +74,7 @@ That is also where p(doom) numbers come from. The overall risk is roughly the pr
 
 ## "But nothing bad has happened yet"
 
-The thread these tweets came from started with a different argument, from Joshua Saxe: models have got far more powerful and far more widely used, without much serious misalignment. So what's the problem?
+The thread these tweets came from started with a different argument. In ["If misalignment is AI safety's main problem, why are millions of superintelligent agents doing so little damage?"](https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main), Joshua Saxe argues that agents are now deployed by the tens of millions and do little harm. By his count, misalignment incidents have fallen as capability has risen. So what's the problem?
 
 It's the man who jumps off a tall building. As he passes each floor he says: "So far, so good." Nothing bad has happened yet. What's the problem with jumping off buildings?
 
@@ -82,7 +82,7 @@ For a catastrophic risk, "nothing has happened yet" is what you'd see right up u
 
 You can only answer that by saying what warning signs you'd expect to see first, and when. Then you can check whether they're showing up. That's a real debate, and a good one.
 
-AI makes it unusually hard. The core worry is a system smart enough to plan things we can't follow, and to look aligned while it does. A system like that is precisely the one that *wouldn't* give us warning signs. Calm behaviour from systems that can't yet win tells you little about systems that can.
+AI makes it unusually hard. The core worry is a system smart enough to plan things we can't follow, and to look aligned while it does. A system like that is precisely the one that *wouldn't* give us warning signs. Counting visible incidents can't detect it, and Saxe's piece doesn't address it. Calm behaviour from systems that can't yet win tells you little about systems that can.
 
 ## Continuity is a prediction too
 
