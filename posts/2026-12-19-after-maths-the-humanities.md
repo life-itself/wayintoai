@@ -2,6 +2,8 @@
 title: "Maths was the canary. History is next."
 description: "In two posts, two days apart, AI helped turn up new records of Shakespeare and possible ones of Chaucer and Milton. It reminds me of maths in July."
 date: 2026-12-19
+featured: true
+newsletter: weekly
 authors: [rufus-pollock]
 ---
 
