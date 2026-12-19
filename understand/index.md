@@ -13,6 +13,7 @@ AI is not only a new set of tools. It is changing how knowledge is made, how wor
 - [AI Security Incidents & Escalations →](/ref/moc-ai-security-incidents) — real incidents, research, and policy responses around increasingly autonomous systems.
 - [Is AI putting graduates out of work already? →](/ref/ai-graduates-employment) — early evidence on AI exposure and employment for recent graduates.
 - [AI and Mathematics →](/ref/moc-ai-and-mathematics) — a running record of what rapidly improving systems mean for research and discovery.
+- [After maths, AI discovery reaches other fields →](/ref/moc-ai-discovery-beyond-maths) — maths was the canary; history, physics and cryptography are next.
 
 ## Keep exploring
 
