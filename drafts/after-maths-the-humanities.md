@@ -34,4 +34,4 @@ If it were only maths, you could say maths is special: pure logic, easy to check
 
 So if your field runs on reading, searching and judging, I'd look hard at what has happened to mathematicians this year. I think maths as humans have practised it is ending. I don't know how long the other fields have.
 
-I'm [keeping a running list](/ref/moc-ai-discovery-beyond-maths) of the discoveries as they come in, field by field.
+I'm [keeping a running list](/ref/moc-ai-and-humanities) of AI discoveries in the humanities as they come in.

@@ -40,6 +40,6 @@ He does not conclude that historians are finished. Archive experience, tacit kno
 
 ## See also
 
-- [[moc-ai-discovery-beyond-maths]]
+- [[moc-ai-and-humanities]]
 - [[armstrong-claude-literary-discoveries]]: a non-historian read this post and tried the same thing
 - [[humphries-gpt-6-2-historical-discovery]]

@@ -48,6 +48,6 @@ Our read: this is the July 2026 moment in maths, when ordinary people began sett
 
 ## See also
 
-- [[moc-ai-discovery-beyond-maths]]
+- [[moc-ai-and-humanities]]
 - [[breen-shakespeare-1593-lawsuit-fable]]
 - [[moc-ai-and-mathematics]]

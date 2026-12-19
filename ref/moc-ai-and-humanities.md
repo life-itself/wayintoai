@@ -1,11 +1,11 @@
 ---
 created: 2026-12-19
-tags: [moc, ai-discovery, humanities, history, physics, cryptography, mathematics, research, future-of-work]
+tags: [moc, ai-discovery, humanities, history, literature, archives, research, future-of-work]
 ---
 
-# MOC: After maths, AI discovery reaches other fields
+# MOC: AI and the humanities
 
-Maths was the canary in the coal mine. This page tracks the same thing arriving elsewhere: AI making original discoveries, in field after field. For maths itself, see [[moc-ai-and-mathematics]].
+Maths was the canary in the coal mine. This page tracks the same thing arriving in the humanities: AI making original discoveries, so far mostly in history and literary history. For maths itself, see [[moc-ai-and-mathematics]].
 
 > **Rufus's note (2026-12-19):**  
 > What has been happening in maths is starting to happen in the humanities. You can really see the end of humans in maths coming for other areas. Maths is the canary in the coal mine.
@@ -20,8 +20,6 @@ In maths it took about five months to go from one notable AI proof (May 2026) to
 |---|---|---|
 | 18 Sep 2026 | History, codebreaking | [A Napoleonic cipher letter](https://carter.church/writeups/the-letter-to-marmont/), "unread for 217 years", is broken by GPT-6 Astra in about six hours of model time. The person running it had never broken a cipher |
 | 1 Oct 2026 | History | Benjamin Breen uses Opus 5.5 to find [an apparently unnoticed 1615 sighting of the dodo](https://resobscura.substack.com/p/using-opus-55-to-discover-a-new-eyewitness) in Dutch ship's logs |
-| 16 Oct 2026 | Cryptography | [[anthropic-ecdsa-curve-origins\|Claude traces the NIST curve seeds]], a 29-year mystery, in under half an hour |
-| 26 Oct 2026 | Physics | [[herzog-stergiou-ai-physics-cft\|Agents pick, solve and write up a physics paper]]. The humans spend two weeks checking it |
 | 24 Nov 2026 | History | [[humphries-gpt-6-2-historical-discovery\|GPT-6.2 Astra names the artist of an 1808 sketchbook]] in 22 minutes, and points to the diary that confirms it |
 | 16 Dec 2026 | Literary history | [[breen-shakespeare-1593-lawsuit-fable\|Breen and Claude find a 1593 lawsuit naming Shakespeare]]; specialists confirm it |
 | 18 Dec 2026 | Literary history | [[armstrong-claude-literary-discoveries\|A non-historian's Claude agents]] turn up possible new records of Chaucer, Milton, Spenser and Rembrandt in a day |
@@ -42,12 +40,11 @@ In maths it took about five months to go from one notable AI proof (May 2026) to
 ## What to watch for
 
 - A find that changes an interpretation, not just adds a record.
-- AI choosing the question, as it already has in physics.
+- AI choosing the question, not just answering it.
 - Finds arriving in bulk, faster than specialists can check them.
 - The first historians to say what mathematicians said in October.
 
 ## Related
 
 - [[moc-ai-and-mathematics]]: the full maths record
-- [[moc-ai-and-cryptography]]
 - [OpenAI releases Fields Medal-level maths in bulk](/posts/2026-10-09-maths-goes-industrial): my October post, calling maths the canary
