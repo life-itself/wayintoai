@@ -46,5 +46,6 @@ In maths it took about five months to go from one notable AI proof (May 2026) to
 
 ## Related
 
+- [Maths was the canary. History is next.](/posts/2026-12-19-after-maths-the-humanities): my post on this
 - [[moc-ai-and-mathematics]]: the full maths record
 - [OpenAI releases Fields Medal-level maths in bulk](/posts/2026-10-09-maths-goes-industrial): my October post, calling maths the canary

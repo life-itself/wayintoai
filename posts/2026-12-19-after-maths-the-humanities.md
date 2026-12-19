@@ -3,7 +3,6 @@ title: "Maths was the canary. History is next."
 description: "In two posts, two days apart, AI helped turn up new records of Shakespeare and possible ones of Chaucer and Milton. It reminds me of maths in July."
 date: 2026-12-19
 authors: [rufus-pollock]
-publish: false
 ---
 
 In October, when OpenAI [released 719 maths papers in one go](/posts/2026-10-09-maths-goes-industrial), I wrote that maths was the canary, and that I was fairly sure the same thing was coming to other fields. In November a historian said GPT-6.2 had [solved a mystery he'd worked on for years](/ref/humphries-gpt-6-2-historical-discovery). Now there are two more cases, two days apart.
