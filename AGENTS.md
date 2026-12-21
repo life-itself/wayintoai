@@ -109,7 +109,7 @@ The guide lives in `use/knowledge-work/` (landing page `index.md`, chapters such
 
 ## Large files
 
-Never commit source documents (PDFs of papers, reports or books) to the repo: link to the original and an archive copy instead. Files in `assets/` should be under 1 MB. See **Source documents** in `SKILL.md`.
+By default, link to source documents (PDFs of papers, reports or books) and an archive copy rather than committing them. Commit a copy only when Rufus asks, or suggest it when a source might vanish. Keep files in `assets/` under about 1 MB and ask before committing anything larger. See **Source documents** in `SKILL.md`.
 
 ## Commit and push
 
