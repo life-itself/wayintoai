@@ -17,7 +17,7 @@ tags: [situational-awareness, forecasting, agi, intelligence-explosion, superint
 ## Links
 
 - **Website**: https://situational-awareness.ai/
-- **Full text (PDF)**: https://situational-awareness.ai/wp-content/uploads/2024/06/situationalawareness.pdf (cached locally: `assets/situational-awareness-paper-2024-06.pdf`)
+- **Full text (PDF)**: https://situational-awareness.ai/wp-content/uploads/2024/06/situationalawareness.pdf
 
 ## The argument
 
