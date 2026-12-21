@@ -107,6 +107,10 @@ The guide lives in `use/knowledge-work/` (landing page `index.md`, chapters such
 
 **Don't work from memory. Read SKILL.md when adding entries.**
 
+## Large files
+
+Never commit source documents (PDFs of papers, reports or books) to the repo: link to the original and an archive copy instead. Files in `assets/` should be under 1 MB. See **Source documents** in `SKILL.md`.
+
 ## Commit and push
 
 For content work (new refs, MoCs, logs, posts), always commit and push at the end without asking. This overrides the conservative Beads default below.

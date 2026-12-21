@@ -252,6 +252,8 @@ of Gmail (2M emails, 150K attachments) in a single Go binary.
 
 **Images the user supplies** (pasted into chat or as files): save to `assets/<slug>.png` (a pasted image is only on the clipboard; see the weekly-roundup skill for the `osascript` one-liner), embed near the top of the ref with descriptive alt text and a one-line italic caption.
 
+**Source documents (PDFs, papers, reports, books):** do not save a copy in the repo. Link to the original, and add a Wayback Machine snapshot (`https://web.archive.org/save/<url>`) if it might move or disappear. If you download a PDF to read it, keep it in a scratch directory outside the repo. `assets/` is only for files a page displays or offers for download, such as images, short clips and an occasional small document with no stable public copy. Keep each file under 1 MB, and check `git status` for stray large files before committing.
+
 **Screenshots:**
 - Only for web-based tools/platforms
 - Use screenshotit.app for automatic caching
