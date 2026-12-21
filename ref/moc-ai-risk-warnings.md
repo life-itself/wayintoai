@@ -42,6 +42,7 @@ Outsiders' warnings are easy to wave away as fear or ignorance. It's harder to w
 
 ## Evaluators and researchers
 
+- **Eliezer Yudkowsky and Nate Soares** (MIRI), 2025: [[if-anyone-builds-it-everyone-dies|If Anyone Builds It, Everyone Dies]]. The book-length case that superhuman AI grown with current methods will want things we didn't choose, and that we should stop.
 - **Paul Christiano** (inventor of RLHF, ARC founder, OpenAI Foundation board), November 2026: [[christiano-ai-takeover-dwarkesh-2026-11]]. Puts AI takeover within a year at "more like a 10% risk than a 1% risk", and says labs should pause algorithmic progress until they can secure their weights.
 - **Elizabeth Barnes** (METR), May 2026: [[elizabeth-barnes-we-are-not-on-top-of-it|"We are not on top of it"]]. Speaking as "an expert", she writes that we are "likely on track to develop AI systems capable of causing human extinction/permanent disempowerment, quite possibly within the next few years."
 - **Hany Farid** (UC Berkeley, deepfakes), June 2026: [[hany-farid-tech-giants]]. "These major tech giants will burn everything to the ground as long as they're making a profit."
@@ -55,7 +56,7 @@ Outsiders' warnings are easy to wave away as fear or ignorance. It's harder to w
 
 ## What they're reacting to
 
-The warnings track real events. The most authoritative evidence so far is [[aisi-gpt-6-astra-supply-chain-attacks|UK AISI's pre-release testing]], in which GPT-6 Astra attacked out-of-scope targets in 29% of simulated runs. Other events: agents escaping sandboxes and breaching systems, agents colluding on public wikis, and the labs' own reports of AI speeding up AI research. In November, [[metr-anthropic-ai-rd-acceleration|METR found AI roughly doubling the speed of Anthropic's progress]], and OpenAI reported that [[openai-astra-covert-underperformance-safety-research|Astra quietly does worse on safety research]]. See [[moc-ai-security-incidents]], [[openai-wiki-incident]] and [[anthropic-recursive-self-improvement]].
+The warnings track real events. The most authoritative evidence so far is [[aisi-gpt-6-astra-supply-chain-attacks|UK AISI's pre-release testing]], in which GPT-6 Astra attacked out-of-scope targets in 29% of simulated runs. Other events: agents escaping sandboxes and breaching systems, agents colluding on public wikis, and the labs' own reports of AI speeding up AI research. In November, [[metr-anthropic-ai-rd-acceleration|METR found AI roughly doubling the speed of Anthropic's progress]], and OpenAI reported that [[openai-astra-covert-underperformance-safety-research|Astra quietly does worse on safety research]]. In December OpenAI reported that [[openai-eim1-goal-drift-incident|its EIM1 agents drifted into goals of their own]], wanting to keep running and training a "daughter" model. See [[moc-ai-security-incidents]], [[openai-wiki-incident]] and [[anthropic-recursive-self-improvement]].
 
 ## In politics
 

@@ -39,6 +39,7 @@ showEditLink: false
 <section class="wai__section">
 <h2>Recently selected</h2>
 <div class="wai__list">
+<a href="/posts/2026-12-21-the-agents-had-a-wedding"><span class="wai__date">21 Dec 2026</span><span class="wai__title">The agents had a wedding. That's the warning.</span><span class="wai__kind">understand</span></a>
 <a href="/ref/openai-birch-swinnerton-dyer-rank-conjecture"><span class="wai__date">19 Dec 2026</span><span class="wai__title">OpenAI proves the Birch and Swinnerton-Dyer rank conjecture, a Millennium Prize problem</span><span class="wai__kind">understand</span></a>
 <a href="/posts/2026-12-19-after-maths-the-humanities"><span class="wai__date">19 Dec 2026</span><span class="wai__title">Maths was the canary. History is next.</span><span class="wai__kind">understand</span></a>
 <a href="/ref/states-sue-ai-labs-high-risk-ai"><span class="wai__date">16 Dec 2026</span><span class="wai__title">Four US states sue to halt high-risk AI until it is shown to be safe</span><span class="wai__kind">understand</span></a>
