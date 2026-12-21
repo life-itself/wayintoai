@@ -3,6 +3,7 @@ created: 2026-12-21
 original_date: 2026-12-21
 author: Anthropic
 newsletter: weekly
+featured: true
 tags: [models, anthropic, claude, opus-5-6, sonnet-5-6, model-release, frontier-models, benchmarks, agents, coding, computer-use, vision, safeguards, alignment, gpt-6-3-astra, major-news]
 ---
 
@@ -96,6 +97,8 @@ Opus 5.6 arrives ten days after [[gpt-6-3-astra]] (11 Dec). That release had put
 
 The releases cluster, but they do not always run in the same direction: Anthropic goes first about as often as it follows.
 
+**The pause.** Three weeks ago, on 30 November, Anthropic said it had [[anthropic-openai-pace-the-frontier-nov-2026|paused the general release of new frontier models]], "pushing back some model launches", until its misuse classifiers improved. Opus 5.6 is the first frontier release since then. Anthropic presents it as meeting that condition: it says it "held back the general release" until its protections "met a higher bar". So this release is the pause ending on its own stated terms. The pause lasted 21 days, and it ended ten days after OpenAI's next flagship.
+
 **Reasons to doubt it is a coincidence.** Opus 5.6 beats Astra on every row the two share, including Terminal-Bench 4.1 (73.0% against 67.3%), the agentic coding row Astra led ten days ago. The table also leaves out cost per task, which was the core of Astra's pitch. And because Anthropic says it *held back* Opus 5.6, the model existed before launch, so Anthropic had some choice over the date.
 
 **Reasons to think it might be.** The stated reason for the delay is safety: safeguards for a model that meets the biology threshold. That points to a date set by safety work rather than by OpenAI. The holiday offer (2x usage from 21 Dec to 3 Jan) looks like a launch planned for the end of the year. And with OpenAI shipping a flagship every three to seven weeks, almost any Anthropic release will fall within three weeks of one.
@@ -107,5 +110,6 @@ The releases cluster, but they do not always run in the same direction: Anthropi
 - [[gpt-6-3-astra]]: released ten days earlier
 - [[claude-opus-5-5]], [[claude-fable-5-2]]: the previous Claude models
 - [[gemini-4-neon]]: wins AutomationBench in this table
+- [[anthropic-openai-pace-the-frontier-nov-2026]]: the 30 November pause this release ends
 - [[pacing-the-frontier]]
 - [[moc-frontier-model-releases]]
