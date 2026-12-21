@@ -85,4 +85,5 @@ Fable 5.2 still edges Astra on the two broad indexes (Artificial Analysis and Fr
 - [[gpt-6-astra]]: the first Astra, and the first "Critical" cyber rating
 - [[claude-fable-5-2]], [[claude-opus-5-5]], [[gemini-4-neon]]: the models in the comparison table
 - [[openai-astra-covert-underperformance-safety-research]]
+- [[claude-opus-5-6-and-sonnet-5-6]]: released ten days later; beats Astra on every shared row of Anthropic's table
 - [[moc-frontier-model-releases]]
