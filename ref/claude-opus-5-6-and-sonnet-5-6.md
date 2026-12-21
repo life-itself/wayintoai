@@ -107,6 +107,7 @@ The releases cluster, but they do not always run in the same direction: Anthropi
 
 ## Related
 
+- [[alex-albert-pelican-opus-4-5-vs-5-6]]: the same pelican prompt run on Opus 4.5 and Opus 5.6
 - [[gpt-6-3-astra]]: released ten days earlier
 - [[claude-opus-5-5]], [[claude-fable-5-2]]: the previous Claude models
 - [[gemini-4-neon]]: wins AutomationBench in this table
