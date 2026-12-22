@@ -2,8 +2,8 @@
 created: 2026-12-02
 tags: [wisdom, ai-safety, ai-pace, alignment, ai-consciousness, seeds-of-renaissance, question-tree]
 featured: true
-newsletter_sent: 2026-12-16
-newsletter_url: https://wayintoai.com/weekly/2026-w51
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # Wisdom and AI

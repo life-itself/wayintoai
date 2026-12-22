@@ -5,6 +5,8 @@ author: Anthropic
 newsletter: weekly
 featured: true
 tags: [models, anthropic, claude, opus-5-6, sonnet-5-6, model-release, frontier-models, benchmarks, agents, coding, computer-use, vision, safeguards, alignment, gpt-6-3-astra, major-news]
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # Claude Opus 5.6 and Sonnet 5.6: top of the table again, ten days after GPT-6.3 Astra

@@ -5,6 +5,8 @@ date: 2026-12-19
 featured: true
 newsletter: weekly
 authors: [rufus-pollock]
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 In October, when OpenAI [released 719 maths papers in one go](/posts/2026-10-09-maths-goes-industrial), I wrote that maths was the canary, and that I was fairly sure the same thing was coming to other fields. In November a historian said GPT-6.2 had [solved a mystery he'd worked on for years](/ref/humphries-gpt-6-2-historical-discovery). Now there are two more cases, two days apart.

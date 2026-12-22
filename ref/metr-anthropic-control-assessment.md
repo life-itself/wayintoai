@@ -6,6 +6,8 @@ newsletter: weekly
 featured: true
 image: /assets/metr-anthropic-control-overview.png
 tags: [metr, anthropic, ai-control, ai-safety, rogue-deployment, monitoring, oversight, misalignment, agents, red-teaming, sabotage, evaluations, major-news]
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # METR: Anthropic's own AI agents could plausibly have gone rogue undetected, if they had tried

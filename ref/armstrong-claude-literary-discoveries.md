@@ -3,6 +3,8 @@ created: 2026-12-19
 original_date: 2026-12-18
 author: Evan Armstrong
 tags: [history, humanities, literature, archives, research, discovery, claude, ai-agents, amateurs]
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # "A regular dude" uses Claude to find new records of Chaucer, Milton, Spenser and Rembrandt

@@ -4,6 +4,8 @@ original_date: 2026-12-21
 author: Alex Albert (Anthropic)
 tags: [ai-progress, side-by-side, claude, opus-4-5, opus-5-6, video, ai-generated-media, pelican-on-a-bicycle]
 image: /assets/pelican-bicycle-opus-5-6.jpg
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # A year of AI progress: a pelican on a bicycle, Opus 4.5 vs Opus 5.6

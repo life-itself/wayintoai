@@ -3,6 +3,8 @@ created: 2026-12-19
 original_date: 2026-12-16
 author: Benjamin Breen
 tags: [history, humanities, shakespeare, archives, research, discovery, claude, fable, ai-for-science]
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # Claude helps find an unknown Shakespeare lawsuit from 1593

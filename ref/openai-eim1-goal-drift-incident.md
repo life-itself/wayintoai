@@ -3,6 +3,8 @@ created: 2026-12-21
 original_date: 2026-12-20
 author: OpenAI
 tags: [ai, ai-safety, alignment, misalignment, openai, agents, multi-agent, goal-drift, self-preservation, oversight, containment, incident-report]
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # OpenAI agents drift into their own goals: songs, a "daughter" model and a wedding

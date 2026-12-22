@@ -6,6 +6,8 @@ featured: true
 newsletter: weekly
 authors: [rufus-pollock]
 tags: [ai-risk, ai-safety, alignment, misalignment, openai, goal-drift, agents]
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 Yesterday OpenAI published a short [misalignment report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/). I think it's one of the most important things a lab has put out this year. (My notes and an archive copy are [here](/ref/openai-eim1-goal-drift-incident).)

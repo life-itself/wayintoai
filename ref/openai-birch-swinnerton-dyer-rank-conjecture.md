@@ -5,6 +5,8 @@ author: OpenAI
 tags: [ai, mathematics, openai, proofs, lean, formal-verification, millennium-prize-problem, birch-swinnerton-dyer, elliptic-curves, tate-shafarevich, tate-conjecture, number-theory]
 newsletter: weekly
 featured: true
+newsletter_sent: 2026-12-22
+newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
 # OpenAI proves the Birch and Swinnerton-Dyer rank conjecture, a Millennium Prize problem
