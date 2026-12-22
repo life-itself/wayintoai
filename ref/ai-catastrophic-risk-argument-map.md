@@ -13,7 +13,7 @@ newsletter_url: https://wayintoai.com/weekly/2026-w51
 
 People often say this argument is unfalsifiable, "like saying aliens might land tomorrow". It isn't. It breaks into links, and each link is a claim that evidence can strengthen or weaken. Here they are. (For how this kind of reasoning works in general, and where p(doom) numbers come from, see ["Unfalsifiable" is not the same as "unknowable"](/posts/2026-12-15-you-can-reason-about-what-you-cant-test).)
 
-![Argument map. At the top, the final conclusion, catastrophe: humans permanently lose control of their future. It rests on four conclusions (capability, alignment, outcome, response), each with three premises below it. At the bottom, the escape routes sceptics argue for, each marked with the premises it attacks.](/assets/ai-catastrophic-risk-argument-map-2026-12.svg)
+![Argument map. At the top, the final conclusion, catastrophe: humans permanently lose control of their future. It rests on four conclusions (capability, alignment, outcome, response), each with three premises below it. At the bottom, the escape routes sceptics argue for, each marked with the premises it attacks.](/assets/ai-catastrophic-risk-argument-map-top-down-2026-12.svg)
 *Read from the top: the final conclusion, the four conclusions it rests on (blue), then the premises behind each. Dashed boxes are the main objections, placed under a branch they attack. There is a [left-to-right version](#appendix-the-map-from-left-to-right) at the end.*
 
 ## The argument, link by link
