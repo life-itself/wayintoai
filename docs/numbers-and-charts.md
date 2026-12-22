@@ -73,3 +73,21 @@ rejects HTML. Use the Markdown table there; it becomes the bar chart.
   Include `<title>` and `<desc>` with the figures for screen readers.
 - Dark mode: add a `prefers-color-scheme: dark` block (paper `#0e0e10`, ink
   `#e9e9e6`, accent `#93a6ff`, grey `#4a4a50`).
+
+### Sign every image we make
+
+Every chart, diagram or map we make carries the Way Into AI logo and name, so it is still credited when someone shares it on its own. Don't add it to other people's images (screenshots, vendor charts, photos).
+
+- Bottom right, in its own 40 px strip: add 40 to the SVG's height, `viewBox` and background rect. Never overlap the content.
+- `X` = image width − right margin − 118 (the mark is 118 px wide); `Y` = new height − 44.
+- Draw the logo as paths, as below. An SVG in `<img>` can't load `logo.png`.
+- `t1` is the ink text class, so the name flips in dark mode. The logo stays white on editor's blue in both.
+
+```svg
+<g id="wayintoai" transform="translate(X Y)">
+<svg width="24" height="24" viewBox="0 0 512 512"><rect width="512" height="512" fill="#2140c4"/><path fill="#fbfbf9" fill-rule="evenodd" d="M125,183H167L210,339H178L168,300H122L112,339H81Z M145,212L163,275H128Z M204,265H292L278,251L292,238L324,270V286L292,318L278,304L292,290H204Z M335,169H405V370H335V349H381V190H335Z"/></svg>
+<text class="t1" x="32" y="16.5" font-size="13" font-weight="600">Way Into AI</text>
+</g>
+```
+
+Example: `assets/ai-catastrophic-risk-argument-map-2026-12.svg`.

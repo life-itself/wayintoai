@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 636" width="1080" height="636" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 676" width="1080" height="676" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" role="img" aria-labelledby="t d">
 <title id="t">The core argument for catastrophic risk from AI, as a map</title>
 <desc id="d">Four branches each with three premises lead to four intermediate conclusions, which together lead to the final conclusion. A Capability: P1 labs are building autonomous agents, not just tools; P2 capability keeps rising with no ceiling seen; P3 AI now speeds up AI research; so C1 superhuman AI agents are plausible within years. B Alignment: P4 we train these systems but cannot specify their goals; P5 most goals reward gaining power and avoiding shutdown; P6 tests cannot yet tell aligned from seeming aligned; so C2 superhuman agents will likely have unintended goals, undetected. C Outcome: P7 a large capability edge is decisive in conflict; P8 we are giving AI the access it would need; P9 losing control would be hard to reverse; so C3 misaligned superhuman AI would likely take control for good. D Response: P10 competition rewards speed over caution; P11 warning signs are ambiguous and have not slowed things; P12 safety and governance move slower than capability; so C4 by default we will not fix this in time. All four together: catastrophe, permanent loss of human control. Where sceptics push back: progress stalls (P2, P3); tools, not agents (P1, P5); alignment by default (P4, C2); we can catch it (P6); defence keeps pace (P7, P9); slow takeoff, warnings heeded (P3, P11); governance works (P10, C4).</desc>
 <style>
@@ -21,7 +21,7 @@
   }
 </style>
 <defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
-<rect class="bg" width="1080" height="636"/>
+<rect class="bg" width="1080" height="676"/>
 <text class="hd" x="24.0" y="30">A · CAPABILITY</text>
 <text class="hd" x="287.0" y="30">B · ALIGNMENT</text>
 <text class="hd" x="550.0" y="30">C · OUTCOME</text>
@@ -132,4 +132,8 @@
 <rect class="be" x="813.0" y="552.0" width="243.0" height="34.0"/>
 <text class="tm" x="823.0" y="573.0">Governance works</text>
 <text class="tag" x="1050.0" y="564.0" text-anchor="end">vs P10,C4</text>
+<g id="wayintoai" transform="translate(938 632)">
+<svg width="24" height="24" viewBox="0 0 512 512"><rect width="512" height="512" fill="#2140c4"/><path fill="#fbfbf9" fill-rule="evenodd" d="M125,183H167L210,339H178L168,300H122L112,339H81Z M145,212L163,275H128Z M204,265H292L278,251L292,238L324,270V286L292,318L278,304L292,290H204Z M335,169H405V370H335V349H381V190H335Z"/></svg>
+<text class="t1" x="32" y="16.5" font-size="13" font-weight="600">Way Into AI</text>
+</g>
 </svg>
