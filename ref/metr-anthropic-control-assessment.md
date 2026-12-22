@@ -3,6 +3,7 @@ created: 2026-12-22
 original_date: 2026-12-22
 author: METR (David Rein, Asa Cooper Stickland, Hjalmar Wijk)
 newsletter: weekly
+featured: true
 image: /assets/metr-anthropic-control-overview.png
 tags: [metr, anthropic, ai-control, ai-safety, rogue-deployment, monitoring, oversight, misalignment, agents, red-teaming, sabotage, evaluations, major-news]
 ---
