@@ -238,7 +238,7 @@ of Gmail (2M emails, 150K attachments) in a single Go binary.
 - Paragraphs of at most about 60 words; break where the thought turns.
 - Three or more comparable figures go in a small Markdown table with a source caption, not a sentence.
 - Where it shows the point faster, add a small house-style SVG chart in `assets/` next to the table.
-- Every image we make (chart, diagram, map) carries the Way Into AI logo and name, bottom right: copy the snippet in [Sign every image we make](docs/numbers-and-charts.md#sign-every-image-we-make).
+- Every image we make (chart, diagram, map) carries a small Way Into AI logo and `wayintoai.com`, bottom left: copy the snippet in [Sign every image we make](docs/numbers-and-charts.md#sign-every-image-we-make).
 
 **Links:**
 - Always include primary website
