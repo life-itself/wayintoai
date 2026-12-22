@@ -10,6 +10,13 @@ message, sender, audience (everyone opted in to Way Into AI when Resend sends)
 and immediate timing. Editorial
 `status: approved` alone does not authorize a broadcast.
 
+**Show the preview, then stop and wait for Rufus's yes.** "Send it when it's
+ready", "schedule it to go out now" or being in a hurry is not approval: it
+means prepare the draft, show the rendered preview and ask. The only exception
+is Rufus explicitly saying to skip approval for this issue. Agents never write
+an approval receipt without one or the other. (Week 52 of 2026 went out
+without sign-off because an agent read "once it is ready" as approval.)
+
 ## Installed operator setup
 
 Run from `/Users/rgrp/src/life-itself/wayintoai` on the existing operator machine.

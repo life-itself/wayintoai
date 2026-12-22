@@ -141,7 +141,7 @@ try: ref/some-tool.md       # the "One thing to try" item (also listed in items)
    - Tell pass: run Humanizer (`/humanizer` on the body) if installed, or check by hand for "X, not Y", rules of three, inflated importance, em-dash runs, filler.
    - Optional: have a sub-agent critique content (accuracy against sources, selection, voice) and fold in what holds up.
 
-6. **Stop for approval.** Do not commit, push, send, or change flags on source items. Report: file path, subject, word count, the selection with one-line reasons, what was left out and why, and review notes (`CONFIRM` items, takes that need the reviewer's view). The reviewer edits the file, sets `status: approved` and deletes `publish: false`; that is the only editorial approval signal. It does not authorize a send: the send gate in `docs/newsletter-sending.md` still needs explicit approval of the rendered message and exact audience.
+6. **Stop for approval.** Do not commit, push, send, or change flags on source items. Report: file path, subject, word count, the selection with one-line reasons, what was left out and why, and review notes (`CONFIRM` items, takes that need the reviewer's view). The reviewer edits the file, sets `status: approved` and deletes `publish: false`; that is the only editorial approval signal. It does not authorize a send: the send gate in `docs/newsletter-sending.md` still needs explicit approval of the rendered message and exact audience. "Send it once it's ready" is not that approval: show the rendered preview, stop, and wait for a yes. Skip this only if Rufus explicitly says to skip approval for this issue.
 
 ## Surfacing the Monday draft
 
