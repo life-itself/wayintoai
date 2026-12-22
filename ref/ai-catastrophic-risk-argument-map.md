@@ -13,8 +13,8 @@ newsletter_url: https://wayintoai.com/weekly/2026-w51
 
 People often say this argument is unfalsifiable, "like saying aliens might land tomorrow". It isn't. It breaks into links, and each link is a claim that evidence can strengthen or weaken. Here they are. (For how this kind of reasoning works in general, and where p(doom) numbers come from, see ["Unfalsifiable" is not the same as "unknowable"](/posts/2026-12-15-you-can-reason-about-what-you-cant-test).)
 
-![Argument map. Four branches (capability, alignment, outcome, response), each with three premises, lead to four conclusions. All four together lead to catastrophe: humans permanently lose control of their future. Below, the escape routes sceptics argue for, each marked with the premises it attacks.](/assets/ai-catastrophic-risk-argument-map-2026-12.svg)
-*Solid boxes are premises, blue boxes conclusions. Dashed boxes are the main objections, placed under the branch they attack.*
+![Argument map. At the top, the final conclusion, catastrophe: humans permanently lose control of their future. It rests on four conclusions (capability, alignment, outcome, response), each with three premises below it. At the bottom, the escape routes sceptics argue for, each marked with the premises it attacks.](/assets/ai-catastrophic-risk-argument-map-2026-12.svg)
+*Read from the top: the final conclusion, the four conclusions it rests on (blue), then the premises behind each. Dashed boxes are the main objections, placed under a branch they attack. There is a [left-to-right version](#appendix-the-map-from-left-to-right) at the end.*
 
 ## The argument, link by link
 Each premise: **box label**, then the full claim, then *the evidence and how strong it is today*.
@@ -86,3 +86,9 @@ The map covers loss of control only. Even if alignment were solved, AI could sti
 Each box is a claim that evidence can raise or lower. That is what separates this from "aliens land tomorrow": you can ask what would change your mind about each link, and for most links data is arriving now.
 
 The overall risk is roughly the product of the links: the chance of C1, times C2 given C1, times C3 given both, times C4 given all three. Four links at 50% each give about 6%; at 80% each, about 40%. So people can accept the whole structure and still differ tenfold on the number. Find the box where your figure differs from someone else's, and you have found a disagreement about evidence. The escape routes mark where those disagreements usually sit.
+
+## Appendix: the map from left to right
+
+The same argument, with each objection beside a premise it attacks.
+
+![The same argument map laid out from left to right: the final conclusion, the four conclusions it rests on, their twelve premises, and the sceptics' objections in the right-hand column.](/assets/ai-catastrophic-risk-argument-map-left-to-right-2026-12.svg)

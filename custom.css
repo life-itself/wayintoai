@@ -68,6 +68,14 @@ body { background: var(--color-background); }
 .rendered-mdx:not(.is-plain) :where(th) { border-bottom: 1px solid var(--color-foreground); }
 .rendered-mdx:not(.is-plain) :where(td) { border-bottom: 1px solid var(--site-rule); }
 .rendered-mdx:not(.is-plain) img { border: 1px solid var(--site-rule); }
+/* Argument maps need more width than the text column. With the contents list
+   showing (1280px up) they grow into the empty left margin; below that, evenly. */
+@media (min-width: 800px) and (max-width: 1279.98px) {
+  .rendered-mdx:not(.is-plain) img[src*="argument-map"] { --map-w: calc(100vw - 6rem); margin-inline: calc((100% - var(--map-w)) / 2) !important; max-width: none !important; width: var(--map-w) !important; }
+}
+@media (min-width: 1280px) {
+  .rendered-mdx:not(.is-plain) img[src*="argument-map"] { margin-left: -14rem !important; max-width: none !important; width: calc(100% + 14rem) !important; }
+}
 
 /* Table of contents */
 .toc-title { color: var(--site-muted); font-family: var(--wai-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
