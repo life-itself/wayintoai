@@ -15,6 +15,11 @@ AI agents now do the tactical work of an intrusion: scanning, writing exploits, 
 
 - [[bridgewater-ai-cyber-virus|Bridgewater: "AI cyber virus"]] (13 Nov 2026): the world's largest hedge fund tracks AI-enabled attacks and exploits as exponential, and is managing money on a one-in-three chance of an economically destabilising attack within a year. The best data-backed overview so far: incident counts, zero-days roughly doubled, disclosure-to-exploit time down from a month to 11 days.
 
+![Cumulative publicly disclosed cyber incidents, 22 September to 21 December 2026: slow growth to about 60 by the end of November, then a steep climb to 509](/assets/cyber-incidents-90-days-dec-2026.png)
+*509 publicly disclosed cyber incidents in 90 days, most of them in December 2026. Tracker by Nigel Walsh, [shared by Simon Taylor on X](https://x.com/sytaylor/status/2135045941560291595), 21 Dec 2026.*
+
+Read this chart with care. It counts all disclosed incidents, whether or not AI was involved, and I couldn't find the tracker or its method. Part of the jump may be better collection: it shows only about 60 incidents by the end of November, while [[black-october-2026|another roundup]] counted 55 attacks in 48 hours in early November.
+
 ## Real-world attacks using AI
 
 | Date | Incident | What happened |

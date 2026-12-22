@@ -14,6 +14,7 @@ newsletter_url: https://wayintoai.com/weekly/2026-w51
 | When | Who | What they asked for |
 |---|---|---|
 | Sep 2026 | Sen. Bernie Sanders (I-VT) and Rep. Greg Casar (D-TX) | Ban Artificial Superintelligence Act: pause advanced AI until federal safety rules exist; permanent ban on superintelligence |
+| 23 Sep 2026 | Sens. Peter Welch (D-VT) and Michael Bennet (D-CO) | AI Regulator Act: a federal commission that could hold back the release of dangerous models. A power to pause releases, not a pause on development. On 17 Dec they asked OpenAI to back it. [[welch-bennet-ai-regulator-act]] |
 | 22 Nov 2026 | Sen. Cory Booker (D-NJ) | Rein in the race to recursive self-improvement; compute reporting; verifiable shutdown protocols. [[cory-booker-recursive-self-improvement-reckless]] |
 | 3 Dec 2026 | Sen. Cory Booker | "The race to recursive self-improvement is reckless. Congress must rein it in." (video) |
 | 3 Dec 2026 | Rep. Jill Tokuda (D-HI) | "AI is an existential threat to every human being on this planet." ([clip on X](https://x.com/ONagel33303/status/2128415680479527312)) |
@@ -27,6 +28,7 @@ See also [[ai-risk-us-midterms]].
 
 - **125 UK parliamentarians** had signed ControlAI's statement treating superintelligence as a national security threat by May 2026.
 - **Alex Sobel MP** (Labour) introduced the Artificial Superintelligence Security Bill in September 2026, and more than 70 MPs and peers wrote to the Prime Minister asking him to back a ban. Details in [[moc-ai-pause-movement]].
+- **Kanishka Narayan MP**, AI minister, said on 11 December 2026 that the UK is trying to broker a US–China safety agreement with independent access to AI companies. This is oversight, not a pause, and Trump rejected any global regime days later. [[uk-us-china-ai-accord-dec-2026]]
 
 ## Business leaders asking government to act
 

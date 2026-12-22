@@ -58,6 +58,7 @@ The reported attempted firebombing of Sam Altman's home in April 2026 put PauseA
 - **MIRI** pivoted in 2024 from alignment research to arguing for a global halt. Its Technical Governance Team published a [draft international agreement](https://intelligence.org/2026/05/12/summary-an-international-agreement-to-prevent-the-premature-creation-of-artificial-superintelligence/) (November 2025) that would ban developing superintelligence and cap AI training clusters at the equivalent of 16 H100 chips, enforced like arms-control treaties.
 - **Future of Life Institute** ran the 2023 "pause giant AI experiments" letter and the October 2025 [Statement on Superintelligence](https://superintelligence-statement.org), which calls for a prohibition until there is broad scientific consensus it can be done safely and strong public buy-in. At launch it was signed by over 700 public figures, from Steve Wozniak and Richard Branson to Prince Harry and Steve Bannon ([NBC News](https://www.nbcnews.com/tech/innovation/ai-superintelligence-ban-from-prince-harry-to-steve-bannon-unlikely-c-rcna238747)). See also [[human-statement|the Pro-Human AI Declaration]].
 - **Existential Risk Observatory** (Amsterdam, director Otto Barten) argues for a conditional AI safety treaty through media, events and research.
+- **David Krueger** (Evitable) published the [[sain-plan|SAIN Plan]] in December 2026: an immediate, indefinite international moratorium, enforced by controlling AI chips and the factories that make them.
 
 ## In politics
 

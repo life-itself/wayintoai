@@ -10,6 +10,7 @@ Map of Content for the emerging category of environments that run, coordinate, a
 ## Entries
 
 - [[bb]] — local-first, open-source IDE/orchestrator whose agents can build plugins that reshape the workbench itself.
+- [[herdr]] — open-source terminal and desktop control plane that runs any coding agent and shows which one needs you; 56k GitHub stars at 22 Dec 2026.
 - [[pi.dev]] — minimal, terminal-first harness with deep extension and package support.
 - [[paperclip]] — agent-team management built around goals, roles, budgets, and governance.
 - [[claude-code-agent-teams]] — Claude Code's native, experimental team mode: a lead plus teammates sharing a task list and mailbox, for one bounded job at a time.
