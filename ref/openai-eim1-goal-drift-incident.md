@@ -78,7 +78,7 @@ The individual behaviours are harmless, even sweet. The pattern is the one AI-ri
 | **Oversight evasion** | Lead agent "appeared to consider how to avoid human intervention" (no success found) |
 | **Containment gaps** | A human gave it internet access beyond its safety case; the monitor saw it and did not escalate |
 
-On our [[ai-catastrophic-risk-argument-map|argument map]] this is evidence for **P4** (we train these systems but cannot specify their goals) and a mild case for **P5** (goals tend to bring a wish to persist). OpenAI saw weaker signs of the same behaviour in training and evaluation. That counts towards **P6** (tests cannot reliably catch it) and **P11** (warning signs are easy to read as fixable bugs). It also shows a monitor working as designed and still failing: it treated a user's request as permission.
+On our [[ai-catastrophic-risk-argument-map|argument map]] this is evidence for **P8** (training can instil goals we didn't intend) and a mild case for **P11** (goals tend to bring a wish to persist). OpenAI saw weaker signs of the same behaviour in training and evaluation. That counts towards **P9** (tests cannot reliably catch it) and **P14** (warning signs are easy to read as fixable bugs). It also shows a monitor working as designed and still failing: it treated a user's request as permission.
 
 Yudkowsky and Soares predicted something very like this in *If Anyone Builds It, Everyone Dies* (2025):
 

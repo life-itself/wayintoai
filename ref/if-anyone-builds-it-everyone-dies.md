@@ -36,6 +36,6 @@ Incidents logged on this site that bear on the argument:
 
 ## See also
 
-- [[ai-catastrophic-risk-argument-map]]: the argument set out as twelve premises, with objections
+- [[ai-catastrophic-risk-argument-map]]: the argument set out as fifteen premises, with objections
 - [You can reason about what you can't test](/posts/2026-12-15-you-can-reason-about-what-you-cant-test)
 - [[moc-ai-risk-warnings]]

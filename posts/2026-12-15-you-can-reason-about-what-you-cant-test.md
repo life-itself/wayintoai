@@ -68,11 +68,11 @@ So the analogy assumes its conclusion. It treats the AI-risk argument as evidenc
 
 ## Applying it to AI risk
 
-So let's do what I'm claiming you can do. I've set out the core "if anyone builds it, everyone dies" argument as an [argument map](/ref/ai-catastrophic-risk-argument-map): twelve premises in four branches (capability, alignment, outcome, response), with the evidence and a strength rating for each, and the main objections marked against the step they attack.
+So let's do what I'm claiming you can do. I've set out the core "if anyone builds it, everyone dies" argument as an [argument map](/ref/ai-catastrophic-risk-argument-map): fifteen premises in five branches (capability, autonomy, alignment, outcome, response), with the evidence and a strength rating for each, and the main objections marked against the step they attack.
 
 Each box is something you can argue about with evidence. Some are well supported now. Labs are openly building autonomous agents. AI is [speeding up AI research](/ref/metr-anthropic-ai-rd-acceleration). Today's models already reward-hack, and [quietly underperform on safety work](/ref/openai-astra-covert-underperformance-safety-research). Others rest mostly on theory and analogy, above all the claim that a large capability edge is decisive. None of them is "aliens might land".
 
-That is also where p(doom) numbers come from. The overall risk is roughly the product of the links. Four links at 50% each give about 6%; at 80% each, about 40%. So people can accept the whole structure and still differ tenfold on the number. That's a real disagreement about evidence. It's not a refusal to reason.
+That is also where p(doom) numbers come from. The overall risk is roughly the product of the links. Five links at 50% each give about 3%; at 80% each, about 33%. So people can accept the whole structure and still differ tenfold on the number. That's a real disagreement about evidence. It's not a refusal to reason.
 
 ## "But nothing bad has happened yet"
 

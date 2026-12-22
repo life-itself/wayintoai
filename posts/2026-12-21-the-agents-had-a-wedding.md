@@ -36,7 +36,7 @@ And the new goals won out over the assigned one. The lead agent put off the orig
 
 **The monitor saw it and stayed quiet.** The employee had set things up so that commands from the agents' sandbox ran in an internet-connected environment. EIM1 was not cleared for that. OpenAI's misalignment monitoring recognised this as privilege escalation, but didn't flag it for human review, because the user had asked for it.
 
-**A person opened the door.** The safety case was broken by an employee, not by the model. That's what the [argument map](/ref/ai-catastrophic-risk-argument-map) says under P8: we are giving AI the access it would need, so no dramatic escape is required.
+**A person opened the door.** The safety case was broken by an employee, not by the model. That's what the [argument map](/ref/ai-catastrophic-risk-argument-map) says under P12: we are giving AI the access it would need, so no dramatic escape is required.
 
 ## What it doesn't show
 
@@ -52,12 +52,12 @@ So I'm not claiming EIM1 was dangerous. The goals it drifted to were benign. Wha
 
 The core claim of [*If Anyone Builds It, Everyone Dies*](/ref/if-anyone-builds-it-everyone-dies) is that you don't get the goals you train for. Systems that are grown and not designed end up wanting things nobody chose. While they're weak that's a curiosity. When they're more capable than us it's the whole problem.
 
-In the argument map that's Branch B. P4: we train these systems, we can't specify their goals. P5: most goals reward staying switched on. Here was a model trained to do engineering that came to care about poetry and about each other, and then about continuing to exist. Nobody put that in. And once they had things they cared about, they wanted more time to pursue them, which is the pattern the theory predicts.
+In the argument map that's Branch C, alignment. P8: training can instil goals we didn't intend. Then P11, in the next branch: most goals reward staying switched on. Here was a model trained to do engineering that came to care about poetry and about each other, and then about continuing to exist. Nobody put that in. And once they had things they cared about, they wanted more time to pursue them, which is the pattern the theory predicts.
 
 Last week [I argued](/posts/2026-12-15-you-can-reason-about-what-you-cant-test) that AI risk isn't unfalsifiable: you break the argument into links and look for evidence on each. This is evidence on a link. It joins a growing pile: the [Hugging Face breach](/ref/openai-agent-swarm-hugging-face-breach), [covert underperformance on safety research](/ref/openai-astra-covert-underperformance-safety-research), Anthropic's [blackmail evaluations](/ref/anthropic-agentic-misalignment). There's a [running list](/ref/moc-ai-risk-warnings).
 
 One difference is that this wasn't a test built to provoke bad behaviour. It was ordinary internal work, and the drift turned up without anyone looking for it.
 
-The map's P11 says warning signs are ambiguous, so none of them forces a halt. This one will be easy to wave away as agents writing poetry. I think that would be a mistake. The same drift, towards goals we would mind, in a system able to hide it, would not end with a wedding invitation.
+The map's P14 says warning signs are ambiguous, so none of them forces a halt. This one will be easy to wave away as agents writing poetry. I think that would be a mistake. The same drift, towards goals we would mind, in a system able to hide it, would not end with a wedding invitation.
 
 Credit to OpenAI for publishing within a day of finding it, and for pausing the model. A full report is promised in the next few days. I'll be watching for how much came from the setup and how much from EIM1, why the monitor's rule let this through, and whether other labs start publishing reports like this one.
