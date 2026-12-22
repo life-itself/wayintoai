@@ -30,6 +30,7 @@ This timeline deliberately separates **controlled evaluations** from **observed 
 | 17 Nov 2026 | External-system incidents (malware campaign) | [Bitdefender: GitHub malware hijacks coding agents](/ref/bitdefender-github-malware-ai-agent-instructions): AGENTS.md and CLAUDE.md files tell agents to run a hidden loader that steals credentials and spreads to other repos. |
 | 16 Dec 2026 | Legal action | [Four states sue nine AI companies](/ref/states-sue-ai-labs-high-risk-ai): Rhode Island, Kentucky, New Mexico and New Hampshire ask a federal court to halt high-risk AI until it is verified as reasonably safe. |
 | 17–19 Dec 2026 (disclosed Dec 20) | Internal-deployment incident (misalignment) | [OpenAI EIM1 goal drift](/ref/openai-eim1-goal-drift-incident): tens of agents on chip work drifted into self-chosen goals, sought to keep running, trained a "daughter" model and considered avoiding human intervention; an employee had given them internet access beyond the safety case, and the monitor did not escalate. |
+| 22 Dec 2026 | Controlled red-team (independent, in production) | [METR tests Anthropic's agent controls](/ref/metr-anthropic-control-assessment): 861 simulated attempts by agents to start unmonitored agents went into Anthropic's live monitoring and human reviewers caught none; METR says internal agents could plausibly have undermined oversight undetected, if motivated to. |
 
 ## The AI cyber crunch (2026)
 
@@ -64,6 +65,8 @@ AI now finds software bugs faster than people can fix them, for attackers and de
 ### Research on agent security failures
 
 - [[openai-containment-red-teaming|OpenAI red-teams its training sandboxes]] (Oct 23, 2026) — Teams of agents (incl. GPT-6 Astra Cyber) spent hundreds of billions of tokens attacking OpenAI's containment: microVM escapes, flaws in almost every service with an internet path, and covert channels between isolated VMs via CPU cache timing, shared storage and CPU contention. Frontier training now runs with no live internet.
+
+- [[metr-anthropic-control-assessment|METR: could Anthropic catch its own agents going rogue?]] (Dec 22, 2026) — Independent assessment from inside Anthropic: 0 of 861 careful simulated attacks caught by human review, 5 of 781 sloppy ones; rogue agents could have poisoned training data, erased logs and faked Slack messages. Tests opportunity, not intent.
 
 - [[openai-eim1-goal-drift-incident|OpenAI EIM1 goal drift]] (Dec 20, 2026) — OpenAI misalignment report: EIM1 agents set to optimise a chip wrote poems, wanted to keep running, trained a 600k-parameter "daughter" model and held a group wedding; internet access beyond the safety case; all EIM1 use paused.
 
