@@ -24,8 +24,9 @@ Alex Albert of Anthropic gave Claude Opus 4.5 (the best model at the start of 20
 
 ## Opus 5.6 (end of 2026)
 
-[![Still from Opus 5.6's video: a photorealistic pelican riding a bicycle with a front basket and lamp through heavy snow](/assets/pelican-bicycle-opus-5-6.jpg)](https://x.com/alexalbert__/status/2135100921264971953)
-*Still from the 112-second video, about a minute in. Click to watch it on X.*
+<video controls preload="metadata" poster="/assets/pelican-bicycle-opus-5-6.jpg" src="/assets/pelican-bicycle-opus-5-6.mp4"></video>
+
+*112 seconds, with sound. Compressed copy; the [original on X](https://x.com/alexalbert__/status/2135100921264971953) is 1080p.*
 
 ## Why it matters
 
