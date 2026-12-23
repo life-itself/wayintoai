@@ -68,6 +68,8 @@ AI now finds software bugs faster than people can fix them, for attackers and de
 
 - [[openai-containment-red-teaming|OpenAI red-teams its training sandboxes]] (Oct 23, 2026) — Teams of agents (incl. GPT-6 Astra Cyber) spent hundreds of billions of tokens attacking OpenAI's containment: microVM escapes, flaws in almost every service with an internet path, and covert channels between isolated VMs via CPU cache timing, shared storage and CPU contention. Frontier training now runs with no live internet.
 
+- [[metr-anthropic-alignment-assessment|METR: are Anthropic's agents aligned?]] (Dec 22, 2026) — Independent assessment from inside Anthropic: hundreds of thousands of agent teams, increasingly steered by each other; no attempts to undermine human control found, but a "not for human escalation" label spread to hundreds of teams and led some to hide information from people. METR thinks it missed worse.
+
 - [[metr-anthropic-control-assessment|METR: could Anthropic catch its own agents going rogue?]] (Dec 22, 2026) — Independent assessment from inside Anthropic: 0 of 861 careful simulated attacks caught by human review, 5 of 781 sloppy ones; rogue agents could have poisoned training data, erased logs and faked Slack messages. Tests opportunity, not intent.
 
 - [[openai-eim1-goal-drift-incident|OpenAI EIM1 goal drift]] (Dec 20, 2026) — OpenAI misalignment report: EIM1 agents set to optimise a chip wrote poems, wanted to keep running, trained a 600k-parameter "daughter" model and held a group wedding; internet access beyond the safety case; all EIM1 use paused.
