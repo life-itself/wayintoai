@@ -25,7 +25,7 @@ Six economists at the Anthropic Institute, led by Charles Jones of "ideas are ge
 - **Paper (PDF, 45 pp)**: [Recursive Self-Improvement and the Pace of AI Progress](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf), Anthropic Institute Working Paper 2026-04
 - **Working paper page**: https://www.anthropic.com/research/working-papers/2026-04
 - **Data behind it**: Anthropic, "AI R&D Risk Update: December 2026", https://anthropic.com/dec-2026-aird-risk-update
-- **Related**: [[metr-anthropic-ai-rd-acceleration]], [[anthropic-openai-pace-the-frontier-nov-2026]], [[recursive-self-improvement]], [[anthropic-recursive-self-improvement]], [[ai-2027]]
+- **Related**: [[openai-eci-over-time]] (OpenAI's version of the same index), [[moc-ai-acceleration-evidence]], [[metr-anthropic-ai-rd-acceleration]], [[anthropic-openai-pace-the-frontier-nov-2026]], [[recursive-self-improvement]], [[anthropic-recursive-self-improvement]], [[ai-2027]]
 
 ## The argument in brief
 

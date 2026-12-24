@@ -15,5 +15,6 @@ The quickest way to feel how fast AI is improving is to compare the same prompt 
 
 ## Related
 
+- [[moc-ai-acceleration-evidence]]: the data on whether progress is speeding up
 - [[moc-frontier-model-releases]]: the benchmark view of the same progress
 - [[moc-opus-5-5-demo-videos]]

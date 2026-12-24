@@ -69,6 +69,7 @@ Most of this evidence comes from the labs themselves, and Anthropic redacted mos
 
 ## See also
 
+- [[moc-ai-acceleration-evidence]]: the wider question of whether AI progress is speeding up
 - [[gpt-6-astra]], [[claude-opus-5-5]]: models in the evidence above
 - [[moc-ai-security-incidents]]: agents escaping their constraints
 

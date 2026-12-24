@@ -79,6 +79,7 @@ All dates from the public Claude release timeline.[^claude-timeline]
 
 ## Related
 
+- [[moc-ai-acceleration-evidence]]: is progress speeding up? The wider evidence
 - [[2026-09-10-the-pace-is-the-story]]: OpenAI's internal model after Astra, and why pace matters
 - [[pacing-the-frontier]]: the call to deliberately slow the frontier
 - [[stephen-reid-coding-agents-benchmarks]]
