@@ -8,7 +8,7 @@ tags: [ai-policy, ai-risk, us-politics]
 
 # US politicians on AI limits: the evidence
 
-This page holds the evidence behind [[politicians-ai-us]]. Each person has the kinds of limit we credit them with, then the statements and bills that support it.
+This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each person has the kinds of limit we credit them with, then the statements and bills that support it.
 
 - **Our reading** marks a judgement we made because the words were vague. It covers one entry, not everything that person has said.
 - Dates are when the words were said or the bill was introduced or joined.

@@ -13,6 +13,7 @@ beads:
 status_notes:
 - "2026-12-24: Drafted from Rufus's request."
 - "2026-12-24: Rufus: split into sub-pages. World overview for top-level figures only; a page for the US centred on Congress, where law gets passed, with governors secondary; then the EU; then South-East Asia and others. Use videos and posts on X as evidence, not just official statements. Link to sources; no need to keep our own copies. Prominent people outside politics are a separate project, stubbed for later."
+- "2026-12-24: Published on wayintoai.com after a full check of every entry by separate reviewers. Added maps and charts."
 ---
 
 # Who in politics backs limits on AI, and what they are asking for

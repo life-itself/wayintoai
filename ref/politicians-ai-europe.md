@@ -10,7 +10,7 @@ tags: [moc, ai-policy, ai-pause, politics, eu, uk-politics, superintelligence, i
 
 **In short:** European leaders mostly want required safety tests and an international agreement, not a pause. We found no European head of government who demands a pause. Clear calls for one come from the UK's Liberal Democrats, the Conservative MP John Hayes, Rupert Lowe of Restore Britain, and Germany's Greens.
 
-This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and [[politicians-ai-world]].
+This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-world|the rest of the world]].
 
 ## What stands out
 
@@ -34,44 +34,48 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 
 | Who | Ban | Pause | AI building AI | Power to stop | Safety rules | Deal between countries |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| [John Hayes](#john-hayes-united-kingdom), United Kingdom | ● | ● |  |  | ● | ● |
-| [Iqbal Mohamed](#iqbal-mohamed-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
-| [Jeff Smith](#jeff-smith-united-kingdom), United Kingdom | ● | ○ |  |  |  | ● |
-| [Jess Asato](#jess-asato-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
-| [Alex Sobel](#alex-sobel-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
-| [More than 70 MPs and peers](#more-than-70-mps-and-peers-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
-| [Olly Glover](#olly-glover-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
-| [German Greens](#german-greens-germany), Germany |  | ● | ● |  | ● | ● |
-| [Victoria Collins](#victoria-collins-united-kingdom), United Kingdom |  | ● |  |  | ● | ● |
-| [Karl Lauterbach](#karl-lauterbach-germany), Germany |  | ○ | ○ |  |  |  |
-| [Martin Wrigley](#martin-wrigley-united-kingdom), United Kingdom |  | ● |  |  |  | ● |
-| [Rupert Lowe](#rupert-lowe-united-kingdom), United Kingdom |  | ● |  |  |  | ● |
-| [Ed Davey](#ed-davey-united-kingdom), United Kingdom |  | ● |  |  |  |  |
-| [Ursula von der Leyen](#ursula-von-der-leyen-european-union), European Union |  |  | ○ |  | ● | ○ |
-| [Giorgia Meloni](#giorgia-meloni-italy), Italy |  |  | ○ |  |  | ○ |
-| [Zoltán Tanács](#zoltán-tanács-hungary), Hungary |  |  |  | ● | ● | ● |
-| [Axel Voss](#axel-voss-european-union), European Union |  |  |  |  | ● | ● |
-| [European Parliament](#european-parliament-european-union), European Union |  |  |  |  | ● | ● |
-| [Sergey Lagodinsky](#sergey-lagodinsky-european-union), European Union |  |  |  |  | ● | ● |
-| [Alexander Stubb](#alexander-stubb-finland), Finland |  |  |  |  | ● | ○ |
-| [Emmanuel Macron](#emmanuel-macron-france), France |  |  |  |  | ● | ○ |
-| [Franziska Brantner](#franziska-brantner-germany), Germany |  |  |  |  | ● | ● |
-| [Friedrich Merz](#friedrich-merz-germany), Germany |  |  |  |  | ● | ○ |
-| [Thomas Jarzombek](#thomas-jarzombek-germany), Germany |  |  |  |  | ● | ● |
-| [Jonas Gahr Støre](#jonas-gahr-støre-norway), Norway |  |  |  |  | ● | ○ |
-| [Other signatories in Europe](#other-signatories-in-europe-other-countries), Other countries |  |  |  |  | ● | ○ |
-| [Krzysztof Gawkowski](#krzysztof-gawkowski-poland), Poland |  |  |  |  | ● | ○ |
-| [Pedro Sánchez](#pedro-sánchez-spain), Spain |  |  |  |  | ● | ○ |
-| [70 members of parliament](#70-members-of-parliament-switzerland), Switzerland |  |  |  |  | ● | ● |
-| [Andy Burnham](#andy-burnham-united-kingdom), United Kingdom |  |  |  |  | ● | ● |
-| [Henna Virkkunen](#henna-virkkunen-european-union), European Union |  |  |  |  | ● |  |
-| [Konstantin von Notz](#konstantin-von-notz-germany), Germany |  |  |  |  | ● |  |
-| [Baroness Teather](#baroness-teather-united-kingdom), United Kingdom |  |  |  |  | ● |  |
-| [Rebecca Long Bailey](#rebecca-long-bailey-united-kingdom), United Kingdom |  |  |  |  | ● |  |
+| [John Hayes](/ref/politicians-ai-europe#john-hayes-united-kingdom), United Kingdom | ● | ● |  |  | ● | ● |
+| [Iqbal Mohamed](/ref/politicians-ai-europe#iqbal-mohamed-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
+| [Jeff Smith](/ref/politicians-ai-europe#jeff-smith-united-kingdom), United Kingdom | ● | ○ |  |  |  | ● |
+| [Jess Asato](/ref/politicians-ai-europe#jess-asato-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
+| [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
+| [More than 70 MPs and peers](/ref/politicians-ai-europe#more-than-70-mps-and-peers-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
+| [Olly Glover](/ref/politicians-ai-europe#olly-glover-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
+| [German Greens](/ref/politicians-ai-europe#german-greens-germany), Germany |  | ● | ● |  | ● | ● |
+| [Victoria Collins](/ref/politicians-ai-europe#victoria-collins-united-kingdom), United Kingdom |  | ● |  |  | ● | ● |
+| [Karl Lauterbach](/ref/politicians-ai-europe#karl-lauterbach-germany), Germany |  | ○ | ○ |  |  |  |
+| [Martin Wrigley](/ref/politicians-ai-europe#martin-wrigley-united-kingdom), United Kingdom |  | ● |  |  |  | ● |
+| [Rupert Lowe](/ref/politicians-ai-europe#rupert-lowe-united-kingdom), United Kingdom |  | ● |  |  |  | ● |
+| [Ed Davey](/ref/politicians-ai-europe#ed-davey-united-kingdom), United Kingdom |  | ● |  |  |  |  |
+| [Ursula von der Leyen](/ref/politicians-ai-europe#ursula-von-der-leyen-european-union), European Union |  |  | ○ |  | ● | ○ |
+| [Giorgia Meloni](/ref/politicians-ai-europe#giorgia-meloni-italy), Italy |  |  | ○ |  |  | ○ |
+| [Zoltán Tanács](/ref/politicians-ai-europe#zoltán-tanács-hungary), Hungary |  |  |  | ● | ● | ● |
+| [Axel Voss](/ref/politicians-ai-europe#axel-voss-european-union), European Union |  |  |  |  | ● | ● |
+| [European Parliament](/ref/politicians-ai-europe#european-parliament-european-union), European Union |  |  |  |  | ● | ● |
+| [Sergey Lagodinsky](/ref/politicians-ai-europe#sergey-lagodinsky-european-union), European Union |  |  |  |  | ● | ● |
+| [Alexander Stubb](/ref/politicians-ai-europe#alexander-stubb-finland), Finland |  |  |  |  | ● | ○ |
+| [Emmanuel Macron](/ref/politicians-ai-europe#emmanuel-macron-france), France |  |  |  |  | ● | ○ |
+| [Franziska Brantner](/ref/politicians-ai-europe#franziska-brantner-germany), Germany |  |  |  |  | ● | ● |
+| [Friedrich Merz](/ref/politicians-ai-europe#friedrich-merz-germany), Germany |  |  |  |  | ● | ○ |
+| [Karsten Wildberger](/ref/politicians-ai-europe#karsten-wildberger-germany), Germany |  |  |  |  | ● | ● |
+| [Thomas Jarzombek](/ref/politicians-ai-europe#thomas-jarzombek-germany), Germany |  |  |  |  | ● | ● |
+| [Jonas Gahr Støre](/ref/politicians-ai-europe#jonas-gahr-støre-norway), Norway |  |  |  |  | ● | ○ |
+| [Other signatories in Europe](/ref/politicians-ai-europe#other-signatories-in-europe-other-countries), Other countries |  |  |  |  | ● | ○ |
+| [Krzysztof Gawkowski](/ref/politicians-ai-europe#krzysztof-gawkowski-poland), Poland |  |  |  |  | ● | ○ |
+| [Pedro Sánchez](/ref/politicians-ai-europe#pedro-sánchez-spain), Spain |  |  |  |  | ● | ○ |
+| [70 members of parliament](/ref/politicians-ai-europe#70-members-of-parliament-switzerland), Switzerland |  |  |  |  | ● | ● |
+| [Andy Burnham](/ref/politicians-ai-europe#andy-burnham-united-kingdom), United Kingdom |  |  |  |  | ● | ● |
+| [Henna Virkkunen](/ref/politicians-ai-europe#henna-virkkunen-european-union), European Union |  |  |  |  | ● |  |
+| [Konstantin von Notz](/ref/politicians-ai-europe#konstantin-von-notz-germany), Germany |  |  |  |  | ● |  |
+| [Baroness Teather](/ref/politicians-ai-europe#baroness-teather-united-kingdom), United Kingdom |  |  |  |  | ● |  |
+| [Rebecca Long Bailey](/ref/politicians-ai-europe#rebecca-long-bailey-united-kingdom), United Kingdom |  |  |  |  | ● |  |
+| [Sian Berry](/ref/politicians-ai-europe#sian-berry-united-kingdom), United Kingdom |  |  |  |  | ● |  |
+| [Gabriel Attal](/ref/politicians-ai-europe#gabriel-attal-france), France |  |  |  |  |  | ○ |
+| [Ulf Kristersson](/ref/politicians-ai-europe#ulf-kristersson-sweden), Sweden |  |  |  |  |  | ○ |
 
-**Concerned, but no specific limit:** [Kanishka Narayan](#kanishka-narayan-united-kingdom) (United Kingdom).
+**Concerned, but no specific limit:** [Kanishka Narayan](/ref/politicians-ai-europe#kanishka-narayan-united-kingdom) (United Kingdom), [Guido Crosetto](/ref/politicians-ai-europe#guido-crosetto-italy) (Italy).
 
-**Resists a pause or new laws for now:** [Jonathan Reynolds](#jonathan-reynolds-united-kingdom) (United Kingdom).
+**Resists a pause or new laws for now:** [Jonathan Reynolds](/ref/politicians-ai-europe#jonathan-reynolds-united-kingdom) (United Kingdom).
 
 ## The evidence
 
@@ -147,6 +151,15 @@ President.
 - 23 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
+#### Gabriel Attal (France)
+
+Former prime minister and candidate for president in 2027.
+
+**Deal between countries (our reading)**
+
+- 24 Sep 2026, [Public Sénat, reporting a Politico event](https://www.publicsenat.fr/actualites/politique/presidentielle-2027-attal-le-pen-et-melenchon-trois-manieres-de-parler-a-un-pays-exaspere)
+  - *Our reading:* Reported, not quoted: wants international regulation modelled on nuclear power that would not slow AI development.
+
 ### Germany
 
 #### Friedrich Merz (Germany)
@@ -205,6 +218,15 @@ Junior digital minister, CDU.
 - 25 Sep 2026, [Bundestag record (PDF)](https://dserver.bundestag.de/btp/21/21097.pdf): "Global standards are needed. A global, independent oversight body is needed."
   - The same speech said the greatest risk is missing the opportunities. Our translation.
 
+#### Karsten Wildberger (Germany)
+
+Digital Minister, CDU.
+
+**Safety rules; Deal between countries**
+
+- 3 Sep 2026, [Politico interview, quoted by Hasepost](https://hasepost.de/wildberger-will-globale-ki-aufsicht-nach-atom-vorbild-751097/): "The risks are real. There is an urgent need for international cooperation on how we make systems that are becoming more and more autonomous safe on the decisive questions."
+  - Proposes international oversight modelled on the nuclear watchdog, and required reporting of serious incidents. Has also said the greatest risk is Germany not taking part enough in AI. Our translation.
+
 ### Hungary
 
 #### Zoltán Tanács (Hungary)
@@ -228,6 +250,15 @@ Prime Minister.
   - *Our reading:* Rejects a general pause, but says one should be considered for areas such as defence and finance, and where human control could be lost, if every country joins. Our translation.
 - 15 Dec 2026, [A News, from the G20](https://www.anews.com.tr/world/2026/12/16/italys-meloni-urges-g20-to-establish-shared-commitments-on-ai-risks-emphasizes-need-for-human-oversight): "These systems are developing faster than our ability to set their limits"
   - *Our reading:* Proposed shared commitments between governments that would cover AI able to improve or copy itself without human oversight.
+
+#### Guido Crosetto (Italy)
+
+Defence Minister.
+
+**Wants action, measure not named**
+
+- 14 Dec 2026, [Post on X, quoted by Key4biz](https://www.key4biz.it/rischi-dellai-nuovo-allarme-di-amodei-crosetto-serve-un-limite/595626/): "A limit is needed. It was already needed."
+  - Did not say what the limit should be. Our translation.
 
 ### Norway
 
@@ -276,6 +307,17 @@ Prime Minister.
   - From a speech about protecting children from AI. Our translation.
 - 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+### Sweden
+
+#### Ulf Kristersson (Sweden)
+
+Prime Minister.
+
+**Deal between countries (our reading)**
+
+- 16 Dec 2026, [TV4](https://www.tv4.se/artikel/72EWhWn0vyp7jApRCEdXLs/kristersson-tonar-ner-ai-risken-efter-finska-varningen): "Broadly pointing to warnings with rather unspecific risks on a six-month horizon, I don't think that makes people safer."
+  - *Our reading:* Plays down a warning of catastrophe within six months. TV4 reports support for strong international regulation, without a direct quote. Our translation.
 
 ### Switzerland
 
@@ -437,6 +479,14 @@ MP, Independent.
 - 15 Dec 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x): "strong, enforceable and fit-for-purpose AI regulations"
 - 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
   - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+
+#### Sian Berry (United Kingdom)
+
+MP, Green Party.
+
+**Safety rules**
+
+- 10 Sep 2026, [Anadolu Agency, on the Green Party plan](https://aa.com.tr/en/europe/uk-green-party-proposes-5-point-plan-to-tighten-ai-regulation/4052925): "Greens want strong regulation of AI, with clear safeguards against harmful uses and proper democratic accountability."
 
 
 ## What we searched, and gaps

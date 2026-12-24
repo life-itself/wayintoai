@@ -153,9 +153,9 @@ def ladder(who):
 
 # Shown in the overview chart, in this order: (name in the YAML, label).
 SENIOR = [("Bernie Sanders", "Bernie Sanders, US"), ("Abdul El-Sayed", "Abdul El-Sayed, US"), ("Ed Davey", "Ed Davey, UK"), ("German Greens", "German Greens"),
-          ("Elizabeth Warren", "Elizabeth Warren, US"), ("Elissa Slotkin", "Elissa Slotkin, US"), ("Maura Healey", "Maura Healey, US"), ("Giorgia Meloni", "Giorgia Meloni, Italy"),
+          ("Elizabeth Warren", "Elizabeth Warren, US"), ("Elissa Slotkin", "Elissa Slotkin, US"), ("Maura Healey", "Maura Healey, US"), ("Kamala Harris", "Kamala Harris, US"), ("Giorgia Meloni", "Giorgia Meloni, Italy"),
           ("Ursula von der Leyen", "Ursula von der Leyen, EU"), ("Hakeem Jeffries", "Hakeem Jeffries, US"), ("Cory Booker", "Cory Booker, US"),
-          ("Andy Burnham", "Andy Burnham, UK"), ("Emmanuel Macron", "Emmanuel Macron, France"), ("Friedrich Merz", "Friedrich Merz, Germany"), ("Pedro Sánchez", "Pedro Sánchez, Spain"),
+          ("Pete Buttigieg", "Pete Buttigieg, US"), ("Andy Burnham", "Andy Burnham, UK"), ("Emmanuel Macron", "Emmanuel Macron, France"), ("Friedrich Merz", "Friedrich Merz, Germany"), ("Pedro Sánchez", "Pedro Sánchez, Spain"),
           ("Mark Carney", "Mark Carney, Canada"), ("Anthony Albanese", "Anthony Albanese, Australia"), ("Lawrence Wong", "Lawrence Wong, Singapore"), ("Cyril Ramaphosa", "Cyril Ramaphosa, South Africa"),
           ("Recep Tayyip Erdoğan", "R. T. Erdoğan, Türkiye"), ("Chuck Schumer", "Chuck Schumer, US"), ("Xi Jinping", "Xi Jinping, China"), ("Takaichi Sanae", "Takaichi Sanae, Japan"),
           ("Donald Trump", "Donald Trump, US"), ("Javier Milei", "Javier Milei, Argentina")]

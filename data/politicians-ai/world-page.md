@@ -10,7 +10,7 @@ tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintel
 
 **In short:** We found no national leader outside the US and Europe who asks for a pause on frontier AI. Several want required safety tests and a shared international body. The strongest calls come from members of parliament in Canada, for a ban on superintelligence, and Australia, for a ban on unsafe AI building AI.
 
-This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and [[politicians-ai-europe]].
+This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-europe|European politicians]].
 
 ## What stands out
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="342" viewBox="0 0 720 342" role="img">
 <title>Seats in the incoming US Congress by support for limits on frontier AI</title>
-<desc>Senate: 4 back a pause or ban, 20 more back another limit, 76 neither found; House: 14 back a pause or ban, 50 more back another limit, 371 neither found</desc>
+<desc>Senate: 4 back a pause or ban, 21 more back another limit, 75 neither found; House: 14 back a pause or ban, 50 more back another limit, 371 neither found</desc>
 <style>.bg{fill:#fbfbf9}.t{fill:#1b1b1d}.tm{fill:#5f5f66}.g{fill:#dcdcd7}.l{fill:#a9b6ea}.a{fill:#2140c4}.w{fill:#fbfbf9}.o{fill:#fbfbf9;stroke:#2140c4;stroke-width:2}.r{stroke:#e2e2de;fill:none}.e{stroke:#fbfbf9;stroke-width:.7}.f{font:13px 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-weight:600}.x{font-size:11px}.big{font-size:17px}.n{font-size:17px}.m{fill:#8a8a90}@media (prefers-color-scheme:dark){.bg{fill:#0e0e10}.t{fill:#e9e9e6}.tm{fill:#a5a5ad}.g{fill:#34343a}.l{fill:#4a5a9e}.a{fill:#93a6ff}.w{fill:#0e0e10}.o{fill:#0e0e10;stroke:#93a6ff}.r{stroke:#2c2c31}.e{stroke:#0e0e10}}</style>
 <rect class="bg" width="720" height="342"/>
 <circle class="a" cx="23.0" cy="232.0" r="5.6"/>
@@ -27,7 +27,7 @@
 <circle class="l" cx="106.2" cy="203.8" r="5.6"/>
 <circle class="l" cx="77.9" cy="179.8" r="5.6"/>
 <circle class="l" cx="49.6" cy="155.9" r="5.6"/>
-<circle class="g" cx="64.7" cy="166.7" r="5.6"/>
+<circle class="l" cx="64.7" cy="166.7" r="5.6"/>
 <circle class="g" cx="58.7" cy="145.7" r="5.6"/>
 <circle class="g" cx="74.4" cy="156.4" r="5.6"/>
 <circle class="g" cx="87.4" cy="169.5" r="5.6"/>
@@ -103,7 +103,7 @@
 <circle class="g" cx="230.0" cy="232.0" r="5.6"/>
 <circle class="g" cx="211.5" cy="232.0" r="5.6"/>
 <circle class="g" cx="193.0" cy="232.0" r="5.6"/>
-<text class="t f s big" x="145.0" y="218.0" text-anchor="middle">24</text>
+<text class="t f s big" x="145.0" y="218.0" text-anchor="middle">25</text>
 <text class="tm f" x="145.0" y="234.0" text-anchor="middle">of 100</text>
 <text class="t f s" x="145.0" y="262.0" text-anchor="middle">Senate</text>
 <circle class="a" cx="286.0" cy="232.0" r="4.9"/>

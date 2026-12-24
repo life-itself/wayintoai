@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="467" viewBox="0 0 720 467" role="img">
 <title>Members of the incoming Congress who back at least one limit on frontier AI, by state</title>
-<desc>ME 2 of 4; VT 3 of 3; NH 1 of 4; WA 3 of 12; IL 2 of 19; MI 4 of 15; NY 6 of 28; MA 5 of 11; OR 1 of 8; IN 3 of 11; OH 1 of 17; PA 3 of 19; NJ 7 of 14; CT 3 of 7; CA 17 of 54; UT 1 of 6; CO 3 of 10; MO 1 of 10; VA 3 of 13; MD 2 of 10; AZ 4 of 11; NM 1 of 5; NC 1 of 16; SC 1 of 9; LA 1 of 8; AL 2 of 9; HI 1 of 4; TX 3 of 40; FL 3 of 30</desc>
+<desc>ME 2 of 4; VT 3 of 3; NH 1 of 4; WA 3 of 12; IL 2 of 19; MI 4 of 15; NY 6 of 28; MA 5 of 11; OR 1 of 8; IN 3 of 11; OH 1 of 17; PA 3 of 19; NJ 7 of 14; CT 3 of 7; CA 17 of 54; UT 1 of 6; CO 3 of 10; MO 1 of 10; VA 3 of 13; MD 2 of 10; AZ 4 of 11; NM 1 of 5; NC 1 of 16; SC 1 of 9; LA 1 of 8; AL 2 of 9; GA 1 of 16; HI 1 of 4; TX 3 of 40; FL 3 of 30</desc>
 <style>.bg{fill:#fbfbf9}.t{fill:#1b1b1d}.tm{fill:#5f5f66}.g{fill:#dcdcd7}.l{fill:#a9b6ea}.a{fill:#2140c4}.w{fill:#fbfbf9}.o{fill:#fbfbf9;stroke:#2140c4;stroke-width:2}.r{stroke:#e2e2de;fill:none}.e{stroke:#fbfbf9;stroke-width:.7}.f{font:13px 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-weight:600}.x{font-size:11px}.big{font-size:17px}.n{font-size:17px}.m{fill:#8a8a90}@media (prefers-color-scheme:dark){.bg{fill:#0e0e10}.t{fill:#e9e9e6}.tm{fill:#a5a5ad}.g{fill:#34343a}.l{fill:#4a5a9e}.a{fill:#93a6ff}.w{fill:#0e0e10}.o{fill:#0e0e10;stroke:#93a6ff}.r{stroke:#2c2c31}.e{stroke:#0e0e10}}</style>
 <rect class="bg" width="720" height="467"/>
 <rect class="g" x="24.0" y="12.0" width="53" height="45.2" opacity=".55"/>
@@ -141,9 +141,9 @@
 <rect class="bg" x="416.0" y="301.0" width="53" height="45.2"/><rect class="a" x="416.0" y="301.0" width="53" height="45.2" opacity="0.55"/>
 <text class="t f s" x="442.5" y="320.0" text-anchor="middle">AL</text>
 <text class="t f x" x="442.5" y="337.0" text-anchor="middle">2/9</text>
-<rect class="g" x="472.0" y="301.0" width="53" height="45.2" opacity=".55"/>
+<rect class="bg" x="472.0" y="301.0" width="53" height="45.2"/><rect class="a" x="472.0" y="301.0" width="53" height="45.2" opacity="0.3"/>
 <text class="t f s" x="498.5" y="320.0" text-anchor="middle">GA</text>
-<text class="tm f x" x="498.5" y="337.0" text-anchor="middle">0/16</text>
+<text class="t f x" x="498.5" y="337.0" text-anchor="middle">1/16</text>
 <rect class="bg" x="80.0" y="349.1" width="53" height="45.2"/><rect class="a" x="80.0" y="349.1" width="53" height="45.2" opacity="0.55"/>
 <text class="t f s" x="106.5" y="368.1" text-anchor="middle">HI</text>
 <text class="t f x" x="106.5" y="385.1" text-anchor="middle">1/4</text>

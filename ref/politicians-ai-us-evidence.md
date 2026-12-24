@@ -8,7 +8,7 @@ tags: [ai-policy, ai-risk, us-politics]
 
 # US politicians on AI limits: the evidence
 
-This page holds the evidence behind [[politicians-ai-us]]. Each person has the kinds of limit we credit them with, then the statements and bills that support it.
+This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each person has the kinds of limit we credit them with, then the statements and bills that support it.
 
 - **Our reading** marks a judgement we made because the words were vague. It covers one entry, not everything that person has said.
 - Dates are when the words were said or the bill was introduced or joined.
@@ -51,6 +51,13 @@ This page holds the evidence behind [[politicians-ai-us]]. Each person has the k
 - 3 Dec 2026, [Post on X, with video of a Senate speech](https://x.com/SenBooker/status/2128659465737998703): "The race to recursive self-improvement is reckless. Congress must rein it in."
   - See [[cory-booker-recursive-self-improvement-reckless]].
 - 22 Nov 2026, [Thread on X](https://x.com/SenBooker/status/2124639269545501092): "We should rein in the race to recursive self-improvement, require reporting on compute allocations and algorithmic progress, establish verifiable shutdown protocols for emergencies, and more."
+
+### Sen. Ted Budd (R-NC)
+
+**Opposes or resists limits**
+
+- 23 Sep 2026, [Interview with Raw Story](https://www.rawstory.com/ai-trump-warning/): "I don't think you need to slow down, because China's not slowing down, but what you need to do is make sure they're focusing their engineering effort on safety."
+  - Opposes slowing down, but wants companies to focus on safety. The date is that of the report.
 
 ### Sen. Maria Cantwell (D-WA)
 
@@ -179,6 +186,13 @@ This page holds the evidence behind [[politicians-ai-us]]. Each person has the k
 **Wants action, measure not named**
 
 - 9 Sep 2026, [Post on X](https://x.com/PattyMurray/status/2097721427348611452): "If we are smart enough to create such powerful AI, then we are smart enough to regulate it."
+
+### Sen. Jon Ossoff (D-GA)
+
+**Safety rules; Deal between countries**
+
+- 18 Sep 2026, [Campaign rally, reported by AP](https://www.bangordailynews.com/2026/09/18/nation/potential-democratic-candidates-race-to-respond-to-ai-threat-amid-trumps-dismissals/): "a capable president would move swiftly to secure and reassure the American people, rush inspectors into frontier labs, fortify the nation against bioterrorism, demand legislation from Congress, and lead the world toward an AI treaty"
+  - Said this is what "a capable president" would do. The date is that of the report; the rally was the weekend before.
 
 ### Senator-elect Chris Pappas (D-NH)
 
@@ -841,11 +855,13 @@ Incoming chair of the House Energy and Commerce Committee.
 
 President.
 
-**Deal between countries (our reading); Opposes or resists limits**
+**Power to stop a model (our reading); Deal between countries (our reading); Opposes or resists limits**
 
 - 16 Dec 2026, [Remarks reported by HuffPost](https://www.huffpost.com/entry/trump-xi-ai-guardrails_n_6b2303b3e4b0be1abaeff308): "My feeling is that if he does them, I want to do them"
   - *Our reading:* "He" is Xi Jinping and "them" is AI guardrails. It is conditional and names no measure.
 - 15 Dec 2026, [Statement at the G20 summit](https://www.freemalaysiatoday.com/category/highlight/2026/12/16/trump-tells-g20-us-totally-rejects-global-ai-oversight): "totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence"
+- 15 Dec 2026, [Remarks at the G20, Newsweek](https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html): "We could address issues in a very collaborative form, or sort of a cease-and-desist power, where you have to immediately get at it on a case-by-case basis"
+  - *Our reading:* One idea floated before talks with China, not a proposal. Does not say who would hold the power.
 - 20 Nov 2026, [Press remarks after meeting Xi Jinping (NPR)](https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference): "Problem is, it may be too super. So, President Xi and I agree that we're going to do some joint guardrails, the two of us."
   - *Our reading:* Names joint US–China guardrails but not what they would do.
 - 14 Sep 2026, [Post on Truth Social, as quoted by news reports](https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html): "The only control or 'guardrails' that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT"
@@ -867,6 +883,15 @@ Director of National Intelligence and chair of the White House Super Intelligenc
 
 - 4 Oct 2026, [Interview quoted by NPR](https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump): "I don't think any American should think that that's a good strategy"
   - "That" is a pause. The date is NPR's report; the interview was in September.
+
+### Scott Bessent (R)
+
+Treasury Secretary.
+
+**Opposes or resists limits**
+
+- 3 Oct 2026, [Axios interview, quoted by Bloomberg](https://theedgemalaysia.com/node/820432): "Well, then they should slow down."
+  - *Our reading:* A reply to AI executives who asked for regulation: puts the duty on the companies, not on law. Also backs a US–China system for reporting AI incidents.
 
 ## Governors
 
@@ -922,6 +947,15 @@ Governor.
 
 - 21 Sep 2026, [Transcript on the governor's site](https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-ai-safety-governor-hochul-announces-next-steps-regulate): "We may even explore safeguards like AI kill switches if they're deemed feasible and in the best interest of our state."
   - The kill switch is only something to explore, so we do not count it. Also ordered a one-year moratorium on very large data centres.
+
+### Amy Klobuchar (D-MN)
+
+Governor of Minnesota from January 2027, and senator until then.
+
+**Power to stop a model (our reading); Safety rules**
+
+- 11 Sep 2026, [Statement to Nextgov](https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/): "That includes requiring developers to work with government experts to verify and test models to make sure AI is safe. We cannot allow the release of dangerous models, including those that evade the control of their developers."
+  - *Our reading:* "Cannot allow" suggests a power to block a release, but does not say who would hold it.
 
 ### Tina Kotek (D-OR)
 
@@ -985,6 +1019,35 @@ Governor.
 
 - 10 Dec 2026, [Governor's press release](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html): "As the federal government fails to act, Virginia has an opportunity — and a responsibility — to lead."
   - The [plan](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf) would let the governor cut computing power to dangerous models in an emergency, require incident reports and independent evaluation, and regulate AI that improves itself.
+
+## National figures out of office
+
+### Pete Buttigieg (D-MI)
+
+Former Transportation Secretary.
+
+**Power to stop a model (our reading); Safety rules**
+
+- 13 Sep 2026, [NBC's Meet the Press, quoted by CNN](https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/): "There need to be safeguards. There need to be rules. There need to be limits. There needs to be a kill switch on rogue AI."
+  - *Our reading:* Did not say who would hold the kill switch, government or the company.
+
+### Kamala Harris (D-CA)
+
+Former Vice President.
+
+**Pause frontier AI (our reading); Safety rules; Deal between countries**
+
+- 14 Sep 2026, [Post on X, quoted by CNN](https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/): "We must responsibly slow the pace of frontier AI development"
+  - *Our reading:* Asks for a slower pace, which is close to a pause but not the same. Also asks for a federal oversight body, and a treaty "with countries like China" that would limit the speed of AI development.
+
+### Barack Obama (D)
+
+Former President.
+
+**Safety rules**
+
+- 14 Sep 2026, [Statement, quoted by CNN](https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/): "We need government – and specifically our leaders in Washington – to get proactive in coming up with concrete proposals, laws and regulations that deal with serious safety concerns, anticipate AI’s impact on jobs and our kids, and make sure that AI’s benefits are widely spread"
+  - Asks for laws on safety in general and names no specific limit.
 
 ## Attorneys general
 

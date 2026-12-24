@@ -105,8 +105,8 @@ def region(key, slugname):
     rows = ["| Who | " + " | ".join(ASKS[a][0] for a in used) + " |", "|---|" + ":-:|" * len(used)]
     for p in sorted((p for p in people if set(p["got"]) & set(ASKS)), key=lambda p: (order(p)[:2], p["country"], p["name"])):
         cells = [{"stated": "●", "reading": "○"}.get(p["got"].get(a), "") for a in used]
-        rows.append(f"| [{p['name']}](#{slug(head(p))}), {p['country']} | " + " | ".join(cells) + " |")
-    lst = lambda k: ", ".join(f"[{p['name']}](#{slug(head(p))}) ({p['country']})" for p in people if k in p["got"])
+        rows.append(f"| [{p['name']}](/ref/{slugname}#{slug(head(p))}), {p['country']} | " + " | ".join(cells) + " |")
+    lst = lambda k: ", ".join(f"[{p['name']}](/ref/{slugname}#{slug(head(p))}) ({p['country']})" for p in people if k in p["got"])
     body = []
     for c in sorted({p["country"] for p in people}):
         body += [f"### {c}", ""] + [evidence(p, region=True).replace("### ", "#### ", 1) for p in people if p["country"] == c]
@@ -158,7 +158,7 @@ def main():
     vague = [p for p in byg("senate") + byg("house") if "unspecified" in p["got"]]
     ctx = {
         "chart": CHART, "senate_grid": grid(byg("senate", A)), "house_grid": grid(byg("house", A)),
-        "governor_grid": grid(byg("governor", A)), "vague": names(vague),
+        "governor_grid": grid(byg("governor", A)), "national_grid": grid(byg("national", A)), "vague": names(vague),
         "bill_table": "\n".join(["| Bill | What it would do | Sponsors |", "|---|---|---|"] + [f"| [{b['title']}]({b['url']}) ({b['id']}, {day(b['date'])}) | {b['does']} | {b['line']} |" for b in bills]),
         "count_table": "\n".join(["| What they support | Members of Congress | Republicans |", "|---|---|---|"] + [f"| {'**' if i == 0 else ''}{ASKS[a][1]}{'**' if i == 0 else ''} | {'**' if i == 0 else ''}{t}{'**' if i == 0 else ''} | {r} |" for i, (a, (t, r)) in enumerate(sorted(counts.items(), key=lambda kv: -kv[1][0]))]),
         "n_sitting": len(sitting), "n_senate": sum(p["group"] == "senate" for p in sitting), "n_house": sum(p["group"] == "house" for p in sitting), "n_vague": len(vague),
@@ -167,7 +167,7 @@ def main():
         ctx["n_" + a], ctx["r_" + a] = t, r
     fill = lambda t: re.sub(r"\{\{(\w+)\}\}", lambda m: str(ctx[m.group(1)]), t)
     (ROOT / "ref/politicians-ai-us.md").write_text(fill((HERE / "us-page.md").read_text()))
-    sections = [("senate", "Senate"), ("house", "House of Representatives"), ("whitehouse", "White House"), ("governor", "Governors"), ("ag", "Attorneys general"), ("state", "State legislators"), ("mayor", "Mayors")]
+    sections = [("senate", "Senate"), ("house", "House of Representatives"), ("whitehouse", "White House"), ("governor", "Governors"), ("national", "National figures out of office"), ("ag", "Attorneys general"), ("state", "State legislators"), ("mayor", "Mayors")]
     body = [fill((HERE / "us-evidence-intro.md").read_text())]
     for g, t in sections:
         ps = sorted(byg(g), key=lambda p: p["name"].split()[-1]) if g != "whitehouse" else byg(g)

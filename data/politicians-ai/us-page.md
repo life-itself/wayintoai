@@ -10,7 +10,7 @@ tags: [moc, ai-policy, ai-pause, politics, us-politics, superintelligence, regul
 
 **In short:** {{n_sitting}} members of the Congress that starts on 3 January 2027 back at least one specific limit on the most powerful AI. Only {{n_pause}} back a pause and {{n_ban}} a ban on superintelligence, none of them Republican. Two ideas have real support in both parties: safety rules ({{n_rules}} members) and a power for government to stop a dangerous model ({{n_power}}).
 
-This is the US part of [[moc-politicians-ai-pause]]. Every name links to [[politicians-ai-us-evidence|the evidence page]], with quotes, dates and sources.
+This is the US part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. Every name links to [[politicians-ai-us-evidence|the evidence page]], with quotes, dates and sources.
 
 ## What Congress supports
 
@@ -46,7 +46,7 @@ Democrats take over both chambers on 3 January 2027. Reuters notes that new rule
 
 | Who | Position |
 |---|---|
-| [Donald Trump](/ref/politicians-ai-us-evidence#donald-trump-r), President | Rejects new rules and any global regime. Said in November that he and Xi Jinping would do "joint guardrails"; in December, only that he would if Xi does |
+| [Donald Trump](/ref/politicians-ai-us-evidence#donald-trump-r), President | Rejects new rules and any global regime. Said in November that he and Xi Jinping would do "joint guardrails"; in December, only that he would if Xi does. Has floated "sort of a cease-and-desist power" |
 | [Hakeem Jeffries](/ref/politicians-ai-us-evidence#rep-hakeem-jeffries-d-ny), next House Speaker | Safety rules: a required review before a frontier model is released, and regulation of AI that improves itself. Not a pause |
 | [Chuck Schumer](/ref/politicians-ai-us-evidence#sen-chuck-schumer-d-ny), next Senate majority leader | "Strong guardrails" in the first six months. Has not said what they are |
 | [Frank Pallone](/ref/politicians-ai-us-evidence#rep-frank-pallone-d-nj) and [Zoe Lofgren](/ref/politicians-ai-us-evidence#rep-zoe-lofgren-d-ca), next chairs of two key House committees | Back Jeffries's plan |
@@ -67,7 +67,7 @@ No Republican in Congress has backed a pause or a ban on superintelligence. {{r_
 - **[Jay Obernolte](/ref/politicians-ai-us-evidence#rep-jay-obernolte-r-ca)** co-wrote the first FRONTIER Act, which lets the Commerce Secretary suspend one.
 - **[Celeste Maloy](/ref/politicians-ai-us-evidence#rep-celeste-maloy-r-ut)** goes furthest. The draft SAFE AI Act would also let a regulator limit how fast AI abilities grow.
 - **[Jim Banks](/ref/politicians-ai-us-evidence#sen-jim-banks-r-in)** wants Commerce to be able to order a lab to stop a dangerous activity for 30 days at a time.
-- **[Ted Cruz](/ref/politicians-ai-us-evidence#sen-ted-cruz-r-tx)**, **[Rand Paul](/ref/politicians-ai-us-evidence#sen-rand-paul-r-ky)** and **[Mike Johnson](/ref/politicians-ai-us-evidence#rep-mike-johnson-r-la)** have opposed a pause or blocked bills. Cruz and Johnson leave room for some guardrails.
+- **[Ted Cruz](/ref/politicians-ai-us-evidence#sen-ted-cruz-r-tx)**, **[Ted Budd](/ref/politicians-ai-us-evidence#sen-ted-budd-r-nc)**, **[Rand Paul](/ref/politicians-ai-us-evidence#sen-rand-paul-r-ky)** and **[Mike Johnson](/ref/politicians-ai-us-evidence#rep-mike-johnson-r-la)** have opposed a pause or blocked bills. Cruz and Johnson leave room for some guardrails.
 
 ## The main bills
 
@@ -88,6 +88,12 @@ States are moving faster than Congress. Some governors run states where the big 
 - **California legislators** have the strongest state bills: a temporary halt on AI that improves itself (SB 11) and a state power to limit it (SB 27).
 - **Josh Shapiro** and **Spencer Cox** want federal rules but have not backed a pause.
 
+## National figures out of office
+
+{{national_grid}}
+
+Harris and Buttigieg are both seen as possible candidates for president in 2028. Harris wants to slow frontier AI and [agree a treaty](https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/) with countries including China.
+
 ## Worried, but no specific ask
 
 These {{n_vague}} members have voiced serious concern since September 2026 without naming a limit in law: {{vague}}.
@@ -100,9 +106,9 @@ These {{n_vague}} members have voiced serious concern since September 2026 witho
 
 - **Statements:** we started from the AI Policy Network's [list of quotes by members of Congress](https://theaipn.org/issue/quotes/), then searched for later and more specific ones.
 - **Bills:** we read sponsors from official records for 17 bills, up to 24 December 2026. Newer bills or sponsors may be missing.
-- **States:** we looked at all 50 governors. We found a position on frontier AI in 17 states, and only local data centre pauses in nine more. We did not search mayors fully.
+- **States:** we looked at all 50 governors. We found a position on frontier AI in 17 states, not counting governors-elect, and only local data centre pauses in nine more. We did not search mayors fully.
 - **Chip bills:** we count support for chip controls only when it comes as part of an AI safety plan. Most chip bills are about competing with China.
 - **Left out:** a general product liability bill (the AI LEAD Act) and one on monitoring self-improving AI through voluntary agreements.
 - **Limits:** co-sponsoring a bill is weaker evidence than a speech. Silence does not mean opposition.
 
-See also [[politicians-ai-europe]] and [[politicians-ai-world]].
+See also [[politicians-ai-europe|European politicians]] and [[politicians-ai-world|the rest of the world]].

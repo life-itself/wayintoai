@@ -9,6 +9,7 @@
     - {date: 2026-09-14, where: "Post on Truth Social, as quoted by news reports", url: "https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html", quote: "The only control or 'guardrails' that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT", asks: [opposes]}
     - {date: 2026-11-20, where: "Press remarks after meeting Xi Jinping (NPR)", url: "https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference", quote: "Problem is, it may be too super. So, President Xi and I agree that we're going to do some joint guardrails, the two of us.", asks: [treaty], reading: "Names joint US–China guardrails but not what they would do."}
     - {date: 2026-12-15, where: "Statement at the G20 summit", url: "https://www.freemalaysiatoday.com/category/highlight/2026/12/16/trump-tells-g20-us-totally-rejects-global-ai-oversight", quote: "totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence", asks: [opposes]}
+    - {date: 2026-12-15, where: "Remarks at the G20, Newsweek", url: "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html", quote: "We could address issues in a very collaborative form, or sort of a cease-and-desist power, where you have to immediately get at it on a case-by-case basis", asks: [power], reading: "One idea floated before talks with China, not a proposal. Does not say who would hold the power."}
     - {date: 2026-12-16, where: "Remarks reported by HuffPost", url: "https://www.huffpost.com/entry/trump-xi-ai-guardrails_n_6b2303b3e4b0be1abaeff308", quote: "My feeling is that if he does them, I want to do them", asks: [treaty], reading: "\"He\" is Xi Jinping and \"them\" is AI guardrails. It is conditional and names no measure."}
 - name: JD Vance
   office: Vice President
@@ -188,3 +189,36 @@
   group: mayor
   entries:
     - {date: 2026-10-05, where: "Yahoo News", url: "https://www.yahoo.com/news/politics/articles/10-chance-humanity-could-come-101006415.html", quote: "I think that there has to be regulation of this technology at every single level", asks: [unspecified]}
+- name: Kamala Harris
+  office: "Former Vice President"
+  party: D
+  state: CA
+  group: national
+  entries:
+    - {date: 2026-09-14, where: "Post on X, quoted by CNN", url: "https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/", quote: "We must responsibly slow the pace of frontier AI development", asks: [pause, rules, treaty], read_asks: [pause], reading: "Asks for a slower pace, which is close to a pause but not the same. Also asks for a federal oversight body, and a treaty \"with countries like China\" that would limit the speed of AI development."}
+- name: Pete Buttigieg
+  office: "Former Transportation Secretary"
+  party: D
+  state: MI
+  group: national
+  entries:
+    - {date: 2026-09-13, where: "NBC's Meet the Press, quoted by CNN", url: "https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/", quote: "There need to be safeguards. There need to be rules. There need to be limits. There needs to be a kill switch on rogue AI.", asks: [rules, power], read_asks: [power], reading: "Did not say who would hold the kill switch, government or the company."}
+- name: Barack Obama
+  office: "Former President"
+  party: D
+  group: national
+  entries:
+    - {date: 2026-09-14, where: "Statement, quoted by CNN", url: "https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/", quote: "We need government – and specifically our leaders in Washington – to get proactive in coming up with concrete proposals, laws and regulations that deal with serious safety concerns, anticipate AI’s impact on jobs and our kids, and make sure that AI’s benefits are widely spread", asks: [rules], note: "Asks for laws on safety in general and names no specific limit."}
+- name: Amy Klobuchar
+  office: "Governor of Minnesota from January 2027, and senator until then"
+  party: D
+  state: MN
+  group: governor
+  entries:
+    - {date: 2026-09-11, where: "Statement to Nextgov", url: "https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/", quote: "That includes requiring developers to work with government experts to verify and test models to make sure AI is safe. We cannot allow the release of dangerous models, including those that evade the control of their developers.", asks: [rules, power], read_asks: [power], reading: "\"Cannot allow\" suggests a power to block a release, but does not say who would hold it."}
+- name: Scott Bessent
+  office: "Treasury Secretary"
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-10-03, where: "Axios interview, quoted by Bloomberg", url: "https://theedgemalaysia.com/node/820432", quote: "Well, then they should slow down.", asks: [opposes], reading: "A reply to AI executives who asked for regulation: puts the duty on the companies, not on law. Also backs a US–China system for reporting AI incidents."}

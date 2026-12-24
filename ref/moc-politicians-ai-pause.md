@@ -12,7 +12,7 @@ newsletter_url: https://wayintoai.com/weekly/2026-w51
 
 **In short:** We have found no head of government who demands a pause on frontier AI. What many do back is safety testing: leaders and ministers of 37 countries have signed a joint call for it. The US, China and the UK have not. Calls for a pause or ban come from members of parliaments, above all in the US Congress and the UK.
 
-This page covers the most senior figures. The full lists, with evidence for every name, are in [[politicians-ai-us]], [[politicians-ai-europe]] and [[politicians-ai-world]]. For campaign groups, see [[moc-ai-pause-movement]].
+This page covers the most senior figures. The full lists, with evidence for every name, are in [[politicians-ai-us|US politicians]], [[politicians-ai-europe|European politicians]] and [[politicians-ai-world|the rest of the world]]. For campaign groups, see [[moc-ai-pause-movement|the pause movement]].
 
 ## Where senior politicians stand
 
@@ -38,7 +38,7 @@ France, Germany, Spain, Poland, Canada, Australia, Singapore, Türkiye and South
 
 ## China
 
-Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. No Chinese statement we found names a specific limit. In September, China and the US agreed to open [a channel for AI incidents](https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says). See [[politicians-ai-world]].
+Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. No Chinese statement we found names a specific limit. In September, China and the US agreed to open [a channel for AI incidents](https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says). See [[politicians-ai-world|the rest of the world]].
 
 ## United States
 
@@ -46,7 +46,7 @@ New laws need Congress, and probably President Trump's agreement. Democrats take
 
 | Who | Pause or ban? | What they want |
 |---|---|---|
-| [President Donald Trump (R)](/ref/politicians-ai-us-evidence#donald-trump-r) | No | No new rules or global regime, but possible "joint guardrails" with China |
+| [President Donald Trump (R)](/ref/politicians-ai-us-evidence#donald-trump-r) | No | No new rules or global regime, but possible guardrails with China, perhaps "sort of a cease-and-desist power" |
 | [Rep. Hakeem Jeffries (D)](/ref/politicians-ai-us-evidence#rep-hakeem-jeffries-d-ny), next House Speaker | No | A required review before frontier models are released; regulation of AI that improves itself |
 | [Sen. Chuck Schumer (D)](/ref/politicians-ai-us-evidence#sen-chuck-schumer-d-ny), next Senate majority leader | Not said | "Strong, durable AI guardrails", not yet defined |
 | [Sen. Bernie Sanders (I)](/ref/politicians-ai-us-evidence#sen-bernie-sanders-i-vt) | Both | Pause advanced AI and permanently ban superintelligence |
@@ -54,6 +54,7 @@ New laws need Congress, and probably President Trump's agreement. Democrats take
 | [Sen. Elissa Slotkin (D)](/ref/politicians-ai-us-evidence#sen-elissa-slotkin-d-mi) | Pause | Also pause data centres and top chip exports to China. [[elissa-slotkin-ai-pause]] |
 | [Senator-elect Abdul El-Sayed (D)](/ref/politicians-ai-us-evidence#senator-elect-abdul-el-sayed-d-mi) | Both | "Full on pause", and a ban on superintelligence |
 | [Sen. Cory Booker (D)](/ref/politicians-ai-us-evidence#sen-cory-booker-d-nj) | No | Rein in AI building AI. [[cory-booker-recursive-self-improvement-reckless]] |
+| [Kamala Harris (D)](/ref/politicians-ai-us-evidence#kamala-harris-d-ca), former Vice President | A slowdown | "Responsibly slow the pace of frontier AI development", and a treaty with countries like China |
 | [Gov. Maura Healey (D)](/ref/politicians-ai-us-evidence#maura-healey-d-ma), Massachusetts | Pause | "I'd like to see a pause in AI" |
 
 ## Europe
@@ -88,9 +89,9 @@ Not politicians, but relevant to what politicians are being asked for:
 
 ## Related
 
-- [[politicians-ai-us]]: every US politician we have found, by what they ask for
-- [[politicians-ai-europe]]: the EU, the UK and other European countries
-- [[politicians-ai-world]]: Asia, Canada, Australia, Africa and the Gulf
+- [[politicians-ai-us|US politicians]]: every US politician we have found, by what they ask for
+- [[politicians-ai-europe|European politicians]]: the EU, the UK and other European countries
+- [[politicians-ai-world|the rest of the world]]: Asia, Canada, Australia, Africa and the Gulf
 - [[ai-risk-us-midterms]]: how AI risk entered the 2026 elections
-- [[moc-ai-pause-movement]]: the groups campaigning for a pause or ban
+- [[moc-ai-pause-movement|the pause movement]]: the groups campaigning for a pause or ban
 - [[moc-ai-change-of-heart]]: people newly worried since August 2026

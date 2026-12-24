@@ -194,3 +194,28 @@
   country: "Other countries"
   entries:
     - {joint: call}
+- name: "Guido Crosetto"
+  office: "Defence Minister"
+  country: Italy
+  entries:
+    - {date: 2026-12-14, where: "Post on X, quoted by Key4biz", url: "https://www.key4biz.it/rischi-dellai-nuovo-allarme-di-amodei-crosetto-serve-un-limite/595626/", quote: "A limit is needed. It was already needed.", original: "Serve un limite. Sarebbe già servito", asks: [unspecified], note: "Did not say what the limit should be. Our translation."}
+- name: "Karsten Wildberger"
+  office: "Digital Minister, CDU"
+  country: Germany
+  entries:
+    - {date: 2026-09-03, where: "Politico interview, quoted by Hasepost", url: "https://hasepost.de/wildberger-will-globale-ki-aufsicht-nach-atom-vorbild-751097/", quote: "The risks are real. There is an urgent need for international cooperation on how we make systems that are becoming more and more autonomous safe on the decisive questions.", original: "Es braucht dringend eine internationale Zusammenarbeit, wie wir Systeme, die zunehmend autonomer werden, in den entscheidenden Fragen sicher machen.", asks: [rules, treaty], note: "Proposes international oversight modelled on the nuclear watchdog, and required reporting of serious incidents. Has also said the greatest risk is Germany not taking part enough in AI. Our translation."}
+- name: "Ulf Kristersson"
+  office: "Prime Minister"
+  country: Sweden
+  entries:
+    - {date: 2026-12-16, where: "TV4", url: "https://www.tv4.se/artikel/72EWhWn0vyp7jApRCEdXLs/kristersson-tonar-ner-ai-risken-efter-finska-varningen", quote: "Broadly pointing to warnings with rather unspecific risks on a six-month horizon, I don't think that makes people safer.", original: "Att allmänt peka ut varningar med ganska ospecifika risker på sex månaders horisont, det tror inte jag gör människor tryggare.", asks: [treaty], reading: "Plays down a warning of catastrophe within six months. TV4 reports support for strong international regulation, without a direct quote. Our translation."}
+- name: "Gabriel Attal"
+  office: "Former prime minister and candidate for president in 2027"
+  country: France
+  entries:
+    - {date: 2026-09-24, where: "Public Sénat, reporting a Politico event", url: "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-attal-le-pen-et-melenchon-trois-manieres-de-parler-a-un-pays-exaspere", asks: [treaty], reading: "Reported, not quoted: wants international regulation modelled on nuclear power that would not slow AI development."}
+- name: "Sian Berry"
+  office: "MP, Green Party"
+  country: United Kingdom
+  entries:
+    - {date: 2026-09-10, where: "Anadolu Agency, on the Green Party plan", url: "https://aa.com.tr/en/europe/uk-green-party-proposes-5-point-plan-to-tighten-ai-regulation/4052925", quote: "Greens want strong regulation of AI, with clear safeguards against harmful uses and proper democratic accountability.", asks: [rules]}

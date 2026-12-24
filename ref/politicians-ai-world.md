@@ -10,7 +10,7 @@ tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintel
 
 **In short:** We found no national leader outside the US and Europe who asks for a pause on frontier AI. Several want required safety tests and a shared international body. The strongest calls come from members of parliament in Canada, for a ban on superintelligence, and Australia, for a ban on unsafe AI building AI.
 
-This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and [[politicians-ai-europe]].
+This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-europe|European politicians]].
 
 ## What stands out
 
@@ -32,33 +32,33 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 
 | Who | Ban | AI building AI | Safety rules | Deal between countries |
 |---|:-:|:-:|:-:|:-:|
-| [22 MPs and senators](#22-mps-and-senators-canada), Canada | ● |  |  | ● |
-| [Luc Thériault](#luc-thériault-canada), Canada | ● |  |  | ● |
-| [David Shoebridge](#david-shoebridge-australia), Australia |  | ● | ● | ● |
-| [Kate Chaney](#kate-chaney-australia), Australia |  | ● | ● | ● |
-| [Six more independent MPs and senators](#six-more-independent-mps-and-senators-australia), Australia |  | ● | ● | ● |
-| [Nikol Pashinyan](#nikol-pashinyan-armenia), Armenia |  |  | ● | ○ |
-| [Anthony Albanese](#anthony-albanese-australia), Australia |  |  | ● | ○ |
-| [Abdullatif bin Rashid Al Zayani](#abdullatif-bin-rashid-al-zayani-bahrain), Bahrain |  |  | ● | ○ |
-| [Mark Carney](#mark-carney-canada), Canada |  |  | ● | ○ |
-| [Laura Fernández Delgado](#laura-fernández-delgado-costa-rica), Costa Rica |  |  | ● | ○ |
-| [Kassym-Jomart Tokayev](#kassym-jomart-tokayev-kazakhstan), Kazakhstan |  |  | ● | ○ |
-| [William Ruto](#william-ruto-kenya), Kenya |  |  | ● | ○ |
-| [Nyam-Osor Uchral](#nyam-osor-uchral-mongolia), Mongolia |  |  | ● | ○ |
-| [Keiko Fujimori](#keiko-fujimori-peru), Peru |  |  | ● | ○ |
-| [Julius Maada Bio](#julius-maada-bio-sierra-leone), Sierra Leone |  |  | ● | ○ |
-| [Lawrence Wong](#lawrence-wong-singapore), Singapore |  |  | ● | ○ |
-| [Vivian Balakrishnan](#vivian-balakrishnan-singapore), Singapore |  |  | ● | ● |
-| [Cyril Ramaphosa](#cyril-ramaphosa-south-africa), South Africa |  |  | ● | ○ |
-| [Hakan Fidan](#hakan-fidan-türkiye), Türkiye |  |  | ● | ○ |
-| [Abdullah bin Zayed Al Nahyan](#abdullah-bin-zayed-al-nahyan-united-arab-emirates), United Arab Emirates |  |  | ● | ○ |
-| [António Guterres](#antónio-guterres-united-nations), United Nations |  |  | ○ | ○ |
-| [Evan Solomon](#evan-solomon-canada), Canada |  |  | ● |  |
-| [Recep Tayyip Erdoğan](#recep-tayyip-erdoğan-türkiye), Türkiye |  |  |  | ● |
+| [22 MPs and senators](/ref/politicians-ai-world#22-mps-and-senators-canada), Canada | ● |  |  | ● |
+| [Luc Thériault](/ref/politicians-ai-world#luc-thériault-canada), Canada | ● |  |  | ● |
+| [David Shoebridge](/ref/politicians-ai-world#david-shoebridge-australia), Australia |  | ● | ● | ● |
+| [Kate Chaney](/ref/politicians-ai-world#kate-chaney-australia), Australia |  | ● | ● | ● |
+| [Six more independent MPs and senators](/ref/politicians-ai-world#six-more-independent-mps-and-senators-australia), Australia |  | ● | ● | ● |
+| [Nikol Pashinyan](/ref/politicians-ai-world#nikol-pashinyan-armenia), Armenia |  |  | ● | ○ |
+| [Anthony Albanese](/ref/politicians-ai-world#anthony-albanese-australia), Australia |  |  | ● | ○ |
+| [Abdullatif bin Rashid Al Zayani](/ref/politicians-ai-world#abdullatif-bin-rashid-al-zayani-bahrain), Bahrain |  |  | ● | ○ |
+| [Mark Carney](/ref/politicians-ai-world#mark-carney-canada), Canada |  |  | ● | ○ |
+| [Laura Fernández Delgado](/ref/politicians-ai-world#laura-fernández-delgado-costa-rica), Costa Rica |  |  | ● | ○ |
+| [Kassym-Jomart Tokayev](/ref/politicians-ai-world#kassym-jomart-tokayev-kazakhstan), Kazakhstan |  |  | ● | ○ |
+| [William Ruto](/ref/politicians-ai-world#william-ruto-kenya), Kenya |  |  | ● | ○ |
+| [Nyam-Osor Uchral](/ref/politicians-ai-world#nyam-osor-uchral-mongolia), Mongolia |  |  | ● | ○ |
+| [Keiko Fujimori](/ref/politicians-ai-world#keiko-fujimori-peru), Peru |  |  | ● | ○ |
+| [Julius Maada Bio](/ref/politicians-ai-world#julius-maada-bio-sierra-leone), Sierra Leone |  |  | ● | ○ |
+| [Lawrence Wong](/ref/politicians-ai-world#lawrence-wong-singapore), Singapore |  |  | ● | ○ |
+| [Vivian Balakrishnan](/ref/politicians-ai-world#vivian-balakrishnan-singapore), Singapore |  |  | ● | ● |
+| [Cyril Ramaphosa](/ref/politicians-ai-world#cyril-ramaphosa-south-africa), South Africa |  |  | ● | ○ |
+| [Hakan Fidan](/ref/politicians-ai-world#hakan-fidan-türkiye), Türkiye |  |  | ● | ○ |
+| [Abdullah bin Zayed Al Nahyan](/ref/politicians-ai-world#abdullah-bin-zayed-al-nahyan-united-arab-emirates), United Arab Emirates |  |  | ● | ○ |
+| [António Guterres](/ref/politicians-ai-world#antónio-guterres-united-nations), United Nations |  |  | ○ | ○ |
+| [Evan Solomon](/ref/politicians-ai-world#evan-solomon-canada), Canada |  |  | ● |  |
+| [Recep Tayyip Erdoğan](/ref/politicians-ai-world#recep-tayyip-erdoğan-türkiye), Türkiye |  |  |  | ● |
 
-**Concerned, but no specific limit:** [Xi Jinping](#xi-jinping-china) (China), [Josephine Teo](#josephine-teo-singapore) (Singapore), [Takaichi Sanae](#takaichi-sanae-japan) (Japan), [Ishaq Dar](#ishaq-dar-pakistan) (Pakistan).
+**Concerned, but no specific limit:** [Xi Jinping](/ref/politicians-ai-world#xi-jinping-china) (China), [Josephine Teo](/ref/politicians-ai-world#josephine-teo-singapore) (Singapore), [Takaichi Sanae](/ref/politicians-ai-world#takaichi-sanae-japan) (Japan), [Ishaq Dar](/ref/politicians-ai-world#ishaq-dar-pakistan) (Pakistan).
 
-**Against slowing AI, or against new rules:** [Bae Kyung-hoon](#bae-kyung-hoon-south-korea) (South Korea), [Javier Milei](#javier-milei-argentina) (Argentina), [Bola Tinubu](#bola-tinubu-nigeria) (Nigeria). Bola Tinubu is our reading. Bae Kyung-hoon rejects a slowdown but wants safety rules.
+**Against slowing AI, or against new rules:** [Bae Kyung-hoon](/ref/politicians-ai-world#bae-kyung-hoon-south-korea) (South Korea), [Javier Milei](/ref/politicians-ai-world#javier-milei-argentina) (Argentina), [Bola Tinubu](/ref/politicians-ai-world#bola-tinubu-nigeria) (Nigeria). Bola Tinubu is our reading. Bae Kyung-hoon rejects a slowdown but wants safety rules.
 
 ## The evidence
 

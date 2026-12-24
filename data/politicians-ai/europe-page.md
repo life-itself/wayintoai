@@ -10,7 +10,7 @@ tags: [moc, ai-policy, ai-pause, politics, eu, uk-politics, superintelligence, i
 
 **In short:** European leaders mostly want required safety tests and an international agreement, not a pause. We found no European head of government who demands a pause. Clear calls for one come from the UK's Liberal Democrats, the Conservative MP John Hayes, Rupert Lowe of Restore Britain, and Germany's Greens.
 
-This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and [[politicians-ai-world]].
+This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-world|the rest of the world]].
 
 ## What stands out
 

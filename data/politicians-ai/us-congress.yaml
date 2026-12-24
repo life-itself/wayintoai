@@ -438,3 +438,15 @@
   group: senate
   elect: true
   entries: []
+- name: Jon Ossoff
+  party: D
+  state: GA
+  group: senate
+  entries:
+    - {date: 2026-09-18, where: "Campaign rally, reported by AP", url: "https://www.bangordailynews.com/2026/09/18/nation/potential-democratic-candidates-race-to-respond-to-ai-threat-amid-trumps-dismissals/", quote: "a capable president would move swiftly to secure and reassure the American people, rush inspectors into frontier labs, fortify the nation against bioterrorism, demand legislation from Congress, and lead the world toward an AI treaty", asks: [treaty, rules], note: "Said this is what \"a capable president\" would do. The date is that of the report; the rally was the weekend before."}
+- name: Ted Budd
+  party: R
+  state: NC
+  group: senate
+  entries:
+    - {date: 2026-09-23, where: "Interview with Raw Story", url: "https://www.rawstory.com/ai-trump-warning/", quote: "I don't think you need to slow down, because China's not slowing down, but what you need to do is make sure they're focusing their engineering effort on safety.", asks: [opposes], note: "Opposes slowing down, but wants companies to focus on safety. The date is that of the report."}
