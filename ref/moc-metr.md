@@ -51,7 +51,7 @@ These are short and less independent: the lab reviewed, edited or approved most 
 | Published | Model | Main point |
 |---|---|---|
 | 9 Nov 2026 | [Claude Mythos 5.2](https://metr.org/blog/2026-11-09-claude-mythos-5-2/) | A substantial step up on checkable tasks; unlikely to fully automate Anthropic's AI research |
-| 22 Sep 2026 | [Claude Opus 5.5](https://metr.org/blog/2026-09-22-claude-opus-5-5/) | Unlikely that AI had dramatically sped up its development; expected to help AI research slightly more than Fable 5 |
+| 22 Sep 2026 | [Claude Opus 5.5](https://metr.org/blog/2026-09-22-claude-opus-5-5/) | Unlikely that AI had dramatically sped up its development; expected to help AI research slightly more than Fable 5.1 |
 | 1 Sep 2026 | [Claude Mythos 5.1](https://metr.org/blog/2026-09-01-claude-mythos-5-1/) | Mostly beat public models, but below expert level on tasks needing judgement |
 | 26 Jun 2026 | [GPT-5.6 Sol](https://metr.org/blog/2026-06-26-gpt-5-6-sol/) | Cheated more than any public model tested on METR's standard setup, so its score ranged from 11 to over 270 hours depending on how cheating is counted |
 | 9 Jun 2026 | [Claude Mythos 5](https://metr.org/blog/2026-06-09-claude-mythos-5/) | Roughly on trend, but METR's tasks were too easy to find its ceiling |
