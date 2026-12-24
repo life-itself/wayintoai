@@ -159,6 +159,16 @@ For a log-only item, add a small reference entry when selecting it for newslette
 
 During newsletter preparation, find candidates with `rg -n '^newsletter: (weekly|standalone)$' posts ref`, then read each item. After an item is actually emailed, add `newsletter_sent: YYYY-MM-DD` and, when available, `newsletter_url` to the canonical item; skip sent items by default in subsequent reviews. Selection and delivery are manual; no email automation is implied. The infrastructure changelog's `promote` flag remains a separate convention.
 
+### Politicians and AI limits
+
+The US pages are built from data. Don't edit `ref/politicians-ai-us.md` or `ref/politicians-ai-us-evidence.md` by hand.
+
+1. Add the person or statement to `data/politicians-ai/us-congress.yaml` (Congress) or `us-states.yaml` (everyone else). Add new bills and sponsors to `us-bills.yaml`. Change the page's words in `us-page.md`.
+2. Pick categories from the list in `build.py`. A company-held off switch is `rules`; a government or court power is `power`. If the words are vague, use the closest category and explain why in `reading`. Use `note` for plain context.
+3. Prefer the politician's own site, a transcript, bill text or their post on X. If someone else transcribed a video, name them in `via`.
+4. Run `python3 data/politicians-ai/check.py` to test each quote against its source, then `python3 data/politicians-ai/build.py`.
+5. Update `ref/moc-politicians-ai-pause.md` if the person is a head of government, a legislative leader or a senator who backs a pause or ban.
+
 ### 5. Git Workflow
 
 **Add files:**

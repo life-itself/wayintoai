@@ -1,0 +1,242 @@
+# Frontier AI bills, 119th US Congress. Sponsors and cosponsors come from the
+# official bill status files at govinfo.gov, read on 24 December 2026.
+# asks: which categories the bill's own text (or sponsor's release) supports.
+# sponsors: merged from those files; leaving means out of Congress from 3 January 2027.
+- id: H.R. 10538 / S. 5493
+  keys: [hr10538, s5493]
+  title: Ban Artificial Superintelligence Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm
+  date: 2026-09-23
+  asks: [ban, pause, rsi, power, rules, treaty]
+  does: Bans superintelligence and systems showing signs of it, including the capacity to automate AI research. Pauses all advanced AI until a new federal department has staff and rules, then requires a licence.
+  line: Greg Casar (D-TX) and Bernie Sanders (I-VT), plus 13 co-sponsors. No Republicans
+  sponsors:
+    - {name: Greg Casar, party: D, state: TX, group: house, role: introduced, date: '2026-09-24'}
+    - {name: Ro Khanna, party: D, state: CA, group: house, role: co-sponsored, date: '2026-09-24'}
+    - {name: Analilia Mejia, party: D, state: NJ, group: house, role: co-sponsored, date: '2026-09-24'}
+    - {name: Yassamin Ansari, party: D, state: AZ, group: house, role: co-sponsored, date: '2026-09-24'}
+    - {name: Val Hoyle, party: D, state: OR, group: house, role: co-sponsored, date: '2026-09-24'}
+    - {name: Stephen Lynch, party: D, state: MA, group: house, role: co-sponsored, date: '2026-09-24'}
+    - {name: Chuy García, party: D, state: IL, group: house, role: co-sponsored, date: '2026-09-24', leaving: true}
+    - {name: Chris Deluzio, party: D, state: PA, group: house, role: co-sponsored, date: '2026-09-24'}
+    - {name: Adelita Grijalva, party: D, state: AZ, group: house, role: co-sponsored, date: '2026-09-24'}
+    - {name: Nydia Velázquez, party: D, state: NY, group: house, role: co-sponsored, date: '2026-09-24', leaving: true}
+    - {name: Alexandria Ocasio-Cortez, party: D, state: NY, group: house, role: co-sponsored, date: '2026-09-28'}
+    - {name: Emily Randall, party: D, state: WA, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: Paul Tonko, party: D, state: NY, group: house, role: co-sponsored, date: '2026-10-13'}
+    - {name: Pat Ryan, party: D, state: NY, group: house, role: co-sponsored, date: '2026-11-30'}
+    - {name: Bernie Sanders, party: I, state: VT, group: senate, role: introduced, date: '2026-09-23'}
+- id: H.R. 9917
+  keys: [hr9917]
+  title: AI Kill Switch Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm
+  date: 2026-07-23
+  asks: [power]
+  does: Developers must be able to shut a model down. After an incident, Homeland Security can order them to suspend it or shut it down.
+  line: Ted Lieu (D-CA), plus 16 co-sponsors. 2 Republicans
+  sponsors:
+    - {name: Ted Lieu, party: D, state: CA, group: house, role: introduced, date: '2026-07-23'}
+    - {name: Nathaniel Moran, party: R, state: TX, group: house, role: co-sponsored, date: '2026-07-23'}
+    - {name: Suhas Subramanyam, party: D, state: VA, group: house, role: co-sponsored, date: '2026-09-15'}
+    - {name: Anna Paulina Luna, party: R, state: FL, group: house, role: co-sponsored, date: '2026-09-15'}
+    - {name: Veronica Escobar, party: D, state: TX, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: Joe Courtney, party: D, state: CT, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: Steve Cohen, party: D, state: TN, group: house, role: co-sponsored, date: '2026-10-01', leaving: true}
+    - {name: Brad Sherman, party: D, state: CA, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: Ami Bera, party: D, state: CA, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: Al Green, party: D, state: TX, group: house, role: co-sponsored, date: '2026-10-01', leaving: true}
+    - {name: Gil Cisneros, party: D, state: CA, group: house, role: co-sponsored, date: '2026-10-05'}
+    - {name: Mike Quigley, party: D, state: IL, group: house, role: co-sponsored, date: '2026-10-05'}
+    - {name: Chris Pappas, party: D, state: NH, group: house, role: co-sponsored, date: '2026-10-19'}
+    - {name: Jared Huffman, party: D, state: CA, group: house, role: co-sponsored, date: '2026-11-02'}
+    - {name: Tim Kennedy, party: D, state: NY, group: house, role: co-sponsored, date: '2026-11-10'}
+    - {name: Eleanor Holmes Norton, party: D, state: DC, group: house, role: co-sponsored, date: '2026-12-08', leaving: true}
+    - {name: Valerie Foushee, party: D, state: NC, group: house, role: co-sponsored, date: '2026-12-11'}
+- id: H.R. 9925
+  keys: [hr9925]
+  title: FRONTIER Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm
+  date: 2026-07-23
+  asks: [power, rules]
+  does: Risk plans, independent audits and incident reports. The Commerce Secretary can suspend a model's development, release or internal use if it poses "an imminent catastrophic risk".
+  line: Jay Obernolte (R-CA), plus 12 co-sponsors. 7 Republicans
+  sponsors:
+    - {name: Jay Obernolte, party: R, state: CA, group: house, role: introduced, date: '2026-07-23'}
+    - {name: Lori Trahan, party: D, state: MA, group: house, role: co-sponsored, date: '2026-07-23'}
+    - {name: Erin Houchin, party: R, state: IN, group: house, role: co-sponsored, date: '2026-07-23'}
+    - {name: Scott Peters, party: D, state: CA, group: house, role: co-sponsored, date: '2026-07-23'}
+    - {name: Scott Franklin, party: R, state: FL, group: house, role: co-sponsored, date: '2026-07-23'}
+    - {name: Suhas Subramanyam, party: D, state: VA, group: house, role: co-sponsored, date: '2026-07-23'}
+    - {name: Joe Wilson, party: R, state: SC, group: house, role: co-sponsored, date: '2026-09-16'}
+    - {name: Gabe Vasquez, party: D, state: NM, group: house, role: co-sponsored, date: '2026-09-16'}
+    - {name: Nicole Malliotakis, party: R, state: NY, group: house, role: co-sponsored, date: '2026-09-21'}
+    - {name: Lou Correa, party: D, state: CA, group: house, role: co-sponsored, date: '2026-09-21'}
+    - {name: James Gallagher, party: R, state: CA, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: Mike Quigley, party: D, state: IL, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: Dan Meuser, party: R, state: PA, group: house, role: co-sponsored, date: '2026-12-14'}
+- id: S. 5856
+  keys: [s5856]
+  title: MONITOR Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm
+  date: 2026-12-03
+  asks: [power, rules]
+  does: Independent monitors inside frontier labs, reports on automated AI research, and emergency orders to stop an activity that poses an imminent risk of severe harm.
+  line: Adam Schiff (D-CA). No Republicans
+  sponsors:
+    - {name: Adam Schiff, party: D, state: CA, group: senate, role: introduced, date: '2026-12-03'}
+- id: S. 6004
+  keys: [s6004]
+  title: Independent AI Examiner Act
+  url: https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/
+  date: 2026-12-16
+  asks: [power, rules]
+  does: Federal examiners inside AI companies, with an "emergency brake" to pause training or internal use of a model. Commerce must sign off within 72 hours; beyond 14 days a court must approve.
+  line: Mark Kelly (D-AZ). No Republicans
+  sponsors:
+    - {name: Mark Kelly, party: D, state: AZ, group: senate, role: introduced, date: '2026-12-16'}
+- id: H.R. 11497
+  keys: [hr11497]
+  title: Federal AI Regulator Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr11497ih/html/BILLS-119hr11497ih.htm
+  date: 2026-12-16
+  asks: [power, rules]
+  does: A federal commission reviews and licenses the riskiest general models. A model whose licence is revoked cannot be offered to the public.
+  line: Greg Landsman (D-OH). No Republicans
+  sponsors:
+    - {name: Greg Landsman, party: D, state: OH, group: house, role: introduced, date: '2026-12-16'}
+- id: H.R. 11453
+  keys: [hr11453]
+  title: AI Safety Commission Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+  date: 2026-12-15
+  asks: [power, rules]
+  does: A federal commission sets duties for risky systems and can issue emergency orders suspending a model that threatens catastrophic harm.
+  line: Rob Menendez (D-NJ). No Republicans
+  sponsors:
+    - {name: Rob Menendez, party: D, state: NJ, group: house, role: introduced, date: '2026-12-15'}
+- id: H.R. 10981
+  keys: [hr10981]
+  title: American AI Security Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr10981ih/html/BILLS-119hr10981ih.htm
+  date: 2026-11-10
+  asks: [power, rules]
+  does: The riskiest models cannot be released until the National Security Agency has tested them and the developer has made the changes it recommends, unless the agency misses its deadline.
+  line: Josh Gottheimer (D-NJ), plus 1 co-sponsor. 1 Republican
+  sponsors:
+    - {name: Josh Gottheimer, party: D, state: NJ, group: house, role: introduced, date: '2026-11-10'}
+    - {name: Mike Lawler, party: R, state: NY, group: house, role: co-sponsored, date: '2026-11-10', leaving: true}
+- id: S. 2938
+  keys: [s2938]
+  title: Artificial Intelligence Risk Evaluation Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s2938is/html/BILLS-119s2938is.htm
+  date: 2025-09-29
+  asks: [rules]
+  does: Developers must put advanced models through federal testing before releasing them. The programme also advises Congress on how to prevent or manage superintelligence.
+  line: Josh Hawley (R-MO), plus 2 co-sponsors. 2 Republicans
+  sponsors:
+    - {name: Josh Hawley, party: R, state: MO, group: senate, role: introduced, date: '2025-09-29'}
+    - {name: Richard Blumenthal, party: D, state: CT, group: senate, role: co-sponsored, date: '2025-09-29'}
+    - {name: Marsha Blackburn, party: R, state: TN, group: senate, role: co-sponsored, date: '2026-03-19', leaving: true}
+- id: S. 5576
+  keys: [s5576]
+  title: AI Risk Management and Security Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s5576is/html/BILLS-119s5576is.htm
+  date: 2026-09-29
+  asks: [rules]
+  does: Every developer must publish and follow a safety plan, with fines for breaking it.
+  line: Mark Warner (D-VA), plus 2 co-sponsors. No Republicans
+  sponsors:
+    - {name: Mark Warner, party: D, state: VA, group: senate, role: introduced, date: '2026-09-29'}
+    - {name: Brian Schatz, party: D, state: HI, group: senate, role: co-sponsored, date: '2026-09-29'}
+    - {name: Andy Kim, party: D, state: NJ, group: senate, role: co-sponsored, date: '2026-09-29'}
+- id: H.R. 11157
+  keys: [hr11157]
+  title: RSI Safety Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr11157ih/html/BILLS-119hr11157ih.htm
+  date: 2026-11-24
+  asks: [rules]
+  does: Large developers must report how far AI is doing their AI research. It does not limit it.
+  line: Josh Gottheimer (D-NJ), plus 2 co-sponsors. 2 Republicans
+  sponsors:
+    - {name: Josh Gottheimer, party: D, state: NJ, group: house, role: introduced, date: '2026-11-24'}
+    - {name: Nathaniel Moran, party: R, state: TX, group: house, role: co-sponsored, date: '2026-11-24'}
+    - {name: Brian Fitzpatrick, party: R, state: PA, group: house, role: co-sponsored, date: '2026-12-08', leaving: true}
+- id: H.R. 9477
+  keys: [hr9477]
+  title: AI Incident Reporting Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr9477ih/html/BILLS-119hr9477ih.htm
+  date: 2026-06-25
+  asks: [rules]
+  does: Developers of the riskiest models must report serious incidents to the government.
+  line: Nathaniel Moran (R-TX), plus 3 co-sponsors. 1 Republican
+  sponsors:
+    - {name: Nathaniel Moran, party: R, state: TX, group: house, role: introduced, date: '2026-06-25'}
+    - {name: George Whitesides, party: D, state: CA, group: house, role: co-sponsored, date: '2026-08-20'}
+    - {name: Sara Jacobs, party: D, state: CA, group: house, role: co-sponsored, date: '2026-08-24'}
+    - {name: Ted Lieu, party: D, state: CA, group: house, role: co-sponsored, date: '2026-09-15'}
+- id: S. 5417 / H.R. 10567
+  keys: [s5417, hr10567]
+  title: AI Emergency Button Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s5417is/html/BILLS-119s5417is.htm
+  date: 2026-09-16
+  asks: [rules]
+  does: Advanced AI must have an off switch, held by the company and not the government.
+  line: John Kennedy (R-LA) and Tom Kean Jr. (R-NJ). 2 Republicans
+  sponsors:
+    - {name: John Kennedy, party: R, state: LA, group: senate, role: introduced, date: '2026-09-16'}
+    - {name: Tom Kean Jr., party: R, state: NJ, group: house, role: introduced, date: '2026-09-24', leaving: true}
+- id: H.R. 11406
+  keys: [hr11406]
+  title: International Artificial Intelligence Safety Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr11406ih/html/BILLS-119hr11406ih.htm
+  date: 2026-12-14
+  asks: [treaty]
+  does: The US must seek talks with China on shared safety standards, ways to verify them and a crisis hotline.
+  line: Sam Liccardo (D-CA), plus 3 co-sponsors. 1 Republican
+  sponsors:
+    - {name: Sam Liccardo, party: D, state: CA, group: house, role: introduced, date: '2026-12-14'}
+    - {name: Kevin Kiley, party: I, state: CA, group: house, role: co-sponsored, date: '2026-12-14', leaving: true}
+    - {name: Nathaniel Moran, party: R, state: TX, group: house, role: co-sponsored, date: '2026-12-14'}
+    - {name: Yassamin Ansari, party: D, state: AZ, group: house, role: co-sponsored, date: '2026-12-14'}
+- id: H.R. 9442 / S. 4214
+  keys: [hr9442, s4214]
+  title: AI Data Center Moratorium Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm
+  date: 2026-03-25
+  asks: [datacentres, chips]
+  does: Stops new AI data centres until laws require government approval of AI products before release, among other conditions. Bars chip exports to countries without similar laws.
+  line: Alexandria Ocasio-Cortez (D-NY) and Bernie Sanders (I-VT), plus 20 co-sponsors. No Republicans
+  sponsors:
+    - {name: Alexandria Ocasio-Cortez, party: D, state: NY, group: house, role: introduced, date: '2026-06-24'}
+    - {name: Jim McGovern, party: D, state: MA, group: house, role: co-sponsored, date: '2026-06-24'}
+    - {name: Rashida Tlaib, party: D, state: MI, group: house, role: co-sponsored, date: '2026-06-24'}
+    - {name: Bonnie Watson Coleman, party: D, state: NJ, group: house, role: co-sponsored, date: '2026-06-24', leaving: true}
+    - {name: Adelita Grijalva, party: D, state: AZ, group: house, role: co-sponsored, date: '2026-06-24'}
+    - {name: Terri Sewell, party: D, state: AL, group: house, role: co-sponsored, date: '2026-06-24'}
+    - {name: Chuy García, party: D, state: IL, group: house, role: co-sponsored, date: '2026-06-24', leaving: true}
+    - {name: Dan Goldman, party: D, state: NY, group: house, role: co-sponsored, date: '2026-06-24', leaving: true}
+    - {name: Steve Cohen, party: D, state: TN, group: house, role: co-sponsored, date: '2026-06-24', leaving: true}
+    - {name: André Carson, party: D, state: IN, group: house, role: co-sponsored, date: '2026-06-24'}
+    - {name: LaMonica McIver, party: D, state: NJ, group: house, role: co-sponsored, date: '2026-06-29'}
+    - {name: Maxine Waters, party: D, state: CA, group: house, role: co-sponsored, date: '2026-07-13'}
+    - {name: Mark DeSaulnier, party: D, state: CA, group: house, role: co-sponsored, date: '2026-07-21'}
+    - {name: Shomari Figures, party: D, state: AL, group: house, role: co-sponsored, date: '2026-07-22'}
+    - {name: Kweisi Mfume, party: D, state: MD, group: house, role: co-sponsored, date: '2026-08-27'}
+    - {name: Chellie Pingree, party: D, state: ME, group: house, role: co-sponsored, date: '2026-09-14'}
+    - {name: Summer Lee, party: D, state: PA, group: house, role: co-sponsored, date: '2026-09-15'}
+    - {name: Greg Casar, party: D, state: TX, group: house, role: co-sponsored, date: '2026-09-17'}
+    - {name: Analilia Mejia, party: D, state: NJ, group: house, role: co-sponsored, date: '2026-09-21'}
+    - {name: Maxwell Frost, party: D, state: FL, group: house, role: co-sponsored, date: '2026-10-05'}
+    - {name: Jared Huffman, party: D, state: CA, group: house, role: co-sponsored, date: '2026-10-15'}
+    - {name: Bernie Sanders, party: I, state: VT, group: senate, role: introduced, date: '2026-03-25'}
+- id: S. 5953
+  keys: [s5953]
+  title: Frontier Model Visibility Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s5953is/html/BILLS-119s5953is.htm
+  date: 2026-12-14
+  asks: [power, rules]
+  does: Frontier developers report regularly to the Commerce Secretary, who can order them to stop an activity that creates an imminent national security risk, for up to 30 days at a time. Models released openly are exempt.
+  line: Jim Banks (R-IN), plus 1 co-sponsor. 1 Republican
+  sponsors:
+    - {name: Jim Banks, party: R, state: IN, group: senate, role: introduced, date: '2026-12-14'}
+    - {name: Andy Kim, party: D, state: NJ, group: senate, role: co-sponsored, date: '2026-12-14'}
