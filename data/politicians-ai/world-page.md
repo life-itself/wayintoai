@@ -20,6 +20,12 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 - **Australia** plans required safety protections for every frontier AI company that operates there. They are not law yet. A separate [kill switch bill](https://digitalpolicyalert.org/event/43473-ai-kill-switch-and-data-centre-control-bill-2026-including-ai-authority-governance-was-introduced-to-house-of-representatives) is before its parliament.
 - **Canada:** 22 sitting MPs and senators back a campaign for an international ban on superintelligence.
 
+## Who signed the joint call
+
+![World map with the 37 countries that signed the joint call in blue. The US, China, the UK, India, Japan and Brazil are in grey](/assets/politicians-ai-joint-call-map-2026-12.svg)
+
+*Countries whose leader or minister had signed by 4 December 2026. Outlines: Natural Earth.*
+
 ## Who supports what
 
 ● said it or signed it. ○ our reading of a vaguer statement. Names link to the evidence below.
@@ -28,7 +34,7 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 
 **Concerned, but no specific limit:** {{vague}}.
 
-**Against slowing or limiting AI:** {{opposes}}.
+**Against slowing AI, or against new rules:** {{opposes}}. Bola Tinubu is our reading. Bae Kyung-hoon rejects a slowdown but wants safety rules.
 
 ## The evidence
 

@@ -42,6 +42,7 @@ This page holds the evidence behind [[politicians-ai-us]]. Each person has the k
 **Safety rules**
 
 - 29 Sep 2025, co-sponsored the [Artificial Intelligence Risk Evaluation Act](https://www.govinfo.gov/content/pkg/BILLS-119s2938is/html/BILLS-119s2938is.htm) (S. 2938)
+- 9 Dec 2026, introduced the [CLAIM Act](https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm) (H.R. 11312 / S. 5886)
 
 ### Sen. Cory Booker (D-NJ)
 
@@ -78,6 +79,7 @@ This page holds the evidence behind [[politicians-ai-us]]. Each person has the k
 - 29 Sep 2026, [Congressional Record](https://www.congress.gov/119/crec/2026/09/29/172/154/CREC-2026-09-29-senate.pdf): "I would be more than happy to work with the sponsors on approaches that do not offer such unbounded discretion to the Federal Government"
   - Was blocking the Warner–Schatz–Kim bill.
 - 10 Sep 2026, [Yahoo News](https://www.yahoo.com/news/politics/articles/ted-cruz-says-u-t-210518927.html): "That is an impossible endeavor, because you know who's not pausing? China."
+  - Has also said some guardrails are needed, and has joined talks on new powers against catastrophic risks.
 
 ### Sen. John Curtis (R-UT)
 
@@ -119,12 +121,12 @@ This page holds the evidence behind [[politicians-ai-us]]. Each person has the k
 
 ### Sen. Chris Van Hollen (D-MD)
 
-**Limit AI building AI (our reading); Safety rules; Deal between countries**
+**Limit AI building AI (our reading); Safety rules; Deal between countries (our reading)**
 
 - 18 Nov 2026, [Video statement and transcript](https://www.vanhollen.senate.gov/news/press-releases/van-hollen-calls-on-senate-to-act-on-ai): "we need to consider banning recursive self-improvement"
   - *Our reading:* Asks Congress to consider a ban on AI building AI, not to pass one yet. The same statement asks for independent testing and liability.
 - 9 Sep 2026, [Post on X](https://x.com/ChrisVanHollen/status/2097759332305715241): "It’s time to pump the brakes & take action NOW."
-  - Lists mandatory safeguards, a testing regime and urgent dialogue with China.
+  - *Our reading:* Lists mandatory safeguards, a testing regime and urgent dialogue with China. Dialogue is a step short of an agreement.
 
 ### Sen. Mark Kelly (D-AZ)
 
@@ -180,7 +182,7 @@ This page holds the evidence behind [[politicians-ai-us]]. Each person has the k
 
 ### Senator-elect Chris Pappas (D-NH)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 19 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -225,6 +227,7 @@ This page holds the evidence behind [[politicians-ai-us]]. Each person has the k
 
 - 3 Dec 2026, [Press release](https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/): "Congress must take action now to institute guardrails that embed truly independent monitors within major AI companies and set industrywide evaluation and safety standards."
 - 3 Dec 2026, introduced the [MONITOR Act](https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm) (S. 5856)
+- 9 Dec 2026, co-sponsored the [CLAIM Act](https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm) (H.R. 11312 / S. 5886)
 
 ### Sen. Chuck Schumer (D-NY)
 
@@ -245,11 +248,11 @@ Senate majority leader from 3 January 2027.
 
 ### Sen. Elissa Slotkin (D-MI)
 
-**Pause frontier AI; Limit AI building AI; Safety rules; Chip controls; Data centre pause**
+**Pause frontier AI; Limit AI building AI; Safety rules; Deal between countries; Chip controls; Data centre pause**
 
 - 7 Dec 2026, [Post on X](https://x.com/SenatorSlotkin/status/2130062577665233290): "I'm calling for an immediate pause on three things: 1️⃣ The development of frontier AI models. 2️⃣ The build-out of data centers while states create their own guardrails."
 - 7 Dec 2026, [Press release](https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/): "pausing frontier AI, pausing data centers until states get their houses in order, and cutting off chips to China"
-  - The plan's [fact sheet](https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf) adds AI that improves itself to the pause, and proposes a safety agency with testing before release. See [[elissa-slotkin-ai-pause]].
+  - The plan also says the US should negotiate international frameworks against catastrophic uses of AI. Its [fact sheet](https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf) adds AI that improves itself to the pause, and proposes a safety agency with testing before release. See [[elissa-slotkin-ai-pause]].
 
 ### Sen. John Thune (R-SD)
 
@@ -269,10 +272,10 @@ Senate majority leader until 3 January 2027.
 
 ### Sen. Elizabeth Warren (D-MA)
 
-**Pause frontier AI; Limit AI building AI; Power to stop a model; Safety rules; Chip controls**
+**Pause frontier AI; Limit AI building AI; Power to stop a model; Safety rules; Deal between countries; Chip controls**
 
 - 9 Dec 2026, [Speech at the Council on Foreign Relations](https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren): "Earlier this year, I called for a pause on frontier AI development to get these risks under control, but there is more. Ban the reckless development of self-improving frontier models that could spiral out of control."
-  - The same speech asks to block models that fail mandatory standards, put government inspectors inside AI companies and stop advanced chip exports to China.
+  - The same speech asks for "international standards that apply everywhere", to block models that fail mandatory standards, put government inspectors inside AI companies and stop advanced chip exports to China.
 
 ### Sen. Peter Welch (D-VT)
 
@@ -293,13 +296,14 @@ Senate majority leader until 3 January 2027.
 
 ### Rep. Becca Balint (D-VT)
 
-**Wants action, measure not named**
+**Safety rules**
 
 - 9 Sep 2026, [Post on X](https://x.com/RepBeccaB/status/2097791781031047472): "it’s time to pump the brakes"
+- 9 Dec 2026, co-sponsored the [CLAIM Act](https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm) (H.R. 11312 / S. 5886)
 
 ### Rep. Ami Bera (D-CA)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 1 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -327,13 +331,13 @@ Senate majority leader until 3 January 2027.
 
 ### Rep. Gil Cisneros (D-CA)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 5 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
 ### Rep. Steve Cohen (D-TN, leaving)
 
-**Power to stop a model; Chip controls; Data centre pause**
+**Power to stop a model; Safety rules; Chip controls; Data centre pause**
 
 - 1 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 - 24 Jun 2026, co-sponsored the [AI Data Center Moratorium Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm) (H.R. 9442 / S. 4214)
@@ -352,7 +356,7 @@ Senate majority leader until 3 January 2027.
 
 ### Rep. Joe Courtney (D-CT)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 1 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -372,7 +376,7 @@ Senate majority leader until 3 January 2027.
 
 ### Rep. Veronica Escobar (D-TX)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 1 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -392,10 +396,10 @@ Senate majority leader until 3 January 2027.
 
 ### Rep. Bill Foster (D-IL)
 
-**Chip controls (our reading)**
+**Chip controls**
 
-- 9 Sep 2026, [Post on X](https://x.com/RepBillFoster/status/2097791328319152411): "software-only controls will not be sufficient to contain superhuman AI"
-  - *Our reading:* Has long argued for safety controls built into chips. This post implies them without saying so.
+- 9 Sep 2026, [Post on X](https://x.com/RepBillFoster/status/2097791328319152411) (transcript by AI Policy Network): "The first useful step is our Chip Security Act"
+  - The same post says software controls alone will not contain superhuman AI.
 
 ### Rep. Valerie Foushee (D-NC)
 
@@ -416,7 +420,7 @@ Senate majority leader until 3 January 2027.
 
 - 5 Oct 2026, co-sponsored the [AI Data Center Moratorium Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm) (H.R. 9442 / S. 4214)
 
-### Rep. James Gallagher (R-CA)
+### Rep. James Gallagher (R-CA, leaving)
 
 **Power to stop a model; Safety rules**
 
@@ -447,7 +451,7 @@ Senate majority leader until 3 January 2027.
 
 ### Rep. Al Green (D-TX, leaving)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 1 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -472,7 +476,7 @@ Senate majority leader until 3 January 2027.
 
 ### Rep. Jared Huffman (D-CA)
 
-**Power to stop a model; Chip controls; Data centre pause**
+**Power to stop a model; Safety rules; Chip controls; Data centre pause**
 
 - 2 Nov 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 - 15 Oct 2026, co-sponsored the [AI Data Center Moratorium Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm) (H.R. 9442 / S. 4214)
@@ -509,6 +513,7 @@ Speaker of the House until January 2027.
 **Opposes or resists limits**
 
 - 15 Sep 2026, [Al Jazeera](https://www.aljazeera.com/news/2026/9/15/us-speaker-rejects-ai-pause-warns-of-losing-edge-to-china): "We cannot have a moratorium on the development of AI"
+  - Rejects a pause, but left room for some guardrails.
 
 ### Rep. Tom Kean Jr. (R-NJ, leaving)
 
@@ -519,7 +524,7 @@ Speaker of the House until January 2027.
 
 ### Rep. Tim Kennedy (D-NY)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 10 Nov 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -591,7 +596,7 @@ Incoming chair of the House Science Committee.
 
 ### Rep. Anna Paulina Luna (R-FL)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 15 Sep 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -670,13 +675,15 @@ Incoming chair of the House Science Committee.
 
 ### Rep. Kelly Morrison (D-MN)
 
+Moves to the Senate in January 2027, [appointed to Amy Klobuchar's seat](https://rollcall.com/2026/12/21/kelly-morrison-senate-appointed-amy-klobuchar).
+
 **Wants action, measure not named**
 
 - 9 Sep 2026, [Post on X](https://x.com/KellyMorrisonMN/status/2097787186665951287): "hearings, investigations, and comprehensive regulation"
 
 ### Rep. Eleanor Holmes Norton (D-DC, leaving)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 8 Dec 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -750,7 +757,7 @@ Incoming chair of the House Energy and Commerce Committee.
 
 ### Rep. Brad Sherman (D-CA)
 
-**Power to stop a model**
+**Power to stop a model; Safety rules**
 
 - 1 Oct 2026, co-sponsored the [AI Kill Switch Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm) (H.R. 9917)
 
@@ -781,11 +788,12 @@ Incoming chair of the House Energy and Commerce Committee.
 
 ### Rep. Lori Trahan (D-MA)
 
-**Power to stop a model; Safety rules**
+**Limit AI building AI; Power to stop a model; Safety rules**
 
 - 16 Dec 2026, [Press release on the revised FRONTIER Act](https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886): "This bill puts strong guardrails in place, including on new risks like recursive self-improvement."
-  - The revised bill applies its safety rules to AI that improves itself but does not limit it. Unlike the first version, it lets states go further.
+  - The revised bill regulates AI that improves itself as its own category of catastrophic risk, but does not ban or cap it. Unlike the first version, it lets states go further.
 - 23 Jul 2026, co-sponsored the [FRONTIER Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm) (H.R. 9925)
+- 9 Dec 2026, introduced the [CLAIM Act](https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm) (H.R. 11312 / S. 5886)
 
 ### Rep. Gabe Vasquez (D-NM)
 
@@ -858,7 +866,7 @@ Director of National Intelligence and chair of the White House Super Intelligenc
 **Opposes or resists limits**
 
 - 4 Oct 2026, [Interview quoted by NPR](https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump): "I don't think any American should think that that's a good strategy"
-  - "That" is a coordinated slowdown. The date is NPR's report; the interview was in September.
+  - "That" is a pause. The date is NPR's report; the interview was in September.
 
 ## Governors
 
@@ -904,6 +912,7 @@ Governor.
 **Pause frontier AI**
 
 - 8 Dec 2026, [GBH radio interview, reported by NBC Boston](https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/): "I'd like to see a pause in AI"
+  - Asked what that means, said "there's enough that's already been developed", and spoke mainly of AI agents working without supervision.
 
 ### Kathy Hochul (D-NY)
 
@@ -936,10 +945,10 @@ Governor.
 
 Governor until 4 January 2027.
 
-**Limit AI building AI; Power to stop a model**
+**Limit AI building AI; Power to stop a model; Safety rules**
 
 - 11 Dec 2026, [Executive order, reported by Yahoo News](https://www.yahoo.com/news/politics/articles/newsom-final-days-orders-fast-183827176.html): "California isn't going to sit back and let the technology outpace our ability to protect people"
-  - The order tells state agencies to prepare for coming laws that would cap AI improving AI, and to be ready to run emergency shutdowns. This is from news reports; we could not open the order itself.
+  - The [order](https://www.gov.ca.gov/2026-12-11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/) tells state agencies to prepare for coming laws that would cap AI improving AI and allow emergency shutdowns. Newsom also signed SB 53, a 2025 AI safety law.
 
 ### JB Pritzker (D-IL)
 
@@ -972,10 +981,10 @@ Governor.
 
 Governor.
 
-**Power to stop a model; Safety rules**
+**Limit AI building AI; Power to stop a model; Safety rules**
 
 - 10 Dec 2026, [Governor's press release](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html): "As the federal government fails to act, Virginia has an opportunity — and a responsibility — to lead."
-  - The categories come from the proposal in the release: power to restrict dangerous models in a declared emergency, testing and incident reports.
+  - The [plan](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf) would let the governor cut computing power to dangerous models in an emergency, require incident reports and independent evaluation, and regulate AI that improves itself.
 
 ## Attorneys general
 
@@ -1022,7 +1031,7 @@ Joint letter to Congress.
 **Safety rules; Deal between countries**
 
 - 23 Sep 2026, [The letter](https://ag.ny.gov/sites/default/files/letters/federal-ai-regulation-letter-2026.pdf): "At a minimum, Congress must ensure that AI model development occurs at an intentional pace"
-  - The letter also asks for federal testing standards and "international cooperation to pace AI advancement". It does not ask for a pause.
+  - The letter also asks for federal testing standards and "international cooperation to pace AI advancement and prevent the development of harmful superintelligence". It does not ask for a pause.
 
 ## State legislators
 
@@ -1030,10 +1039,10 @@ Joint letter to Congress.
 
 Assemblymember.
 
-**Safety rules**
+**Power to stop a model; Safety rules**
 
 - 7 Dec 2026, [KQED, on AB 1](https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth): "slow down the pace at which these models are accelerating and ensure that the models are safe for Californians"
-  - AB 1 would put state-assigned evaluators inside large labs. Wants a slower pace, not a stop.
+  - AB 1 would put state-assigned evaluators inside large labs. A co-author says it includes ["the power to hit pause in an emergency"](https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html). Wants a slower pace, not a stop.
 
 ### Josh Becker (D-CA)
 
@@ -1046,7 +1055,7 @@ State senator.
 
 ### Alex Bores (D-NY)
 
-Assemblymember.
+Assemblymember until the end of 2026.
 
 **Safety rules**
 

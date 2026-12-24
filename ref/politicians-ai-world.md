@@ -20,6 +20,12 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 - **Australia** plans required safety protections for every frontier AI company that operates there. They are not law yet. A separate [kill switch bill](https://digitalpolicyalert.org/event/43473-ai-kill-switch-and-data-centre-control-bill-2026-including-ai-authority-governance-was-introduced-to-house-of-representatives) is before its parliament.
 - **Canada:** 22 sitting MPs and senators back a campaign for an international ban on superintelligence.
 
+## Who signed the joint call
+
+![World map with the 37 countries that signed the joint call in blue. The US, China, the UK, India, Japan and Brazil are in grey](/assets/politicians-ai-joint-call-map-2026-12.svg)
+
+*Countries whose leader or minister had signed by 4 December 2026. Outlines: Natural Earth.*
+
 ## Who supports what
 
 ● said it or signed it. ○ our reading of a vaguer statement. Names link to the evidence below.
@@ -52,7 +58,7 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 
 **Concerned, but no specific limit:** [Xi Jinping](#xi-jinping-china) (China), [Josephine Teo](#josephine-teo-singapore) (Singapore), [Takaichi Sanae](#takaichi-sanae-japan) (Japan), [Ishaq Dar](#ishaq-dar-pakistan) (Pakistan).
 
-**Against slowing or limiting AI:** [Bae Kyung-hoon](#bae-kyung-hoon-south-korea) (South Korea), [Javier Milei](#javier-milei-argentina) (Argentina), [Bola Tinubu](#bola-tinubu-nigeria) (Nigeria).
+**Against slowing AI, or against new rules:** [Bae Kyung-hoon](#bae-kyung-hoon-south-korea) (South Korea), [Javier Milei](#javier-milei-argentina) (Argentina), [Bola Tinubu](#bola-tinubu-nigeria) (Nigeria). Bola Tinubu is our reading. Bae Kyung-hoon rejects a slowdown but wants safety rules.
 
 ## The evidence
 
@@ -75,7 +81,7 @@ Prime Minister.
 
 **Safety rules; Deal between countries (our reading)**
 
-- 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+- 20 Nov 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
 ### Australia
@@ -139,7 +145,8 @@ Prime Minister.
 
 **Safety rules; Deal between countries (our reading)**
 
-- 10 Dec 2026, [News conference, BNN Bloomberg](https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/): "AI can lead to risks, whether through creation of biohazards, other manifestations of those risks, you have to take them seriously."
+- 10 Dec 2026, [News conference, BNN Bloomberg](https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/): "if those who are most informed have the concern … that AI can lead to risks, whether through creation of biohazards, other manifestations of those risks, you have to take them seriously. Canada takes that seriously."
+  - At the G20 days later, [pitched a global "technology stability board"](https://thelogic.co/briefing/carney-pitches-global-ai-watchdog-as-world-leaders-warn-of-catastrophe/).
 - 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
@@ -191,7 +198,7 @@ President.
 
 **Safety rules; Deal between countries (our reading)**
 
-- 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+- 3 Dec 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
 ### Japan
@@ -203,7 +210,7 @@ Prime Minister.
 **Wants action, measure not named**
 
 - 9 Nov 2026, [ASCII report of a Paris meeting on AI](https://weekly.ascii.jp/elem/000/004/450/4450281/): ""Loss of control" is a security issue"
-  - The reporter's summary, in our translation.
+  - The reporter's summary, in our translation. Japan did not sign the meeting's safety declaration.
 
 ### Kazakhstan
 
@@ -235,7 +242,7 @@ Prime Minister.
 
 **Safety rules; Deal between countries (our reading)**
 
-- 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+- 28 Oct 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
 ### Nigeria
@@ -268,7 +275,7 @@ President.
 
 **Safety rules; Deal between countries (our reading)**
 
-- 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+- 3 Dec 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
 ### Sierra Leone
@@ -279,7 +286,7 @@ President.
 
 **Safety rules; Deal between countries (our reading)**
 
-- 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+- 23 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
 ### Singapore
@@ -301,7 +308,7 @@ Foreign Minister.
 **Safety rules; Deal between countries**
 
 - 26 Sep 2026, [UN speech, quoted by Malay Mail](https://www.malaymail.com/news/singapore/2026/09/27/singapore-urges-swift-global-ai-rules-and-safeguards-under-un-framework/236787): "We must explore all options, including the idea of a UN Framework Convention on AI Safeguards."
-  - The same speech called halting AI unrealistic.
+  - The same speech called halting AI [unrealistic](https://www.eco-business.com/news/singapore-urges-un-convention-on-ai-safeguards-as-global-risks-mount/).
 
 #### Josephine Teo (Singapore)
 
@@ -331,7 +338,7 @@ Deputy Prime Minister and Science Minister.
 **Opposes or resists limits**
 
 - 16 Sep 2026, [Social media post, quoted by Money Today](https://www.mt.co.kr/tech/2026/09/16/2026091614251387010): "We cannot afford to slow the pace of AI now"
-  - Rejects a slowdown, but says safety work should grow alongside. Our translation.
+  - Rejects a slowdown, not safety rules: also asks for "properly working brakes". Our translation.
 
 ### Türkiye
 

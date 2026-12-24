@@ -21,14 +21,14 @@
   party: R
   group: whitehouse
   entries:
-    - {date: 2026-10-04, where: "Interview quoted by NPR", url: "https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump", quote: "I don't think any American should think that that's a good strategy", asks: [opposes], note: "\"That\" is a coordinated slowdown. The date is NPR's report; the interview was in September."}
+    - {date: 2026-10-04, where: "Interview quoted by NPR", url: "https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump", quote: "I don't think any American should think that that's a good strategy", asks: [opposes], note: "\"That\" is a pause. The date is NPR's report; the interview was in September."}
 - name: Maura Healey
   office: Governor
   party: D
   state: MA
   group: governor
   entries:
-    - {date: 2026-12-08, where: "GBH radio interview, reported by NBC Boston", url: "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/", quote: "I'd like to see a pause in AI", asks: [pause]}
+    - {date: 2026-12-08, where: "GBH radio interview, reported by NBC Boston", url: "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/", quote: "I'd like to see a pause in AI", asks: [pause], note: "Asked what that means, said \"there's enough that's already been developed\", and spoke mainly of AI agents working without supervision."}
 - name: Kelly Ayotte
   office: Governor
   party: R
@@ -42,7 +42,7 @@
   state: CA
   group: governor
   entries:
-    - {date: 2026-12-11, where: "Executive order, reported by Yahoo News", url: "https://www.yahoo.com/news/politics/articles/newsom-final-days-orders-fast-183827176.html", quote: "California isn't going to sit back and let the technology outpace our ability to protect people", asks: [power, rsi], note: "The order tells state agencies to prepare for coming laws that would cap AI improving AI, and to be ready to run emergency shutdowns. This is from news reports; we could not open the order itself."}
+    - {date: 2026-12-11, where: "Executive order, reported by Yahoo News", url: "https://www.yahoo.com/news/politics/articles/newsom-final-days-orders-fast-183827176.html", quote: "California isn't going to sit back and let the technology outpace our ability to protect people", asks: [power, rsi, rules], note: "The [order](https://www.gov.ca.gov/2026-12-11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/) tells state agencies to prepare for coming laws that would cap AI improving AI and allow emergency shutdowns. Newsom also signed SB 53, a 2025 AI safety law."}
 - name: Xavier Becerra
   office: Governor-elect
   party: D
@@ -63,7 +63,7 @@
   state: VA
   group: governor
   entries:
-    - {date: 2026-12-10, where: "Governor's press release", url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html", quote: "As the federal government fails to act, Virginia has an opportunity — and a responsibility — to lead.", asks: [power, rules], note: "The categories come from the proposal in the release: power to restrict dangerous models in a declared emergency, testing and incident reports."}
+    - {date: 2026-12-10, where: "Governor's press release", url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html", quote: "As the federal government fails to act, Virginia has an opportunity — and a responsibility — to lead.", asks: [power, rules, rsi], note: "The [plan](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf) would let the governor cut computing power to dangerous models in an emergency, require incident reports and independent evaluation, and regulate AI that improves itself."}
 - name: Kathy Hochul
   office: Governor
   party: D
@@ -145,7 +145,7 @@
   office: Joint letter to Congress
   group: ag
   entries:
-    - {date: 2026-09-23, where: "The letter", url: "https://ag.ny.gov/sites/default/files/letters/federal-ai-regulation-letter-2026.pdf", quote: "At a minimum, Congress must ensure that AI model development occurs at an intentional pace", asks: [rules, treaty], note: "The letter also asks for federal testing standards and \"international cooperation to pace AI advancement\". It does not ask for a pause."}
+    - {date: 2026-09-23, where: "The letter", url: "https://ag.ny.gov/sites/default/files/letters/federal-ai-regulation-letter-2026.pdf", quote: "At a minimum, Congress must ensure that AI model development occurs at an intentional pace", asks: [rules, treaty], note: "The letter also asks for federal testing standards and \"international cooperation to pace AI advancement and prevent the development of harmful superintelligence\". It does not ask for a pause."}
 - name: Jerry McNerney
   office: State senator
   party: D
@@ -166,7 +166,7 @@
   state: CA
   group: state
   entries:
-    - {date: 2026-12-07, where: "KQED, on AB 1", url: "https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth", quote: "slow down the pace at which these models are accelerating and ensure that the models are safe for Californians", asks: [rules], note: "AB 1 would put state-assigned evaluators inside large labs. Wants a slower pace, not a stop."}
+    - {date: 2026-12-07, where: "KQED, on AB 1", url: "https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth", quote: "slow down the pace at which these models are accelerating and ensure that the models are safe for Californians", asks: [rules, power], note: "AB 1 would put state-assigned evaluators inside large labs. A co-author says it includes [\"the power to hit pause in an emergency\"](https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html). Wants a slower pace, not a stop."}
 - name: Andrew Gounardes
   office: State senator
   party: D
@@ -175,7 +175,7 @@
   entries:
     - {date: 2026-09-21, where: "Governor's press release", url: "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new", quote: "AI companies are playing Russian Roulette with humanity's future.", asks: [rules], note: "Wrote New York's RAISE Act, which requires safety plans and incident reports."}
 - name: Alex Bores
-  office: Assemblymember
+  office: Assemblymember until the end of 2026
   party: D
   state: NY
   group: state

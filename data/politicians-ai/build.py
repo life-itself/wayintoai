@@ -9,6 +9,7 @@ their sources first, run check.py.
 """
 import collections, pathlib, re, datetime
 import yaml
+import charts
 
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent.parent
@@ -94,10 +95,10 @@ def evidence(p, region=False):
 def region(key, slugname):
     """Build ref/<slugname>.md from <key>.yaml and <key>-page.md."""
     if not (HERE / f"{key}-page.md").exists():
-        return
+        return []
     joint, people = load("joint.yaml"), load(f"{key}.yaml")
     for p in people:
-        p.update(bills=[], group=p.get("group", "region"), entries=[joint[e["joint"]] if "joint" in e else e for e in p["entries"]])
+        p.update(bills=[], group=p.get("group", "region"), entries=[{**joint[e["joint"]], **e} if "joint" in e else e for e in p["entries"]])
         p["got"] = collect(p, [])
     head = lambda p: f"{p['name']} ({p['country']})"
     used = [a for a in ASKS if any(a in p["got"] for p in people)]
@@ -113,6 +114,7 @@ def region(key, slugname):
     text = (HERE / f"{key}-page.md").read_text()
     (ROOT / f"ref/{slugname}.md").write_text(re.sub(r"\{\{(\w+)\}\}", lambda m: ctx[m.group(1)], text))
     print(key, len(people), collections.Counter(a for p in people for a in p["got"]))
+    return people
 
 def chart(counts):
     logo = re.search(r'<g id="wayintoai".*?</g>', (ROOT / "docs/numbers-and-charts.md").read_text(), re.S).group(0)
@@ -172,8 +174,9 @@ def main():
         body += [f"## {t}", ""] + [evidence(p) for p in ps]
     (ROOT / "ref/politicians-ai-us-evidence.md").write_text("\n".join(body))
     print({k: v for k, v in ctx.items() if isinstance(v, int)})
+    return sitting, list(people.values())
 
 if __name__ == "__main__":
-    main()
-    region("europe", "politicians-ai-europe")
-    region("world", "politicians-ai-world")
+    sitting, everyone = main()
+    everyone += region("europe", "politicians-ai-europe") + region("world", "politicians-ai-world")
+    charts.draw_all(sitting, everyone)

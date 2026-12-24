@@ -31,8 +31,8 @@
   title: AI Kill Switch Act
   url: https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm
   date: 2026-07-23
-  asks: [power]
-  does: Developers must be able to shut a model down. After an incident, Homeland Security can order them to suspend it or shut it down.
+  asks: [power, rules]
+  does: Developers must be able to shut a model down and must report incidents. After an incident, Homeland Security can order them to suspend it or shut it down.
   line: Ted Lieu (D-CA), plus 16 co-sponsors. 2 Republicans
   sponsors:
     - {name: Ted Lieu, party: D, state: CA, group: house, role: introduced, date: '2026-07-23'}
@@ -71,7 +71,7 @@
     - {name: Gabe Vasquez, party: D, state: NM, group: house, role: co-sponsored, date: '2026-09-16'}
     - {name: Nicole Malliotakis, party: R, state: NY, group: house, role: co-sponsored, date: '2026-09-21'}
     - {name: Lou Correa, party: D, state: CA, group: house, role: co-sponsored, date: '2026-09-21'}
-    - {name: James Gallagher, party: R, state: CA, group: house, role: co-sponsored, date: '2026-10-01'}
+    - {name: James Gallagher, party: R, state: CA, group: house, role: co-sponsored, date: '2026-10-01', leaving: true}
     - {name: Mike Quigley, party: D, state: IL, group: house, role: co-sponsored, date: '2026-10-01'}
     - {name: Dan Meuser, party: R, state: PA, group: house, role: co-sponsored, date: '2026-12-14'}
 - id: S. 5856
@@ -240,3 +240,16 @@
   sponsors:
     - {name: Jim Banks, party: R, state: IN, group: senate, role: introduced, date: '2026-12-14'}
     - {name: Andy Kim, party: D, state: NJ, group: senate, role: co-sponsored, date: '2026-12-14'}
+- id: H.R. 11312 / S. 5886
+  keys: [hr11312, s5886]
+  title: CLAIM Act
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm
+  date: 2026-12-09
+  asks: [rules]
+  does: Makes AI developers liable for foreseeable harm to people who were not using the AI, however careful the developer was.
+  line: Lori Trahan (D-MA) and Richard Blumenthal (D-CT), plus 2 co-sponsors. No Republicans
+  sponsors:
+    - {name: Lori Trahan, party: D, state: MA, group: house, role: introduced, date: '2026-12-09'}
+    - {name: Becca Balint, party: D, state: VT, group: house, role: co-sponsored, date: '2026-12-09'}
+    - {name: Richard Blumenthal, party: D, state: CT, group: senate, role: introduced, date: '2026-12-09'}
+    - {name: Adam Schiff, party: D, state: CA, group: senate, role: co-sponsored, date: '2026-12-09'}

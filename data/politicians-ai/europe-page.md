@@ -8,7 +8,7 @@ tags: [moc, ai-policy, ai-pause, politics, eu, uk-politics, superintelligence, i
 
 # European politicians on AI limits
 
-**In short:** European leaders mostly want required safety tests and an international agreement, not a pause. No European head of government we found demands a pause, though Italy's Giorgia Meloni says a moratorium is "not a taboo". Clear calls for one come from the UK's Liberal Democrats and Germany's Greens.
+**In short:** European leaders mostly want required safety tests and an international agreement, not a pause. We found no European head of government who demands a pause. Clear calls for one come from the UK's Liberal Democrats, the Conservative MP John Hayes, Rupert Lowe of Restore Britain, and Germany's Greens.
 
 This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and [[politicians-ai-world]].
 
@@ -17,9 +17,16 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 - **Joint call:** 25 European leaders and ministers, covering 17 of the 27 EU countries, have signed [A Call for Control of Frontier AI Models](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf), launched by Norway and Finland in September 2026. It asks for required testing before release. The UK, Italy and Sweden are not on the list.
 - **European Parliament:** in November 2026 it asked for an international treaty on AI, citing the nuclear non-proliferation treaty as a model. The vote does not bind anyone.
 - **UK government:** Andy Burnham wants an international agreement but has not backed a pause. The Business Secretary said a global pause is not "possible" for now.
-- **UK parliament:** more than 70 MPs and peers wrote in support of a ban on superintelligence. Labour MP Alex Sobel has introduced two bills. The government says the first is not the right approach.
-- **Germany:** the Greens' party conference backed a temporary worldwide halt on the most capable models. Karl Lauterbach of the governing SPD wants a slowdown.
+- **UK parliament:** more than 70 MPs and peers [signed a letter](https://images.controlai.com/final%20letter.pdf) in support of a ban on superintelligence. Labour MP Alex Sobel has introduced two bills. The government says the first is not the right approach.
+- **Germany:** the Greens' party conference backed a temporary worldwide halt on the most capable models, and ruling out AI that improves itself. Karl Lauterbach of the governing SPD wants a slowdown.
+- **Italy:** Giorgia Meloni rejects a general moratorium, but says one should be considered in areas where people could lose control of AI, if every country joins.
 - **Hungary** goes furthest on powers: its science minister proposes EU experts who could slow or stop risky models.
+
+## Who signed the joint call
+
+![Map of Europe with the countries that signed the joint call in blue. The UK, Italy and Sweden are among those in grey](/assets/politicians-ai-europe-joint-call-map-2026-12.svg)
+
+*Countries whose leader or minister had signed by 4 December 2026. The President of the European Commission also signed. Outlines: Natural Earth.*
 
 ## Who supports what
 
@@ -29,7 +36,7 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 
 **Concerned, but no specific limit:** {{vague}}.
 
-**Against a pause or limits:** {{opposes}}.
+**Resists a pause or new laws for now:** {{opposes}}.
 
 ## The evidence
 

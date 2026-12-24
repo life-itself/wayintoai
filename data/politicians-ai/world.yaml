@@ -8,15 +8,15 @@
     {date: 2026-12-15, where: "G20 closing session, unofficial transcript", url: "https://singjupost.com/transcript-g20-leaders-deliver-closing-remarks-at-the-summit-in-doral-dec-15-2026/", quote: "We do need guardrails, but I think we should be just as concerned that we are not moving fast enough to create value for our people.", asks: [unspecified]},
     {joint: call}]}
 - {name: Vivian Balakrishnan, office: Foreign Minister, country: Singapore, entries: [
-    {date: 2026-09-26, where: "UN speech, quoted by Malay Mail", url: "https://www.malaymail.com/news/singapore/2026/09/27/singapore-urges-swift-global-ai-rules-and-safeguards-under-un-framework/236787", quote: "We must explore all options, including the idea of a UN Framework Convention on AI Safeguards.", asks: [treaty, rules], note: "The same speech called halting AI unrealistic."}]}
+    {date: 2026-09-26, where: "UN speech, quoted by Malay Mail", url: "https://www.malaymail.com/news/singapore/2026/09/27/singapore-urges-swift-global-ai-rules-and-safeguards-under-un-framework/236787", quote: "We must explore all options, including the idea of a UN Framework Convention on AI Safeguards.", asks: [treaty, rules], note: "The same speech called halting AI [unrealistic](https://www.eco-business.com/news/singapore-urges-un-convention-on-ai-safeguards-as-global-risks-mount/)."}]}
 - {name: Josephine Teo, office: Minister for Digital Development, country: Singapore, entries: [
     {date: 2026-10-06, where: "Written reply to parliament, quoted by People Matters", url: "https://sea.peoplemattersglobal.com/amp/news/ai-and-emerging-tech/singapore-government-reports-no-rogue-ai-attacks-urges-stronger-safeguards-52592", quote: "work internationally on measures to address severe risks as the evidence develops", asks: [unspecified]}]}
 - {name: Takaichi Sanae, office: Prime Minister, country: Japan, entries: [
-    {date: 2026-11-09, where: "ASCII report of a Paris meeting on AI", url: "https://weekly.ascii.jp/elem/000/004/450/4450281/", quote: "\"Loss of control\" is a security issue", original: "「制御の喪失」が安全保障上の課題になる", asks: [unspecified], note: "The reporter's summary, in our translation."}]}
+    {date: 2026-11-09, where: "ASCII report of a Paris meeting on AI", url: "https://weekly.ascii.jp/elem/000/004/450/4450281/", quote: "\"Loss of control\" is a security issue", original: "「制御の喪失」が安全保障上の課題になる", asks: [unspecified], note: "The reporter's summary, in our translation. Japan did not sign the meeting's safety declaration."}]}
 - {name: Bae Kyung-hoon, office: Deputy Prime Minister and Science Minister, country: South Korea, entries: [
-    {date: 2026-09-16, where: "Social media post, quoted by Money Today", url: "https://www.mt.co.kr/tech/2026/09/16/2026091614251387010", quote: "We cannot afford to slow the pace of AI now", original: "우리는 지금 AI의 속도를 늦출 여유가 없다", asks: [opposes], note: "Rejects a slowdown, but says safety work should grow alongside. Our translation."}]}
+    {date: 2026-09-16, where: "Social media post, quoted by Money Today", url: "https://www.mt.co.kr/tech/2026/09/16/2026091614251387010", quote: "We cannot afford to slow the pace of AI now", original: "우리는 지금 AI의 속도를 늦출 여유가 없다", asks: [opposes], note: "Rejects a slowdown, not safety rules: also asks for \"properly working brakes\". Our translation."}]}
 - {name: Mark Carney, office: Prime Minister, country: Canada, entries: [
-    {date: 2026-12-10, where: "News conference, BNN Bloomberg", url: "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/", quote: "AI can lead to risks, whether through creation of biohazards, other manifestations of those risks, you have to take them seriously.", asks: [unspecified]},
+    {date: 2026-12-10, where: "News conference, BNN Bloomberg", url: "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/", quote: "if those who are most informed have the concern … that AI can lead to risks, whether through creation of biohazards, other manifestations of those risks, you have to take them seriously. Canada takes that seriously.", asks: [unspecified], note: "At the G20 days later, [pitched a global \"technology stability board\"](https://thelogic.co/briefing/carney-pitches-global-ai-watchdog-as-world-leaders-warn-of-catastrophe/)."},
     {joint: call}]}
 - {name: Evan Solomon, office: AI Minister, country: Canada, entries: [
     {date: 2026-09-22, where: "CTV News", url: "https://www.ctvnews.ca/sci-tech/article/minister-says-hes-working-with-g7-to-set-up-ai-safety-organization/", quote: "technology stability board", asks: [rules], note: "A body under discussion with G7 partners, which would test models before release."}]}
@@ -51,8 +51,8 @@
 - {name: Abdullatif bin Rashid Al Zayani, office: Foreign Minister, country: Bahrain, entries: [{joint: call}]}
 - {name: António Guterres, office: Secretary-General, country: United Nations, entries: [
     {date: 2026-09-22, where: "UN General Assembly, transcript", url: "https://www.rev.com/transcripts/2026-united-nations-general-assembly-day-one", quote: "advance the conditions for the responsible pacing of AI and the additional safeguards needed to address risks. Second, to work towards a multilateral AI risk management framework supported by credible and independent oversight", asks: [treaty, rules], reading: "A \"multilateral framework\" could be a treaty or something looser. \"Responsible pacing\" stops short of a pause."}]}
-- {name: Nikol Pashinyan, office: Prime Minister, country: Armenia, entries: [{joint: call}]}
-- {name: Laura Fernández Delgado, office: President, country: Costa Rica, entries: [{joint: call}]}
-- {name: Nyam-Osor Uchral, office: Prime Minister, country: Mongolia, entries: [{joint: call}]}
-- {name: Keiko Fujimori, office: President, country: Peru, entries: [{joint: call}]}
-- {name: Julius Maada Bio, office: President, country: Sierra Leone, entries: [{joint: call}]}
+- {name: Nikol Pashinyan, office: Prime Minister, country: Armenia, entries: [{joint: call, date: 2026-11-20}]}
+- {name: Laura Fernández Delgado, office: President, country: Costa Rica, entries: [{joint: call, date: 2026-12-03}]}
+- {name: Nyam-Osor Uchral, office: Prime Minister, country: Mongolia, entries: [{joint: call, date: 2026-10-28}]}
+- {name: Keiko Fujimori, office: President, country: Peru, entries: [{joint: call, date: 2026-12-03}]}
+- {name: Julius Maada Bio, office: President, country: Sierra Leone, entries: [{joint: call, date: 2026-09-23}]}

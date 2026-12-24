@@ -8,7 +8,7 @@ tags: [moc, ai-policy, ai-pause, politics, eu, uk-politics, superintelligence, i
 
 # European politicians on AI limits
 
-**In short:** European leaders mostly want required safety tests and an international agreement, not a pause. No European head of government we found demands a pause, though Italy's Giorgia Meloni says a moratorium is "not a taboo". Clear calls for one come from the UK's Liberal Democrats and Germany's Greens.
+**In short:** European leaders mostly want required safety tests and an international agreement, not a pause. We found no European head of government who demands a pause. Clear calls for one come from the UK's Liberal Democrats, the Conservative MP John Hayes, Rupert Lowe of Restore Britain, and Germany's Greens.
 
 This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and [[politicians-ai-world]].
 
@@ -17,9 +17,16 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 - **Joint call:** 25 European leaders and ministers, covering 17 of the 27 EU countries, have signed [A Call for Control of Frontier AI Models](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf), launched by Norway and Finland in September 2026. It asks for required testing before release. The UK, Italy and Sweden are not on the list.
 - **European Parliament:** in November 2026 it asked for an international treaty on AI, citing the nuclear non-proliferation treaty as a model. The vote does not bind anyone.
 - **UK government:** Andy Burnham wants an international agreement but has not backed a pause. The Business Secretary said a global pause is not "possible" for now.
-- **UK parliament:** more than 70 MPs and peers wrote in support of a ban on superintelligence. Labour MP Alex Sobel has introduced two bills. The government says the first is not the right approach.
-- **Germany:** the Greens' party conference backed a temporary worldwide halt on the most capable models. Karl Lauterbach of the governing SPD wants a slowdown.
+- **UK parliament:** more than 70 MPs and peers [signed a letter](https://images.controlai.com/final%20letter.pdf) in support of a ban on superintelligence. Labour MP Alex Sobel has introduced two bills. The government says the first is not the right approach.
+- **Germany:** the Greens' party conference backed a temporary worldwide halt on the most capable models, and ruling out AI that improves itself. Karl Lauterbach of the governing SPD wants a slowdown.
+- **Italy:** Giorgia Meloni rejects a general moratorium, but says one should be considered in areas where people could lose control of AI, if every country joins.
 - **Hungary** goes furthest on powers: its science minister proposes EU experts who could slow or stop risky models.
+
+## Who signed the joint call
+
+![Map of Europe with the countries that signed the joint call in blue. The UK, Italy and Sweden are among those in grey](/assets/politicians-ai-europe-joint-call-map-2026-12.svg)
+
+*Countries whose leader or minister had signed by 4 December 2026. The President of the European Commission also signed. Outlines: Natural Earth.*
 
 ## Who supports what
 
@@ -27,17 +34,21 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 
 | Who | Ban | Pause | AI building AI | Power to stop | Safety rules | Deal between countries |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
+| [John Hayes](#john-hayes-united-kingdom), United Kingdom | ● | ● |  |  | ● | ● |
+| [Iqbal Mohamed](#iqbal-mohamed-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
+| [Jeff Smith](#jeff-smith-united-kingdom), United Kingdom | ● | ○ |  |  |  | ● |
+| [Jess Asato](#jess-asato-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
 | [Alex Sobel](#alex-sobel-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
 | [More than 70 MPs and peers](#more-than-70-mps-and-peers-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
 | [Olly Glover](#olly-glover-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
-| [Giorgia Meloni](#giorgia-meloni-italy), Italy |  | ○ | ○ |  |  | ○ |
-| [German Greens](#german-greens-germany), Germany |  | ● |  |  |  | ● |
+| [German Greens](#german-greens-germany), Germany |  | ● | ● |  | ● | ● |
+| [Victoria Collins](#victoria-collins-united-kingdom), United Kingdom |  | ● |  |  | ● | ● |
 | [Karl Lauterbach](#karl-lauterbach-germany), Germany |  | ○ | ○ |  |  |  |
 | [Martin Wrigley](#martin-wrigley-united-kingdom), United Kingdom |  | ● |  |  |  | ● |
-| [Victoria Collins](#victoria-collins-united-kingdom), United Kingdom |  | ● |  |  |  | ● |
+| [Rupert Lowe](#rupert-lowe-united-kingdom), United Kingdom |  | ● |  |  |  | ● |
 | [Ed Davey](#ed-davey-united-kingdom), United Kingdom |  | ● |  |  |  |  |
-| [Jeff Smith](#jeff-smith-united-kingdom), United Kingdom |  | ○ |  |  |  |  |
 | [Ursula von der Leyen](#ursula-von-der-leyen-european-union), European Union |  |  | ○ |  | ● | ○ |
+| [Giorgia Meloni](#giorgia-meloni-italy), Italy |  |  | ○ |  |  | ○ |
 | [Zoltán Tanács](#zoltán-tanács-hungary), Hungary |  |  |  | ● | ● | ● |
 | [Axel Voss](#axel-voss-european-union), European Union |  |  |  |  | ● | ● |
 | [European Parliament](#european-parliament-european-union), European Union |  |  |  |  | ● | ● |
@@ -56,12 +67,11 @@ This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and
 | [Henna Virkkunen](#henna-virkkunen-european-union), European Union |  |  |  |  | ● |  |
 | [Konstantin von Notz](#konstantin-von-notz-germany), Germany |  |  |  |  | ● |  |
 | [Baroness Teather](#baroness-teather-united-kingdom), United Kingdom |  |  |  |  | ● |  |
-| [Jess Asato](#jess-asato-united-kingdom), United Kingdom |  |  |  |  | ● |  |
 | [Rebecca Long Bailey](#rebecca-long-bailey-united-kingdom), United Kingdom |  |  |  |  | ● |  |
 
-**Concerned, but no specific limit:** [Kanishka Narayan](#kanishka-narayan-united-kingdom) (United Kingdom), [John Hayes](#john-hayes-united-kingdom) (United Kingdom), [Iqbal Mohamed](#iqbal-mohamed-united-kingdom) (United Kingdom).
+**Concerned, but no specific limit:** [Kanishka Narayan](#kanishka-narayan-united-kingdom) (United Kingdom).
 
-**Against a pause or limits:** [Jonathan Reynolds](#jonathan-reynolds-united-kingdom) (United Kingdom).
+**Resists a pause or new laws for now:** [Jonathan Reynolds](#jonathan-reynolds-united-kingdom) (United Kingdom).
 
 ## The evidence
 
@@ -134,7 +144,7 @@ President.
 
 - 15 Dec 2026, [G20 press conference, quoted by CB News](https://www.cbnews.fr/digital/ia-emmanuel-macron-previent-qu-il-ne-faut-pas-attendre-catastrophe-reguler): "We must not wait for catastrophe to have real regulation and real cooperation"
   - Also launched the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security), in which companies voluntarily promise safety measures. Our translation.
-- 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+- 23 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
 ### Germany
@@ -157,16 +167,16 @@ Chair of the Bundestag research committee, SPD.
 **Pause frontier AI (our reading); Limit AI building AI (our reading)**
 
 - 25 Sep 2026, [Bundestag record (PDF)](https://dserver.bundestag.de/btp/21/21097.pdf): "First, at this point in time we need a slowdown"
-  - *Our reading:* Asks for a slowdown, for now, because AI will soon do most of its own development. That is close to a pause but not the same.
+  - *Our reading:* Asks for a slowdown, for now, because AI will soon do most of its own development. That is close to a pause but not the same. Also said Europe must enter the race.
 
 #### German Greens (Germany)
 
 Party conference resolution.
 
-**Pause frontier AI; Deal between countries**
+**Pause frontier AI; Limit AI building AI; Safety rules; Deal between countries**
 
-- 6 Dec 2026, [taz](https://taz.de/!6236539): "It also demands that Germany work for a temporary global moratorium on further development of the most capable AI models, as long as safety questions are not settled."
-  - The newspaper's description, in our translation. We could not find the final text.
+- 6 Dec 2026, [Resolution, provisional text](https://antraege.gruene.de/52bdk/kunstliche-intelligenz-mit-dem-menschen-im-mittelpunkt-52965): "a temporary global moratorium on the further development of the most capable frontier AI models and a ruling out of recursive self-improvement, as long as central safety questions are not sufficiently settled"
+  - It adds that this must not be a general halt to AI, and must let European companies catch up. Our translation.
 
 #### Franziska Brantner (Germany)
 
@@ -212,10 +222,10 @@ Minister of science and technology.
 
 Prime Minister.
 
-**Pause frontier AI (our reading); Limit AI building AI (our reading); Deal between countries (our reading)**
+**Limit AI building AI (our reading); Deal between countries (our reading)**
 
-- 15 Dec 2026, [Avvenire, from the G20](https://www.avvenire.it/mondo/meloni-tara-la-bussola-italiana-su-energia-guerra-e-intelligenza-artificiale_117245): "A moratorium on AI development is not a taboo"
-  - *Our reading:* Open to a moratorium, but does not ask for one. Our translation.
+- 15 Dec 2026, [Official transcript, G20 press conference](https://www.governo.it/en/node/33302): "I do not propose, do not ask for and do not think we need today a blanket moratorium on the development of artificial intelligence"
+  - *Our reading:* Rejects a general pause, but says one should be considered for areas such as defence and finance, and where human control could be lost, if every country joins. Our translation.
 - 15 Dec 2026, [A News, from the G20](https://www.anews.com.tr/world/2026/12/16/italys-meloni-urges-g20-to-establish-shared-commitments-on-ai-risks-emphasizes-need-for-human-oversight): "These systems are developing faster than our ability to set their limits"
   - *Our reading:* Proposed shared commitments between governments that would cover AI able to improve or copy itself without human oversight.
 
@@ -251,7 +261,7 @@ Deputy Prime Minister and digital minister.
 
 - 16 Dec 2026, [money.pl](https://www.money.pl/biznes/boje-sie-zacierania-sladow-gawkowski-mowi-co-juz-potrafi-ai-7362178051512352v.html): "a worldwide commitment must be made"
   - *Our reading:* Compares AI with human cloning, where "everyone stopped". Does not say what countries should commit to. Our translation.
-- 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+- 23 Nov 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
 ### Spain
@@ -263,7 +273,7 @@ Prime Minister.
 **Safety rules; Deal between countries (our reading)**
 
 - 22 Sep 2026, [UN speech, government transcript](https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2026/20260922-transcripcion-sanchez-onu-infancia-ia.aspx): "before AI is more powerful than our ability to control it"
-  - Our translation.
+  - From a speech about protecting children from AI. Our translation.
 - 21 Sep 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
@@ -319,9 +329,10 @@ Leader of the Liberal Democrats.
 
 MP, Liberal Democrat technology spokesperson.
 
-**Pause frontier AI; Deal between countries**
+**Pause frontier AI; Safety rules; Deal between countries**
 
 - 15 Dec 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x): "will Britain lead the call for a treaty to pause super-intelligent AI and host an international AI safety agency?"
+  - Also asks for an AI bill and a single regulator "that has real powers".
 
 #### Martin Wrigley (United Kingdom)
 
@@ -338,6 +349,16 @@ MP, Liberal Democrat.
 **Ban superintelligence; Deal between countries**
 
 - 15 Oct 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-10-15/debates/1E6244F0-7E51-4BE3-A138-2A31F1D92603/x): "champion an international agreement to properly regulate AI and prohibit super-intelligent AI development"
+- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+
+#### Rupert Lowe (United Kingdom)
+
+MP, leader of Restore Britain.
+
+**Pause frontier AI; Deal between countries**
+
+- 30 Nov 2026, [Post on X](https://x.com/RupertLowe10/status/2127395419156046172): "Restore Britain is calling for an internationally coordinated pause in frontier AI development"
 
 #### Alex Sobel (United Kingdom)
 
@@ -352,29 +373,33 @@ MP, Labour.
 
 #### More than 70 MPs and peers (United Kingdom)
 
-Letter to the Prime Minister.
+Letter to the Prime Minister. Signatories from outside Labour, the Liberal Democrats and the Conservatives include Greens, SNP and Plaid Cymru MPs.
 
 **Ban superintelligence; Deal between countries**
 
-- 11 Sep 2026, [The Next Web](https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill): "a coalition of the willing to tackle this national and international security threat"
-  - The letter backs a ban on superintelligence. We could not find the letter itself.
+- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
 
 #### Jeff Smith (United Kingdom)
 
 MP, Labour.
 
-**Pause frontier AI (our reading)**
+**Ban superintelligence; Pause frontier AI (our reading); Deal between countries**
 
 - 15 Dec 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x): "If those five companies could be prevailed on either to pause or to slow their development of AI"
   - *Our reading:* Asks for leading companies to be persuaded to pause or slow down, not for a law.
+- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
 
 #### Jess Asato (United Kingdom)
 
 MP, Labour.
 
-**Safety rules**
+**Ban superintelligence; Safety rules; Deal between countries**
 
 - 19 Nov 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x): "The rules for these companies must be binding, not just morally but legally"
+- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
 
 #### Rebecca Long Bailey (United Kingdom)
 
@@ -396,17 +421,22 @@ Peer, Liberal Democrat.
 
 MP, Conservative.
 
-**Wants action, measure not named**
+**Ban superintelligence; Pause frontier AI; Safety rules; Deal between countries**
 
-- 19 Nov 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x): "AI is probably the greatest existential threat we face as a nation and, beyond that, as humankind."
+- 19 Nov 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x): "Until such a ban on further development of AI is put into place, a temporary pause, at least on the training of the most powerful general AI systems, is necessary."
+  - Also asks for an international safety agency and stronger liability for developers.
+- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
 
 #### Iqbal Mohamed (United Kingdom)
 
 MP, Independent.
 
-**Wants action, measure not named**
+**Ban superintelligence; Safety rules; Deal between countries**
 
-- 15 Dec 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x): "AI cyber-hacking, AI loss of control and AI super-intelligence are a greater risk to national security than a nuclear attack"
+- 15 Dec 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x): "strong, enforceable and fit-for-purpose AI regulations"
+- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
 
 
 ## What we searched, and gaps

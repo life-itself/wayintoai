@@ -14,6 +14,12 @@ newsletter_url: https://wayintoai.com/weekly/2026-w51
 
 This page covers the most senior figures. The full lists, with evidence for every name, are in [[politicians-ai-us]], [[politicians-ai-europe]] and [[politicians-ai-world]]. For campaign groups, see [[moc-ai-pause-movement]].
 
+## Where senior politicians stand
+
+![Senior politicians grouped by the furthest-reaching limit on AI they back, from banning superintelligence to opposing new rules](/assets/politicians-ai-where-leaders-stand-2026-12.svg)
+
+*Each person appears once, at the furthest-reaching limit we found. Most back others too. A selection of senior figures, up to 24 December 2026.*
+
 ## The joint call
 
 Norway and Finland launched [A Call for Control of Frontier AI Models](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf) in September 2026. By December it had 39 signatories, including the President of the European Commission. It asks for:
@@ -22,11 +28,17 @@ Norway and Finland launched [A Call for Control of Frontier AI Models](https://w
 2. **Shared standards** and reports of serious incidents.
 3. **An international institution**, to be explored, that could set standards and verify them.
 
-It is not a pause, a ban or a treaty. France, Germany, Spain, Poland, Canada, Australia, Singapore, Türkiye and South Africa are among the signatories. The US, China, the UK, Italy, Japan, India and Brazil are not.
+It is not a pause, a ban or a treaty.
+
+![World map with the 37 countries that signed the joint call in blue. The US, China, the UK, India, Japan and Brazil are in grey](/assets/politicians-ai-joint-call-map-2026-12.svg)
+
+*Countries whose leader or minister had signed by 4 December 2026. Outlines: Natural Earth.*
+
+France, Germany, Spain, Poland, Canada, Australia, Singapore, Türkiye and South Africa are among the signatories. The US, China, the UK, Italy, Japan, India and Brazil are not.
 
 ## China
 
-Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. No Chinese statement we found names a specific limit. See [[politicians-ai-world]].
+Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. No Chinese statement we found names a specific limit. In September, China and the US agreed to open [a channel for AI incidents](https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says). See [[politicians-ai-world]].
 
 ## United States
 
@@ -52,26 +64,26 @@ New laws need Congress, and probably President Trump's agreement. Democrats take
 | [Ursula von der Leyen](/ref/politicians-ai-europe#ursula-von-der-leyen-european-union), President of the European Commission | No | Supports AI companies' own efforts to slow down; signed the joint call |
 | [Emmanuel Macron](/ref/politicians-ai-europe#emmanuel-macron-france), President of France | No | "Real regulation and real cooperation"; signed the joint call |
 | [Friedrich Merz](/ref/politicians-ai-europe#friedrich-merz-germany), Chancellor of Germany | No | Regulation, not yet specified; signed the joint call |
-| [Giorgia Meloni](/ref/politicians-ai-europe#giorgia-meloni-italy), Prime Minister of Italy | Open to it | Says a moratorium is "not a taboo"; wants shared commitments between governments |
+| [Giorgia Meloni](/ref/politicians-ai-europe#giorgia-meloni-italy), Prime Minister of Italy | Not a general one | Would consider a moratorium in areas where people could lose control, if every country joins |
 | [Ed Davey](/ref/politicians-ai-europe#ed-davey-united-kingdom), leader of the UK Liberal Democrats | Pause | "We urgently need a global pause on superintelligent AI now" |
-| [German Greens](/ref/politicians-ai-europe#german-greens-germany) | Pause | A temporary worldwide halt on the most capable models |
+| [German Greens](/ref/politicians-ai-europe#german-greens-germany) | Pause | A temporary worldwide halt on the most capable models, and no AI that improves itself |
 
-In the UK, Labour MP [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-kingdom) has a bill to ban superintelligence, and more than 70 MPs and peers wrote in support.
+In the UK, Labour MP [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-kingdom) has a bill to ban superintelligence, and more than 70 MPs and peers [signed a letter](https://images.controlai.com/final%20letter.pdf) in support.
 
 ## Other countries
 
 | Who | Pause or ban? | What they want |
 |---|---|---|
-| [Mark Carney](/ref/politicians-ai-world#mark-carney-canada), Prime Minister of Canada | No | Says the risks must be managed; signed the joint call |
-| [Anthony Albanese](/ref/politicians-ai-world#anthony-albanese-australia), Prime Minister of Australia | No | Required safety protections for frontier AI companies, not yet law |
+| [Mark Carney](/ref/politicians-ai-world#mark-carney-canada), Prime Minister of Canada | No | A global "technology stability board" for AI; signed the joint call |
+| [Anthony Albanese](/ref/politicians-ai-world#anthony-albanese-australia), Prime Minister of Australia | No | Required safety protections for frontier AI companies, not yet law; signed the joint call |
 | [Lawrence Wong](/ref/politicians-ai-world#lawrence-wong-singapore), Prime Minister of Singapore | No | Guardrails, but also faster adoption; signed the joint call |
 | [Javier Milei](/ref/politicians-ai-world#javier-milei-argentina), President of Argentina | Opposes | "We are not going to regulate artificial intelligence pre-emptively" |
 
 ## Business leaders asking government to act
 
-Not politicians, but asking politicians for the power to stop releases:
+Not politicians, but relevant to what politicians are being asked for:
 
-- **Anthropic and OpenAI**, 30 Nov 2026: slowed their own frontier work and asked for binding limits in law. [[anthropic-openai-pace-the-frontier-nov-2026]]
+- **Anthropic**, 30 Nov 2026: slowed its own frontier work and asked for a law that could block both releases and training. The same day, **OpenAI** proposed shared limits between AI labs but did not ask for a law. [[anthropic-openai-pace-the-frontier-nov-2026]]
 - **Brad Smith, Microsoft's president**, 8 Dec 2026: asks Congress for AI safety law by mid-2027, including power to halt a model's release. [[brad-smith-ai-safety-cant-wait]]
 
 ## Related

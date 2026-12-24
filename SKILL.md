@@ -163,7 +163,7 @@ During newsletter preparation, find candidates with `rg -n '^newsletter: (weekly
 
 The `ref/politicians-ai-*.md` pages are built from data. Don't edit them by hand.
 
-1. Add the person or statement to `data/politicians-ai/us-congress.yaml` (Congress) or `us-states.yaml` (other US politicians). Outside the US, use `europe.yaml` or `world.yaml`. Add new bills and sponsors to `us-bills.yaml`. Change a page's words in its `*-page.md` file.
+1. Add the person or statement to `data/politicians-ai/us-congress.yaml` (Congress) or `us-states.yaml` (other US politicians). Outside the US, use `europe.yaml` or `world.yaml`. Add new bills and sponsors to `us-bills.yaml`. Change a page's words in its `*-page.md` file. `build.py` also redraws every chart and map (`charts.py`); when a country signs the joint call, add it to `SIGNED` there.
 2. Pick categories from the list in `build.py`. A company-held off switch is `rules`; a government or court power is `power`. If the words are vague, use the closest category and explain why in `reading`. Use `note` for plain context.
 3. Prefer the politician's own site, a transcript, bill text or their post on X. If someone else transcribed a video, name them in `via`.
 4. Run `python3 data/politicians-ai/check.py` to test each quote against its source, then `python3 data/politicians-ai/build.py`.

@@ -8,14 +8,14 @@
   state: MA
   group: senate
   entries:
-    - {date: 2026-12-09, where: "Speech at the Council on Foreign Relations", url: "https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren", quote: "Earlier this year, I called for a pause on frontier AI development to get these risks under control, but there is more. Ban the reckless development of self-improving frontier models that could spiral out of control.", asks: [pause, rsi, power, rules, chips], note: "The same speech asks to block models that fail mandatory standards, put government inspectors inside AI companies and stop advanced chip exports to China."}
+    - {date: 2026-12-09, where: "Speech at the Council on Foreign Relations", url: "https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren", quote: "Earlier this year, I called for a pause on frontier AI development to get these risks under control, but there is more. Ban the reckless development of self-improving frontier models that could spiral out of control.", asks: [pause, rsi, power, rules, chips, treaty], note: "The same speech asks for \"international standards that apply everywhere\", to block models that fail mandatory standards, put government inspectors inside AI companies and stop advanced chip exports to China."}
 - name: Elissa Slotkin
   party: D
   state: MI
   group: senate
   entries:
     - {date: 2026-12-07, where: "Post on X", url: "https://x.com/SenatorSlotkin/status/2130062577665233290", quote: "I'm calling for an immediate pause on three things: 1️⃣ The development of frontier AI models. 2️⃣ The build-out of data centers while states create their own guardrails.", asks: [pause, datacentres]}
-    - {date: 2026-12-07, where: "Press release", url: "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/", quote: "pausing frontier AI, pausing data centers until states get their houses in order, and cutting off chips to China", asks: [pause, rsi, rules, chips, datacentres], note: "The plan's [fact sheet](https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf) adds AI that improves itself to the pause, and proposes a safety agency with testing before release. See [[elissa-slotkin-ai-pause]]."}
+    - {date: 2026-12-07, where: "Press release", url: "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/", quote: "pausing frontier AI, pausing data centers until states get their houses in order, and cutting off chips to China", asks: [pause, rsi, rules, chips, datacentres, treaty], note: "The plan also says the US should negotiate international frameworks against catastrophic uses of AI. Its [fact sheet](https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf) adds AI that improves itself to the pause, and proposes a safety agency with testing before release. See [[elissa-slotkin-ai-pause]]."}
 - name: Bernie Sanders
   party: I
   state: VT
@@ -37,7 +37,7 @@
   group: senate
   entries:
     - {date: 2026-11-18, where: "Video statement and transcript", url: "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-calls-on-senate-to-act-on-ai", quote: "we need to consider banning recursive self-improvement", asks: [rsi, rules], read_asks: [rsi], reading: "Asks Congress to consider a ban on AI building AI, not to pass one yet. The same statement asks for independent testing and liability."}
-    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/ChrisVanHollen/status/2097759332305715241", quote: "It’s time to pump the brakes & take action NOW.", asks: [rules, treaty], note: "Lists mandatory safeguards, a testing regime and urgent dialogue with China."}
+    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/ChrisVanHollen/status/2097759332305715241", quote: "It’s time to pump the brakes & take action NOW.", asks: [rules, treaty], read_asks: [treaty], reading: "Lists mandatory safeguards, a testing regime and urgent dialogue with China. Dialogue is a step short of an agreement."}
 - name: John Hickenlooper
   party: D
   state: CO
@@ -171,7 +171,7 @@
   group: senate
   entries:
     - {date: 2026-09-29, where: "Congressional Record", url: "https://www.congress.gov/119/crec/2026/09/29/172/154/CREC-2026-09-29-senate.pdf", quote: "I would be more than happy to work with the sponsors on approaches that do not offer such unbounded discretion to the Federal Government", asks: [opposes], note: "Was blocking the Warner–Schatz–Kim bill."}
-    - {date: 2026-09-10, where: "Yahoo News", url: "https://www.yahoo.com/news/politics/articles/ted-cruz-says-u-t-210518927.html", quote: "That is an impossible endeavor, because you know who's not pausing? China.", asks: [opposes]}
+    - {date: 2026-09-10, where: "Yahoo News", url: "https://www.yahoo.com/news/politics/articles/ted-cruz-says-u-t-210518927.html", quote: "That is an impossible endeavor, because you know who's not pausing? China.", asks: [opposes], note: "Has also said some guardrails are needed, and has joined talks on new powers against catastrophic risks."}
 - name: Rand Paul
   party: R
   state: KY
@@ -349,7 +349,7 @@
   state: MA
   group: house
   entries:
-    - {date: 2026-12-16, where: "Press release on the revised FRONTIER Act", url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886", quote: "This bill puts strong guardrails in place, including on new risks like recursive self-improvement.", asks: [power, rules], note: "The revised bill applies its safety rules to AI that improves itself but does not limit it. Unlike the first version, it lets states go further."}
+    - {date: 2026-12-16, where: "Press release on the revised FRONTIER Act", url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886", quote: "This bill puts strong guardrails in place, including on new risks like recursive self-improvement.", asks: [power, rules, rsi], note: "The revised bill regulates AI that improves itself as its own category of catastrophic risk, but does not ban or cap it. Unlike the first version, it lets states go further."}
 - name: Greg Landsman
   party: D
   state: OH
@@ -399,7 +399,7 @@
   state: IL
   group: house
   entries:
-    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/RepBillFoster/status/2097791328319152411", quote: "software-only controls will not be sufficient to contain superhuman AI", asks: [chips], reading: "Has long argued for safety controls built into chips. This post implies them without saying so."}
+    - {date: 2026-09-09, where: "Post on X", via: "AI Policy Network", url: "https://x.com/RepBillFoster/status/2097791328319152411", quote: "The first useful step is our Chip Security Act", asks: [chips], note: "The same post says software controls alone will not contain superhuman AI."}
 - name: Becca Balint
   party: D
   state: VT
@@ -416,6 +416,7 @@
   party: D
   state: MN
   group: house
+  office: "Moves to the Senate in January 2027, [appointed to Amy Klobuchar's seat](https://rollcall.com/2026/12/21/kelly-morrison-senate-appointed-amy-klobuchar)"
   entries:
     - {date: 2026-09-09, where: "Post on X", url: "https://x.com/KellyMorrisonMN/status/2097787186665951287", quote: "hearings, investigations, and comprehensive regulation", asks: [unspecified]}
 - name: Mike Johnson
@@ -424,7 +425,7 @@
   group: house
   office: Speaker of the House until January 2027
   entries:
-    - {date: 2026-09-15, where: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/9/15/us-speaker-rejects-ai-pause-warns-of-losing-edge-to-china", quote: "We cannot have a moratorium on the development of AI", asks: [opposes]}
+    - {date: 2026-09-15, where: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/9/15/us-speaker-rejects-ai-pause-warns-of-losing-edge-to-china", quote: "We cannot have a moratorium on the development of AI", asks: [opposes], note: "Rejects a pause, but left room for some guardrails."}
 - name: Jill Tokuda
   party: D
   state: HI
