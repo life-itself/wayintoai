@@ -1,0 +1,186 @@
+# European politicians, EU institutions and the UK. Fields as in world.yaml, plus
+# check: a copy of the page that scripts can open (Hansard blocks them).
+- name: "Andy Burnham"
+  office: "Prime Minister"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-11-30, where: "GOV.UK press release", url: "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai", quote: "Nations must urgently come together to draw a line in the sand and rally behind a core principle: humans must always retain control over AI systems.", asks: [treaty, rules], note: "Asks for an international agreement on four guardrails, including independent checks on developers. Later called it \"a voluntary endeavour to begin with\". See [[uk-us-china-ai-accord-dec-2026]]."}
+    - {date: 2026-12-17, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-17/debates/4C0D357F-BEBA-434B-A49D-0C8BC4AA7E6D/x", quote: "there are warnings that we may not be as far away as we think of AI spiralling out of control and we cannot let that happen", check: "https://hansard-api.parliament.uk/debates/debate/4C0D357F-BEBA-434B-A49D-0C8BC4AA7E6D.json", asks: [unspecified]}
+- name: "Jonathan Reynolds"
+  office: "Business Secretary"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-06, where: "LBC interview", url: "https://www.lbc.co.uk/article/uk-brakes-ai-domestic-legislation-business-secretary-5Hjdp5F_2/", quote: "I don't think that is possible", asks: [opposes], note: "Asked if the UK could push for a global pause. Added: \"I'm not ruling it out\" for the future."}
+- name: "Kanishka Narayan"
+  office: "AI minister"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-15, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x", quote: "on the specific category of risk associated with frontier AI, nothing will be off the table", check: "https://hansard-api.parliament.uk/debates/debate/79F71E52-043F-4319-8B3B-6425D9223660.json", asks: [unspecified]}
+- name: "Ed Davey"
+  office: "Leader of the Liberal Democrats"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-17, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-17/debates/4C0D357F-BEBA-434B-A49D-0C8BC4AA7E6D/x", quote: "We urgently need a global pause on superintelligent AI now", check: "https://hansard-api.parliament.uk/debates/debate/4C0D357F-BEBA-434B-A49D-0C8BC4AA7E6D.json", asks: [pause]}
+- name: "Victoria Collins"
+  office: "MP, Liberal Democrat technology spokesperson"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-15, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x", quote: "will Britain lead the call for a treaty to pause super-intelligent AI and host an international AI safety agency?", check: "https://hansard-api.parliament.uk/debates/debate/79F71E52-043F-4319-8B3B-6425D9223660.json", asks: [pause, treaty]}
+- name: "Martin Wrigley"
+  office: "MP, Liberal Democrat"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-09, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-09/debates/C2D88C49-EFA4-48E7-9D45-15A518C2D6B1/x", quote: "we want a global treaty to press pause on attempts at super-intelligent AI", check: "https://hansard-api.parliament.uk/debates/debate/C2D88C49-EFA4-48E7-9D45-15A518C2D6B1.json", asks: [pause, treaty]}
+- name: "Olly Glover"
+  office: "MP, Liberal Democrat"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-10-15, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-10-15/debates/1E6244F0-7E51-4BE3-A138-2A31F1D92603/x", quote: "champion an international agreement to properly regulate AI and prohibit super-intelligent AI development", check: "https://hansard-api.parliament.uk/debates/debate/1E6244F0-7E51-4BE3-A138-2A31F1D92603.json", asks: [ban, treaty]}
+- name: "Alex Sobel"
+  office: "MP, Labour"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-15, where: "Second bill, long title", url: "https://bills.parliament.uk/bills/4347", quote: "A Bill to make provision about international coordination relating to artificial superintelligence; and for connected purposes.", check: "https://bills-api.parliament.uk/api/v1/Bills/4347", asks: [treaty], note: "The Artificial Superintelligence (International Coordination) Bill."}
+    - {date: 2026-09-08, where: "First bill, introduced in the House of Commons", url: "https://hansard.parliament.uk/commons/2026-09-08/debates/09804EEA-ECA3-40E5-9E96-984DFCB2B139/x", quote: "make provision to prohibit the development, deployment and operation of artificial superintelligence systems", check: "https://hansard-api.parliament.uk/debates/debate/09804EEA-ECA3-40E5-9E96-984DFCB2B139.json", asks: [ban], note: "The government says it does not support the bill. [Bill page](https://bills.parliament.uk/bills/4288)."}
+- name: "More than 70 MPs and peers"
+  office: "Letter to the Prime Minister"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-09-11, where: "The Next Web", url: "https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill", quote: "a coalition of the willing to tackle this national and international security threat", asks: [ban, treaty], note: "The letter backs a ban on superintelligence. We could not find the letter itself."}
+- name: "Jeff Smith"
+  office: "MP, Labour"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-15, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x", quote: "If those five companies could be prevailed on either to pause or to slow their development of AI", check: "https://hansard-api.parliament.uk/debates/debate/79F71E52-043F-4319-8B3B-6425D9223660.json", asks: [pause], reading: "Asks for leading companies to be persuaded to pause or slow down, not for a law."}
+- name: "Jess Asato"
+  office: "MP, Labour"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-11-19, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x", quote: "The rules for these companies must be binding, not just morally but legally", check: "https://hansard-api.parliament.uk/debates/debate/950A02CE-0D7C-4572-ACF6-11B7E5A8D258.json", asks: [rules]}
+- name: "Rebecca Long Bailey"
+  office: "MP, Labour"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-09, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-09/debates/C2D88C49-EFA4-48E7-9D45-15A518C2D6B1/x", quote: "we must have robust domestic and international AI-specific legislation", check: "https://hansard-api.parliament.uk/debates/debate/C2D88C49-EFA4-48E7-9D45-15A518C2D6B1.json", asks: [rules]}
+- name: "Baroness Teather"
+  office: "Peer, Liberal Democrat"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-09-15, where: "Hansard, House of Lords", url: "https://hansard.parliament.uk/lords/2026-09-15/debates/D23B986C-CA62-4620-A929-F93F4756BEA5/x", quote: "to give statutory teeth to the AI Security Institute", check: "https://hansard-api.parliament.uk/debates/debate/D23B986C-CA62-4620-A929-F93F4756BEA5.json", asks: [rules]}
+- name: "John Hayes"
+  office: "MP, Conservative"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-11-19, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x", quote: "AI is probably the greatest existential threat we face as a nation and, beyond that, as humankind.", check: "https://hansard-api.parliament.uk/debates/debate/950A02CE-0D7C-4572-ACF6-11B7E5A8D258.json", asks: [unspecified]}
+- name: "Iqbal Mohamed"
+  office: "MP, Independent"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-12-15, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x", quote: "AI cyber-hacking, AI loss of control and AI super-intelligence are a greater risk to national security than a nuclear attack", check: "https://hansard-api.parliament.uk/debates/debate/79F71E52-043F-4319-8B3B-6425D9223660.json", asks: [unspecified]}
+- name: "Ursula von der Leyen"
+  office: "President of the European Commission"
+  country: "European Union"
+  entries:
+    - {date: 2026-09-16, where: "State of the Union speech", url: "https://www.eeas.europa.eu/delegations/council-europe/2026-state-union-address-president-von-der-leyen_en", quote: "And CEOs of the most advanced companies tell us that it is time to slow down on the self-recursive models. To pace the frontier.", asks: [rsi], reading: "Goes on to say \"we should be too\" and offers to support the companies' own efforts to slow down. No binding limit is proposed."}
+    - {joint: call}
+- name: "Henna Virkkunen"
+  office: "Commission Executive Vice-President for technology"
+  country: "European Union"
+  entries:
+    - {date: 2026-08-25, where: "Yle News", url: "https://yle.fi/a/74-20242706", quote: "We must ensure that AI models are safe, and that they are continuously assessed and monitored, including after they enter the market", asks: [rules]}
+- name: "European Parliament"
+  office: "Resolution passed by 405 votes to 133"
+  country: "European Union"
+  entries:
+    - {date: 2026-11-12, where: "Adopted text (PDF), paragraph 23", url: "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0378_en.pdf", quote: "Suggests that AI technologies with global security and societal implications require an international convention or treaty on AI, together with effective oversight mechanisms at global level", asks: [treaty, rules], note: "Not binding. It also warns against \"unnecessarily slowing innovation\"."}
+- name: "Sergey Lagodinsky"
+  office: "MEP, Greens"
+  country: "European Union"
+  entries:
+    - {date: 2026-10-22, where: "Tech Policy Press, on a debate in the European Parliament", url: "https://techpolicy.press/european-parliament-divided-on-how-to-govern-ai-at-home-and-abroad", quote: "We need a strategic AI restraint treaty, like we used to create for arms control", asks: [treaty, rules]}
+- name: "Axel Voss"
+  office: "MEP, European People's Party"
+  country: "European Union"
+  entries:
+    - {date: 2026-10-22, where: "Tech Policy Press, on a debate in the European Parliament", url: "https://techpolicy.press/european-parliament-divided-on-how-to-govern-ai-at-home-and-abroad", asks: [treaty, rules], note: "Reported, not quoted: international inspections modelled on nuclear ones, and required testing before release."}
+- name: "Friedrich Merz"
+  office: "Federal Chancellor"
+  country: "Germany"
+  entries:
+    - {date: 2026-12-15, where: "Press conference transcript", url: "https://www.bundesregierung.de/breg-de/aktuelles/pk-kanzler-merz-klingbeil-g20-miami-2466978", quote: "My impression is that there is by now a broad conviction that we will not manage without regulation.", original: "Mein Eindruck ist, dass es mittlerweile doch eine breite Überzeugung gibt, dass wir ohne Regulierung nicht auskommen können.", asks: [unspecified], note: "Our translation."}
+    - {joint: call}
+- name: "Karl Lauterbach"
+  office: "Chair of the Bundestag research committee, SPD"
+  country: "Germany"
+  entries:
+    - {date: 2026-09-25, where: "Bundestag record (PDF)", url: "https://dserver.bundestag.de/btp/21/21097.pdf", quote: "First, at this point in time we need a slowdown", original: "Zum Ersten brauchen wir zum jetzigen Zeitpunkt eine Verlangsamung", asks: [rsi, pause], reading: "Asks for a slowdown, for now, because AI will soon do most of its own development. That is close to a pause but not the same."}
+- name: "German Greens"
+  office: "Party conference resolution"
+  country: "Germany"
+  entries:
+    - {date: 2026-12-06, where: "taz", url: "https://taz.de/!6236539", quote: "It also demands that Germany work for a temporary global moratorium on further development of the most capable AI models, as long as safety questions are not settled.", original: "Darin wird auch gefordert, dass sich Deutschland für ein befristetes globales Moratorium für die Weiterentwicklung der leistungsfähigsten KI Modelle einsetzt, solange Sicherheitsfragen nicht geklärt sind.", asks: [pause, treaty], note: "The newspaper's description, in our translation. We could not find the final text."}
+- name: "Franziska Brantner"
+  office: "Co-leader of the Greens"
+  country: "Germany"
+  entries:
+    - {date: 2026-09-25, where: "Bundestag record (PDF)", url: "https://dserver.bundestag.de/btp/21/21097.pdf", quote: "We need, and can together create, international safety standards and an independent international AI oversight body.", original: "Wir brauchen und können gemeinsam internationale Sicherheitsstandards und eine unabhängige internationale KI-Aufsicht schaffen.", asks: [rules, treaty], note: "Our translation."}
+- name: "Konstantin von Notz"
+  office: "Deputy leader of the Green MPs"
+  country: "Germany"
+  entries:
+    - {date: 2026-09-25, where: "Bundestag record (PDF)", url: "https://dserver.bundestag.de/btp/21/21097.pdf", quote: "Whoever cannot guarantee that their systems have no massively negative effects on our society and its people must not launch them.", original: "Wer nicht garantieren kann, dass seine Systeme keine massiv", asks: [rules], note: "Our translation."}
+- name: "Thomas Jarzombek"
+  office: "Junior digital minister, CDU"
+  country: "Germany"
+  entries:
+    - {date: 2026-09-25, where: "Bundestag record (PDF)", url: "https://dserver.bundestag.de/btp/21/21097.pdf", quote: "Global standards are needed. A global, independent oversight body is needed.", original: "Es braucht globale Standards. Es braucht eine globale, unabhängige Aufsicht.", asks: [rules, treaty], note: "The same speech said the greatest risk is missing the opportunities. Our translation."}
+- name: "Emmanuel Macron"
+  office: "President"
+  country: "France"
+  entries:
+    - {date: 2026-12-15, where: "G20 press conference, quoted by CB News", url: "https://www.cbnews.fr/digital/ia-emmanuel-macron-previent-qu-il-ne-faut-pas-attendre-catastrophe-reguler", quote: "We must not wait for catastrophe to have real regulation and real cooperation", original: "Il ne faut pas attendre la catastrophe pour avoir une vraie régulation et une vraie coopération", asks: [rules], note: "Also launched the [Paris Call](https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security), in which companies voluntarily promise safety measures. Our translation."}
+    - {joint: call}
+- name: "Giorgia Meloni"
+  office: "Prime Minister"
+  country: "Italy"
+  entries:
+    - {date: 2026-12-15, where: "Avvenire, from the G20", url: "https://www.avvenire.it/mondo/meloni-tara-la-bussola-italiana-su-energia-guerra-e-intelligenza-artificiale_117245", quote: "A moratorium on AI development is not a taboo", original: "La moratoria sullo sviluppo dell'IA non è un tabù", asks: [pause], reading: "Open to a moratorium, but does not ask for one. Our translation."}
+    - {date: 2026-12-15, where: "A News, from the G20", url: "https://www.anews.com.tr/world/2026/12/16/italys-meloni-urges-g20-to-establish-shared-commitments-on-ai-risks-emphasizes-need-for-human-oversight", quote: "These systems are developing faster than our ability to set their limits", asks: [treaty, rsi], reading: "Proposed shared commitments between governments that would cover AI able to improve or copy itself without human oversight."}
+- name: "Alexander Stubb"
+  office: "President"
+  country: "Finland"
+  entries:
+    - {date: 2026-09-22, where: "UN speech, quoted by Yle", url: "https://yle.fi/a/74-20247707", quote: "We have a choice: we can compete, co-operate or slow down. For me, cooperation is the best way forward", asks: [unspecified]}
+    - {joint: call}
+- name: "Jonas Gahr Støre"
+  office: "Prime Minister"
+  country: "Norway"
+  entries:
+    - {joint: call}
+- name: "Pedro Sánchez"
+  office: "Prime Minister"
+  country: "Spain"
+  entries:
+    - {date: 2026-09-22, where: "UN speech, government transcript", url: "https://www.lamoncloa.gob.es/presidente/intervenciones/Paginas/2026/20260922-transcripcion-sanchez-onu-infancia-ia.aspx", quote: "before AI is more powerful than our ability to control it", original: "antes de que la IA sea más poderosa que nuestra capacidad para controlarla", asks: [unspecified], note: "Our translation."}
+    - {joint: call}
+- name: "Krzysztof Gawkowski"
+  office: "Deputy Prime Minister and digital minister"
+  country: "Poland"
+  entries:
+    - {date: 2026-12-16, where: "money.pl", url: "https://www.money.pl/biznes/boje-sie-zacierania-sladow-gawkowski-mowi-co-juz-potrafi-ai-7362178051512352v.html", quote: "a worldwide commitment must be made", original: "trzeba podjąć ogólnoświatowe zobowiązanie", asks: [treaty], reading: "Compares AI with human cloning, where \"everyone stopped\". Does not say what countries should commit to. Our translation."}
+    - {joint: call}
+- name: "Zoltán Tanács"
+  office: "Minister of science and technology"
+  country: "Hungary"
+  entries:
+    - {date: 2026-12-01, where: "444.hu", url: "https://444.hu/2026/12/01/tanacs-zoltan-nemzetkozi-megallapodasra-van-szukseg-a-mesterseges-intelligencia-biztonsagos-fejleszteserol", quote: "could intervene if necessary, even slow down or stop the development of models judged risky", original: "szükség esetén beavatkozhatnának, akár lelassíthatnák vagy leállíthatnák a kockázatosnak ítélt modellek fejlesztését", asks: [power, treaty, rules], note: "The site's report of a plan for a team of EU experts, in our translation."}
+- name: "70 members of parliament"
+  office: "Six identical motions, one from each party group"
+  country: "Switzerland"
+  entries:
+    - {date: 2026-11-19, where: "cash.ch", url: "https://www.cash.ch/news/bundesrat-nimmt-forderung-nach-fuhrung-bei-ki-sicherheit-an-986669", quote: "It proposes accepting six identical motions from all parliamentary groups. In total 70 council members co-signed them.", original: "Er beantragt, sechs gleichlautende Motionen aus allen Parlamentsfraktionen anzunehmen. Insgesamt 70 Ratsmitglieder haben die Vorstösse mit unterschrieben.", asks: [rules, treaty], note: "They ask for internationally agreed minimum standards on extreme risks. The government backs them. Our translation."}
+- name: "Other signatories in Europe"
+  office: "Leaders or ministers of Austria, Croatia, Cyprus, Denmark, Estonia, Finland (the prime minister), Greece, Iceland, Ireland, Latvia, Liechtenstein, Luxembourg, Moldova, Monaco, the Netherlands, Portugal, Romania and Switzerland"
+  country: "Other countries"
+  entries:
+    - {joint: call}

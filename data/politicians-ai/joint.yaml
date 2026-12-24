@@ -1,8 +1,8 @@
 # Statements signed by several people. Refer to one from an entries list as {joint: name}.
 call:
-  date: 2026-09-22
-  where: "A Call for Control of Frontier AI Models, joint statement"
-  url: https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models
+  date: 2026-09-21
+  where: "A Call for Control of Frontier AI Models, joint statement (PDF)"
+  url: https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf
   quote: Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation
   asks: [rules, treaty]
   read_asks: [treaty]

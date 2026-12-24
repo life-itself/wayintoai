@@ -92,4 +92,4 @@ These {{n_vague}} members have called for action since September 2026 without na
 - **Chip bills:** we count support for chip controls only when it is tied to AI safety. Most chip bills are about competing with China.
 - **Limits:** co-sponsoring a bill is weaker evidence than a speech. Silence does not mean opposition.
 
-The next parts will cover Europe, then the rest of the world. The plan is in [[ai-political-support-map]].
+See also [[politicians-ai-europe]] and [[politicians-ai-world]].

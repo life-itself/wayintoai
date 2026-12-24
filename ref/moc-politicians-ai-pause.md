@@ -10,22 +10,19 @@ newsletter_url: https://wayintoai.com/weekly/2026-w51
 
 # Politicians who want limits on AI
 
-**In short:** We have found no head of government who asks for a pause on frontier AI. What leaders do back is safety testing: 22 of them signed a joint call for it in September 2026. The US, China, the UK, France and Japan did not sign. Support for a pause or ban comes from individual members of parliaments, above all in the US Congress.
+**In short:** We have found no head of government who demands a pause on frontier AI. What many do back is safety testing: leaders and ministers of 37 countries have signed a joint call for it. The US, China and the UK have not. Calls for a pause or ban come from members of parliaments, above all in the US Congress and the UK.
 
-This page covers the most senior figures. The full lists, with evidence for every name, are in [[politicians-ai-us]] and [[politicians-ai-world]]. A page on Europe is next. For campaign groups, see [[moc-ai-pause-movement]].
+This page covers the most senior figures. The full lists, with evidence for every name, are in [[politicians-ai-us]], [[politicians-ai-europe]] and [[politicians-ai-world]]. For campaign groups, see [[moc-ai-pause-movement]].
 
-## The joint call of 22 leaders
+## The joint call
 
-On 22 September 2026, leaders of 20 countries and the European Commission published [A Call for Control of Frontier AI Models](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models). It asks for:
+Norway and Finland launched [A Call for Control of Frontier AI Models](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf) in September 2026. By December it had 39 signatories, including the President of the European Commission. It asks for:
 
 1. **Required testing** of frontier models before release, with independent evaluators.
 2. **Shared standards** and reports of serious incidents.
 3. **An international institution**, to be explored, that could set standards and verify them.
 
-It is not a pause, a ban or a treaty.
-
-- **Europe:** Norway, Finland, Denmark, Estonia, Germany, Iceland, Ireland, Latvia, Moldova, the Netherlands, Spain and the European Commission.
-- **Elsewhere:** Australia, Bahrain, Canada, Kazakhstan, Kenya, Singapore, South Africa, Türkiye and the United Arab Emirates.
+It is not a pause, a ban or a treaty. France, Germany, Spain, Poland, Canada, Australia, Singapore, Türkiye and South Africa are among the signatories. The US, China, the UK, Italy, Japan, India and Brazil are not.
 
 ## China
 
@@ -47,12 +44,28 @@ New laws need Congress, and probably President Trump's agreement. Democrats take
 | [Sen. Cory Booker (D)](/ref/politicians-ai-us-evidence#sen-cory-booker-d-nj) | No | Rein in AI building AI. [[cory-booker-recursive-self-improvement-reckless]] |
 | [Gov. Maura Healey (D)](/ref/politicians-ai-us-evidence#maura-healey-d-ma), Massachusetts | Pause | "I'd like to see a pause in AI" |
 
-## United Kingdom
+## Europe
 
-- **125 UK parliamentarians** had signed ControlAI's statement treating superintelligence as a national security threat by May 2026.
-- **Alex Sobel MP** (Labour) introduced the Artificial Superintelligence Security Bill in September 2026, and more than 70 MPs and peers wrote to the Prime Minister asking him to back a ban. Details in [[moc-ai-pause-movement]].
-- **Andy Burnham**, the prime minister, said in December 2026 that an international agreement would be "a voluntary endeavour to begin with". [[uk-us-china-ai-accord-dec-2026]]
-- **Kanishka Narayan MP**, AI minister, said on 11 December 2026 that the UK is trying to broker a US–China safety agreement with independent access to AI companies. This is oversight, not a pause, and Trump rejected any global regime days later. [[uk-us-china-ai-accord-dec-2026]]
+| Who | Pause or ban? | What they want |
+|---|---|---|
+| [Andy Burnham](/ref/politicians-ai-europe#andy-burnham-united-kingdom), UK Prime Minister | No | An international agreement with independent checks. At first it would be "voluntary". [[uk-us-china-ai-accord-dec-2026]] |
+| [Ursula von der Leyen](/ref/politicians-ai-europe#ursula-von-der-leyen-european-union), President of the European Commission | No | Supports AI companies' own efforts to slow down; signed the joint call |
+| [Emmanuel Macron](/ref/politicians-ai-europe#emmanuel-macron-france), President of France | No | "Real regulation and real cooperation"; signed the joint call |
+| [Friedrich Merz](/ref/politicians-ai-europe#friedrich-merz-germany), Chancellor of Germany | No | Regulation, not yet specified; signed the joint call |
+| [Giorgia Meloni](/ref/politicians-ai-europe#giorgia-meloni-italy), Prime Minister of Italy | Open to it | Says a moratorium is "not a taboo"; wants shared commitments between governments |
+| [Ed Davey](/ref/politicians-ai-europe#ed-davey-united-kingdom), leader of the UK Liberal Democrats | Pause | "We urgently need a global pause on superintelligent AI now" |
+| [German Greens](/ref/politicians-ai-europe#german-greens-germany) | Pause | A temporary worldwide halt on the most capable models |
+
+In the UK, Labour MP [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-kingdom) has a bill to ban superintelligence, and more than 70 MPs and peers wrote in support.
+
+## Other countries
+
+| Who | Pause or ban? | What they want |
+|---|---|---|
+| [Mark Carney](/ref/politicians-ai-world#mark-carney-canada), Prime Minister of Canada | No | Says the risks must be managed; signed the joint call |
+| [Anthony Albanese](/ref/politicians-ai-world#anthony-albanese-australia), Prime Minister of Australia | No | Required safety protections for frontier AI companies, not yet law |
+| [Lawrence Wong](/ref/politicians-ai-world#lawrence-wong-singapore), Prime Minister of Singapore | No | Guardrails, but also faster adoption; signed the joint call |
+| [Javier Milei](/ref/politicians-ai-world#javier-milei-argentina), President of Argentina | Opposes | "We are not going to regulate artificial intelligence pre-emptively" |
 
 ## Business leaders asking government to act
 
@@ -64,6 +77,7 @@ Not politicians, but asking politicians for the power to stop releases:
 ## Related
 
 - [[politicians-ai-us]]: every US politician we have found, by what they ask for
+- [[politicians-ai-europe]]: the EU, the UK and other European countries
 - [[politicians-ai-world]]: Asia, Canada, Australia, Africa and the Gulf
 - [[ai-risk-us-midterms]]: how AI risk entered the 2026 elections
 - [[moc-ai-pause-movement]]: the groups campaigning for a pause or ban

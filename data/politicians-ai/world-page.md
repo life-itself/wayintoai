@@ -10,11 +10,11 @@ tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintel
 
 **In short:** We found no national leader outside the US and Europe who asks for a pause on frontier AI. Several want required safety tests and a shared international body. The strongest calls come from members of parliament in Canada, for a ban on superintelligence, and Australia, for a ban on unsafe AI building AI.
 
-This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]].
+This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]] and [[politicians-ai-europe]].
 
 ## What stands out
 
-- **Nine leaders and foreign ministers** from these regions signed a [joint call](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models) in September 2026. It asks for required testing before release, and for countries to "explore" an international institution. Norway and Finland head the list of 22 signatories.
+- **Fourteen leaders and foreign ministers** from these regions have signed a [joint call](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf) launched by Norway and Finland in September 2026. It asks for required testing before release, and for countries to "explore" an international institution. China, India, Japan, South Korea and Brazil are not among its 39 signatories.
 - **China:** Xi Jinping says AI, including superintelligence, must stay under human control. No Chinese statement we found names a limit. Trump said after a December dinner that the two had [discussed AI safeguards](https://www.koreajoongangdaily.com/world/trump-tells-reuters-he-and-xi-discussed-ai-safeguards-chip-cooperation/13027290).
 - **Singapore** has the clearest treaty proposal in South-East Asia: a UN convention on AI safeguards. It also says halting AI is unrealistic.
 - **Australia** plans required safety protections for every frontier AI company that operates there. They are not law yet. A separate [kill switch bill](https://digitalpolicyalert.org/event/43473-ai-kill-switch-and-data-centre-control-bill-2026-including-ai-authority-governance-was-introduced-to-house-of-representatives) is before its parliament.

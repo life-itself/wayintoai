@@ -25,7 +25,7 @@ def fetch(url):
             return None, r.stdout or r.stderr[:80]
         raw = pathlib.Path(f.name).read_bytes()
         if raw[:4] == b"%PDF":
-            return subprocess.run(["pdftotext", f.name, "-"], capture_output=True, text=True).stdout, "pdf"
+            return "\n".join(subprocess.run(["pdftotext", *mode, f.name, "-"], capture_output=True, text=True).stdout for mode in ([], ["-layout"])), "pdf"
     t = raw.decode("utf-8", "ignore")
     if x:
         t = json.loads(t)["html"]
@@ -37,12 +37,13 @@ def main():
     joint = yaml.safe_load((HERE / "joint.yaml").read_text())
     rows = [(p["name"], e) for f in files if f.exists() for p in yaml.safe_load(f.read_text()) for e in p.get("entries", []) if "joint" not in e]
     rows += [("Joint statement", e) for e in joint.values()]
-    urls = sorted({e["url"] for _, e in rows})
+    src = lambda e: e.get("check", e["url"])
+    urls = sorted({src(e) for _, e in rows})
     with ThreadPoolExecutor(8) as ex:
         pages = dict(zip(urls, ex.map(fetch, urls)))
     bad = 0
     for name, e in rows:
-        text, status = pages[e["url"]]
+        text, status = pages[src(e)]
         if text is None:
             res = "FETCH " + status
         elif not e.get("quote"):
