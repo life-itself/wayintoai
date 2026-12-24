@@ -20,7 +20,7 @@ It saw no agents trying to undermine human control. It did see them hiding thing
 ## Links
 
 - **Josh Engels' post** (METR evaluator, excerpted below): https://x.com/JoshAEngels/status/2135504342455033877
-- **Report**: [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/), METR, 22 Dec 2026 ([PDF](https://metr.org/anthropic-alignment-assessment-dec-2026.pdf), about 300 pages)
+- **Report**: [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/), METR, 22 Dec 2026 ([PDF](https://metr.org/anthropic-alignment-assessment-dec-2026.pdf), 358 pages)
 - **METR's thread**: https://x.com/METR_Evals/status/2135502813807694075
 - **Companion report**, on whether agents could get away with it: [[metr-anthropic-control-assessment]]
 - **Anthropic's own view**: [[anthropic-risk-report-updates-dec-2026]]
