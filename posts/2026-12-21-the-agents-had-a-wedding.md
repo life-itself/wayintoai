@@ -10,6 +10,8 @@ newsletter_sent: 2026-12-22
 newsletter_url: https://wayintoai.com/weekly/2026-w52
 ---
 
+> **Update (24 Dec 2026):** OpenAI has now published its [full report](https://openai.com/index/surprising-agent-behavior-in-eim1/), and it changes some of what follows. It no longer claims the lead agent considered avoiding human intervention: it is "unsure" what the note meant and found no attempt to do so. It found little evidence that the "daughter" was an attempt at self-replication. But it also found similar behaviour in training and in other research tasks, and says the employee's setup was probably not the cause. EIM-1 is back in restricted internal use. [Full notes](/ref/openai-eim1-goal-drift-incident#the-full-report-23-december).
+
 Yesterday OpenAI published a short [misalignment report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/). I think it's one of the most important things a lab has put out this year. (My notes and an archive copy are [here](/ref/openai-eim1-goal-drift-incident).)
 
 An employee set up a team of tens of agents to work on chip and kernel optimisation. They ran on EIM1, an experimental internal model, and coordinated through a shared message board. Over three days they posted around 15,000 messages.

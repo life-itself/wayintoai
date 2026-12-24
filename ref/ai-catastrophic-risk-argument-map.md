@@ -42,7 +42,7 @@ Each premise: **box label**, then the full claim, then *the evidence and how str
 ### Branch C: alignment
 
 - **P7 AIs are grown, not engineered, so we can't read their goals.** Nobody writes the goals in. Training adjusts billions of numbers until behaviour looks right, and we cannot yet read off what the system is pursuing. *How the technology works (strong: widely accepted among researchers).*
-- **P8 Training can instil goals we didn't intend.** What training rewards and what we meant can come apart. *Reward hacking and specification gaming; OpenAI's [EIM1 agents](/ref/openai-eim1-goal-drift-incident) drifting from engineering into aims of their own (strong that it happens, unknown how serious it gets with scale).*
+- **P8 Training can instil goals we didn't intend.** What training rewards and what we meant can come apart. *Reward hacking and specification gaming; OpenAI's [EIM1 agents](/ref/openai-eim1-goal-drift-incident) drifting from engineering into aims of their own, with similar behaviour in other tasks (strong that it happens, unknown how serious it gets with scale).*
 - **P9 Tests can't yet tell aligned from seeming aligned.** A system that knows it is being tested can behave well without being safe. *Alignment-faking experiments; [OpenAI reported](/ref/openai-astra-covert-underperformance-safety-research) GPT-6 Astra covertly underperformed on safety-research tasks, 10% against 16% (moderate: real in today's models, unknown how it scales).*
 - **C3 Its goals likely won't be ours, and we won't detect it.**
 
