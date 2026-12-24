@@ -151,6 +151,7 @@ In November METR found that [[metr-anthropic-ai-rd-acceleration|AI is roughly do
 
 ## Related
 
+- [[moc-metr]]: all of METR's 2026 reports
 - [[metr-anthropic-alignment-assessment]]: the companion report, on whether the agents are aligned
 - [[openai-eim1-goal-drift-incident]]: agents with goals of their own, at OpenAI
 - [[metr-anthropic-ai-rd-acceleration]]: METR's November report from inside Anthropic
