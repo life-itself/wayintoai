@@ -1,9 +1,10 @@
 """Build the US politics pages from the YAML files in this folder.
 
 Usage: python3 data/politicians-ai/build.py
-Writes ref/politicians-ai-us-evidence.md, fills the {{placeholders}} in
-us-page.md to make ref/politicians-ai-us.md, and draws the chart in assets/.
-Edit the YAML or us-page.md, never the generated files. To check quotes against
+For the US: writes ref/politicians-ai-us-evidence.md, fills the {{placeholders}}
+in us-page.md to make ref/politicians-ai-us.md, and draws the chart in assets/.
+For Europe and the rest of the world: makes one page each, with the evidence
+below the table. Edit the YAML or the *-page.md templates, never the output. To check quotes against
 their sources first, run check.py.
 """
 import collections, pathlib, re, datetime
@@ -27,7 +28,9 @@ load = lambda f: yaml.safe_load((HERE / f).read_text()) if (HERE / f).exists() e
 TITLE = {"senate": "Sen.", "house": "Rep."}
 
 def day(d):
-    return f"{d.day} {d.strftime('%b %Y')}" if isinstance(d, datetime.date) else str(d)
+    if isinstance(d, datetime.date):
+        return f"{d.day} {d.strftime('%b %Y')}"
+    return datetime.date.fromisoformat(f"{d}-01").strftime("%b %Y")
 
 def slug(s):
     return re.sub(r" ", "-", re.sub(r"[^\w\- ]", "", s.lower()))
@@ -71,10 +74,10 @@ def grid(people):
         out.append(f"| [{name}](/ref/politicians-ai-us-evidence#{slug(heading(p))}) | " + " | ".join(cells) + " |")
     return "\n".join(out)
 
-def evidence(p):
+def evidence(p, region=False):
     got = [n + (" (our reading)" if p["got"][a] == "reading" else "") for a, (_, n) in ASKS.items() if a in p["got"]]
     got += [v for k, v in OTHER.items() if k in p["got"]]
-    out = [f"### {heading(p)}", ""]
+    out = [f"### {p['name']} ({p['country']})" if region else f"### {heading(p)}", ""]
     if p.get("office"):
         out += [f"{p['office']}.", ""]
     out += [f"**{'; '.join(got)}**", ""]
@@ -87,6 +90,29 @@ def evidence(p):
         when = datetime.date.fromisoformat(str(when))
         out.append(f"- {day(when)}, {role} the [{b['title']}]({b['url']}) ({b['id']})")
     return "\n".join(out) + "\n"
+
+def region(key, slugname):
+    """Build ref/<slugname>.md from <key>.yaml and <key>-page.md."""
+    if not (HERE / f"{key}-page.md").exists():
+        return
+    joint, people = load("joint.yaml"), load(f"{key}.yaml")
+    for p in people:
+        p.update(bills=[], group=p.get("group", "region"), entries=[joint[e["joint"]] if "joint" in e else e for e in p["entries"]])
+        p["got"] = collect(p, [])
+    head = lambda p: f"{p['name']} ({p['country']})"
+    used = [a for a in ASKS if any(a in p["got"] for p in people)]
+    rows = ["| Who | " + " | ".join(ASKS[a][0] for a in used) + " |", "|---|" + ":-:|" * len(used)]
+    for p in sorted((p for p in people if set(p["got"]) & set(ASKS)), key=lambda p: (order(p)[:2], p["country"], p["name"])):
+        cells = [{"stated": "●", "reading": "○"}.get(p["got"].get(a), "") for a in used]
+        rows.append(f"| [{p['name']}](#{slug(head(p))}), {p['country']} | " + " | ".join(cells) + " |")
+    lst = lambda k: ", ".join(f"[{p['name']}](#{slug(head(p))}) ({p['country']})" for p in people if k in p["got"])
+    body = []
+    for c in sorted({p["country"] for p in people}):
+        body += [f"### {c}", ""] + [evidence(p, region=True).replace("### ", "#### ", 1) for p in people if p["country"] == c]
+    ctx = {"grid": "\n".join(rows), "opposes": lst("opposes"), "vague": lst("unspecified"), "evidence": "\n".join(body)}
+    text = (HERE / f"{key}-page.md").read_text()
+    (ROOT / f"ref/{slugname}.md").write_text(re.sub(r"\{\{(\w+)\}\}", lambda m: ctx[m.group(1)], text))
+    print(key, len(people), collections.Counter(a for p in people for a in p["got"]))
 
 def chart(counts):
     logo = re.search(r'<g id="wayintoai".*?</g>', (ROOT / "docs/numbers-and-charts.md").read_text(), re.S).group(0)
@@ -149,3 +175,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    region("europe", "politicians-ai-europe")
+    region("world", "politicians-ai-world")

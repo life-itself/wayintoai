@@ -14,7 +14,7 @@ def norm(s):
     s = html.unescape(s)
     s = re.sub(r"[‘’‛]", "'", s); s = re.sub(r"[“”]", '"', s)
     s = re.sub(r"[–—−]", "-", s)
-    return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    return re.sub(r"[\W_]+", " ", s.lower()).strip()
 
 def fetch(url):
     x = re.match(r"https://(x|twitter)\.com/", url)
@@ -33,8 +33,10 @@ def fetch(url):
     return re.sub(r"<[^>]+>", " ", t), "ok"
 
 def main():
-    files = [pathlib.Path(a) for a in sys.argv[1:]] or [HERE / "us-states.yaml", HERE / "us-congress.yaml"]
-    rows = [(p["name"], e) for f in files if f.exists() for p in yaml.safe_load(f.read_text()) for e in p.get("entries", [])]
+    files = [pathlib.Path(a) for a in sys.argv[1:]] or [HERE / f for f in ("us-states.yaml", "us-congress.yaml", "europe.yaml", "world.yaml")]
+    joint = yaml.safe_load((HERE / "joint.yaml").read_text())
+    rows = [(p["name"], e) for f in files if f.exists() for p in yaml.safe_load(f.read_text()) for e in p.get("entries", []) if "joint" not in e]
+    rows += [("Joint statement", e) for e in joint.values()]
     urls = sorted({e["url"] for _, e in rows})
     with ThreadPoolExecutor(8) as ex:
         pages = dict(zip(urls, ex.map(fetch, urls)))
@@ -47,7 +49,7 @@ def main():
             res = "NO QUOTE"
         else:
             page = norm(text)
-            parts = [norm(q) for q in re.split(r"\[[^\]]*\]|…|\.\.\.", e["quote"])]
+            parts = [norm(q) for q in re.split(r"\[[^\]]*\]|…|\.\.\.", e.get("original", e["quote"]))]
             res = "OK" if all(q in page for q in parts if q) else "MISSING"
         if res != "OK":
             bad += 1

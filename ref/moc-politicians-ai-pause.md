@@ -10,9 +10,26 @@ newsletter_url: https://wayintoai.com/weekly/2026-w51
 
 # Politicians who want limits on AI
 
-**In short:** Few national leaders back a pause on frontier AI. The strongest support is in the US Congress, where 18 members of the incoming Congress want a pause and 14 a ban on superintelligence. Many more politicians want safety rules, or a power to stop a dangerous model. President Trump rejects both, but has floated shared "guardrails" with China.
+**In short:** We have found no head of government who asks for a pause on frontier AI. What leaders do back is safety testing: 22 of them signed a joint call for it in September 2026. The US, China, the UK, France and Japan did not sign. Support for a pause or ban comes from individual members of parliaments, above all in the US Congress.
 
-This page covers the most senior figures. For the full US list, with evidence for every name, see [[politicians-ai-us]]. Pages on Europe and the rest of the world are next. For campaign groups, see [[moc-ai-pause-movement]].
+This page covers the most senior figures. The full lists, with evidence for every name, are in [[politicians-ai-us]] and [[politicians-ai-world]]. A page on Europe is next. For campaign groups, see [[moc-ai-pause-movement]].
+
+## The joint call of 22 leaders
+
+On 22 September 2026, leaders of 20 countries and the European Commission published [A Call for Control of Frontier AI Models](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models). It asks for:
+
+1. **Required testing** of frontier models before release, with independent evaluators.
+2. **Shared standards** and reports of serious incidents.
+3. **An international institution**, to be explored, that could set standards and verify them.
+
+It is not a pause, a ban or a treaty.
+
+- **Europe:** Norway, Finland, Denmark, Estonia, Germany, Iceland, Ireland, Latvia, Moldova, the Netherlands, Spain and the European Commission.
+- **Elsewhere:** Australia, Bahrain, Canada, Kazakhstan, Kenya, Singapore, South Africa, Türkiye and the United Arab Emirates.
+
+## China
+
+Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. No Chinese statement we found names a specific limit. See [[politicians-ai-world]].
 
 ## United States
 
@@ -47,6 +64,7 @@ Not politicians, but asking politicians for the power to stop releases:
 ## Related
 
 - [[politicians-ai-us]]: every US politician we have found, by what they ask for
+- [[politicians-ai-world]]: Asia, Canada, Australia, Africa and the Gulf
 - [[ai-risk-us-midterms]]: how AI risk entered the 2026 elections
 - [[moc-ai-pause-movement]]: the groups campaigning for a pause or ban
 - [[moc-ai-change-of-heart]]: people newly worried since August 2026

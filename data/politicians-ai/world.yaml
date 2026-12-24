@@ -1,0 +1,53 @@
+# Politicians outside the US and Europe. Same fields as us-congress.yaml, plus:
+# country; original: the untranslated words, which check.py looks for; and
+# {joint: call}, which stands for the entry of that name in joint.yaml.
+- {name: Xi Jinping, office: President, country: China, entries: [
+    {date: 2026-12-15, where: "G20 speech, Xinhua text", url: "https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html", quote: "Whether artificial intelligence or superintelligence, it should uphold a people-centred, good-oriented approach, and we must ensure it always remains a controllable and trustworthy tool of humanity", original: "不管是人工智能还是超级智能，都应该秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具", asks: [unspecified], note: "Our translation."},
+    {date: 2026-11-19, where: "Foreign ministry account of a meeting with Trump", url: "https://www.mfa.gov.cn/eng/wjb/zzjg_663340/bmdyzs_664814/xwlb_664816/202611/t20261119_12063139.html", quote: "China and the United States should strengthen communication and coordination, prevent the security risks of AI, and ensure that AI is always under human control.", asks: [unspecified], note: "The ministry's summary, not direct speech."}]}
+- {name: Lawrence Wong, office: Prime Minister, country: Singapore, entries: [
+    {date: 2026-12-15, where: "G20 closing session, unofficial transcript", url: "https://singjupost.com/transcript-g20-leaders-deliver-closing-remarks-at-the-summit-in-doral-dec-15-2026/", quote: "We do need guardrails, but I think we should be just as concerned that we are not moving fast enough to create value for our people.", asks: [unspecified]},
+    {joint: call}]}
+- {name: Vivian Balakrishnan, office: Foreign Minister, country: Singapore, entries: [
+    {date: 2026-09-26, where: "UN speech, quoted by Malay Mail", url: "https://www.malaymail.com/news/singapore/2026/09/27/singapore-urges-swift-global-ai-rules-and-safeguards-under-un-framework/236787", quote: "We must explore all options, including the idea of a UN Framework Convention on AI Safeguards.", asks: [treaty, rules], note: "The same speech called halting AI unrealistic."}]}
+- {name: Josephine Teo, office: Minister for Digital Development, country: Singapore, entries: [
+    {date: 2026-10-06, where: "Written reply to parliament, quoted by People Matters", url: "https://sea.peoplemattersglobal.com/amp/news/ai-and-emerging-tech/singapore-government-reports-no-rogue-ai-attacks-urges-stronger-safeguards-52592", quote: "work internationally on measures to address severe risks as the evidence develops", asks: [unspecified]}]}
+- {name: Takaichi Sanae, office: Prime Minister, country: Japan, entries: [
+    {date: 2026-11-09, where: "ASCII report of a Paris meeting on AI", url: "https://weekly.ascii.jp/elem/000/004/450/4450281/", quote: "\"Loss of control\" is a security issue", original: "「制御の喪失」が安全保障上の課題になる", asks: [unspecified], note: "The reporter's summary, in our translation."}]}
+- {name: Bae Kyung-hoon, office: Deputy Prime Minister and Science Minister, country: South Korea, entries: [
+    {date: 2026-09-16, where: "Social media post, quoted by Money Today", url: "https://www.mt.co.kr/tech/2026/09/16/2026091614251387010", quote: "We cannot afford to slow the pace of AI now", original: "우리는 지금 AI의 속도를 늦출 여유가 없다", asks: [opposes], note: "Rejects a slowdown, but says safety work should grow alongside. Our translation."}]}
+- {name: Mark Carney, office: Prime Minister, country: Canada, entries: [
+    {date: 2026-12-10, where: "News conference, BNN Bloomberg", url: "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/", quote: "AI can lead to risks, whether through creation of biohazards, other manifestations of those risks, you have to take them seriously.", asks: [unspecified]},
+    {joint: call}]}
+- {name: Evan Solomon, office: AI Minister, country: Canada, entries: [
+    {date: 2026-09-22, where: "CTV News", url: "https://www.ctvnews.ca/sci-tech/article/minister-says-hes-working-with-g7-to-set-up-ai-safety-organization/", quote: "technology stability board", asks: [rules], note: "A body under discussion with G7 partners, which would test models before release."}]}
+- {name: Luc Thériault, office: "MP, Bloc Québécois ethics critic", country: Canada, entries: [
+    {date: 2026-11, where: "Bloc opinion in an ethics committee report (PDF)", url: "https://www.ourcommons.ca/Content/Committee/451/ETHI/Reports/RP14335403/ethirp07/ethirp07-e.pdf", quote: "Given that it cannot be controlled, its development should be banned worldwide.", asks: [ban, treaty], note: "\"It\" is superintelligence. The full cross-party committee said only that it is \"urgent to set limits\"."}]}
+- {name: 22 MPs and senators, office: Joint campaign statement, country: Canada, entries: [
+    {date: 2026-05-28, where: "Supporters listed by the campaign group ControlAI", url: "https://controlai.com/canada-statement/en", quote: "Canada should negotiate an international \"trust but verify\" regime to prohibit the development of superintelligent AI.", asks: [ban, treaty], note: "11 MPs and 11 senators, from several parties; one MP signed for the whole Bloc Québécois. The list also has four former MPs. The date is the campaign's launch, and some signed later."}]}
+- {name: Anthony Albanese, office: Prime Minister, country: Australia, entries: [
+    {date: 2026-11-10, where: "Prime Minister's media release", url: "https://pm.gov.au/media/new-australian-ai-safety-and-security-protections", quote: "strong mandatory safety and security protections will be legislated through the AI Standards and apply to all frontier AI companies that wish to operate in Australia", asks: [rules], note: "Announced, not yet law."},
+    {joint: call}]}
+- {name: David Shoebridge, office: Senator and Greens leader, country: Australia, entries: [
+    {date: 2026-09-14, where: "The Nightly", url: "https://thenightly.com.au/politics/labor-downplays-ai-extinction-fears-as-tech-bosses-warn-superintelligence-race-could-put-humanity-at-risk-c-22866694", quote: "We should be reaching out for a global treaty to put some constraints on AI", asks: [treaty, rules]},
+    {joint: ausletter}]}
+- {name: Kate Chaney, office: Independent MP, country: Australia, entries: [
+    {date: 2026-12-14, where: "Press release for the open letter", url: "https://menafn.com/1112107960/PM-Urged-To-Rein-In-The-AI-Race-At-The-G20", quote: "As soon as AI can build new and improved AI models without human involvement, we will have completely lost control.", asks: [rsi]},
+    {joint: ausletter}]}
+- {name: Six more independent MPs and senators, office: "David Pocock, Allegra Spender, Zali Steggall, Andrew Wilkie, Monique Ryan and Nicolette Boele", country: Australia, entries: [
+    {joint: ausletter}]}
+- {name: Javier Milei, office: President, country: Argentina, entries: [
+    {date: 2026-12-15, where: "G20 speech, quoted by La Capital", url: "https://www.lacapitalmdp.com/milei-en-el-g20-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva/", quote: "We are not going to regulate artificial intelligence pre-emptively", original: "no vamos a regular la inteligencia artificial de manera preventiva", asks: [opposes], note: "Our translation."}]}
+- {name: Recep Tayyip Erdoğan, office: President, country: Türkiye, entries: [
+    {date: 2026-09-22, where: "UN General Assembly, transcript of interpretation", url: "https://www.rev.com/transcripts/2026-united-nations-general-assembly-day-one", quote: "It is long overdue now to establish a common international legal framework for AI.", asks: [treaty], note: "About AI in general, not loss of control."}]}
+- {name: Hakan Fidan, office: Foreign Minister, country: Türkiye, entries: [{joint: call}]}
+- {name: Kassym-Jomart Tokayev, office: President, country: Kazakhstan, entries: [{joint: call}]}
+- {name: William Ruto, office: President, country: Kenya, entries: [{joint: call}]}
+- {name: Cyril Ramaphosa, office: President, country: South Africa, entries: [{joint: call}]}
+- {name: Bola Tinubu, office: President, country: Nigeria, entries: [
+    {date: 2026-09-24, where: "UN speech, read by the Vice-President", url: "https://von.gov.ng/full-text-president-tinubus-address-to-81st-unga/", quote: "We refuse to surrender our technological future to paranoia.", asks: [opposes], reading: "Resists alarm about AI, but names no limit to reject."}]}
+- {name: Ishaq Dar, office: Deputy Prime Minister and Foreign Minister, country: Pakistan, entries: [
+    {date: 2026-09-23, where: "Tech Policy Press", url: "https://techpolicy.press/what-nonwestern-governments-said-about-ai-at-the-un", quote: "Pacing must not become a new form of gatekeeping", asks: [unspecified], note: "Takes calls to slow AI seriously, but fears they could shut poorer countries out."}]}
+- {name: Abdullah bin Zayed Al Nahyan, office: Deputy Prime Minister and Foreign Minister, country: United Arab Emirates, entries: [{joint: call}]}
+- {name: Abdullatif bin Rashid Al Zayani, office: Foreign Minister, country: Bahrain, entries: [{joint: call}]}
+- {name: António Guterres, office: Secretary-General, country: United Nations, entries: [
+    {date: 2026-09-22, where: "UN General Assembly, transcript", url: "https://www.rev.com/transcripts/2026-united-nations-general-assembly-day-one", quote: "advance the conditions for the responsible pacing of AI and the additional safeguards needed to address risks. Second, to work towards a multilateral AI risk management framework supported by credible and independent oversight", asks: [treaty, rules], reading: "A \"multilateral framework\" could be a treaty or something looser. \"Responsible pacing\" stops short of a pause."}]}

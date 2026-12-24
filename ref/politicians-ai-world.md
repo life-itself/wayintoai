@@ -1,0 +1,325 @@
+---
+title: "Politicians on AI limits: the rest of the world"
+description: "Which leaders in Asia, the Americas outside the US, Africa and the Gulf support limits on frontier AI, with a source for each."
+created: 2026-12-24
+date: 2026-12-24
+tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintelligence, international-agreement]
+---
+
+# Politicians on AI limits: the rest of the world
+
+**In short:** We found no national leader outside the US and Europe who asks for a pause on frontier AI. Several want required safety tests and a shared international body. The strongest calls come from members of parliament in Canada, for a ban on superintelligence, and Australia, for a ban on unsafe AI building AI.
+
+This is part of [[moc-politicians-ai-pause]]. See also [[politicians-ai-us]].
+
+## What stands out
+
+- **Nine leaders and foreign ministers** from these regions signed a [joint call](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models) in September 2026. It asks for required testing before release, and for countries to "explore" an international institution. Norway and Finland head the list of 22 signatories.
+- **China:** Xi Jinping says AI, including superintelligence, must stay under human control. No Chinese statement we found names a limit. Trump said after a December dinner that the two had [discussed AI safeguards](https://www.koreajoongangdaily.com/world/trump-tells-reuters-he-and-xi-discussed-ai-safeguards-chip-cooperation/13027290).
+- **Singapore** has the clearest treaty proposal in South-East Asia: a UN convention on AI safeguards. It also says halting AI is unrealistic.
+- **Australia** plans required safety protections for every frontier AI company that operates there. They are not law yet. A separate [kill switch bill](https://digitalpolicyalert.org/event/43473-ai-kill-switch-and-data-centre-control-bill-2026-including-ai-authority-governance-was-introduced-to-house-of-representatives) is before its parliament.
+- **Canada:** 22 sitting MPs and senators back a campaign for an international ban on superintelligence.
+
+## Who supports what
+
+● said it or signed it. ○ our reading of a vaguer statement. Names link to the evidence below.
+
+| Who | Ban | AI building AI | Safety rules | Deal between countries |
+|---|:-:|:-:|:-:|:-:|
+| [22 MPs and senators](#22-mps-and-senators-canada), Canada | ● |  |  | ● |
+| [Luc Thériault](#luc-thériault-canada), Canada | ● |  |  | ● |
+| [David Shoebridge](#david-shoebridge-australia), Australia |  | ● | ● | ● |
+| [Kate Chaney](#kate-chaney-australia), Australia |  | ● | ● | ● |
+| [Six more independent MPs and senators](#six-more-independent-mps-and-senators-australia), Australia |  | ● | ● | ● |
+| [Anthony Albanese](#anthony-albanese-australia), Australia |  |  | ● | ○ |
+| [Abdullatif bin Rashid Al Zayani](#abdullatif-bin-rashid-al-zayani-bahrain), Bahrain |  |  | ● | ○ |
+| [Mark Carney](#mark-carney-canada), Canada |  |  | ● | ○ |
+| [Kassym-Jomart Tokayev](#kassym-jomart-tokayev-kazakhstan), Kazakhstan |  |  | ● | ○ |
+| [William Ruto](#william-ruto-kenya), Kenya |  |  | ● | ○ |
+| [Lawrence Wong](#lawrence-wong-singapore), Singapore |  |  | ● | ○ |
+| [Vivian Balakrishnan](#vivian-balakrishnan-singapore), Singapore |  |  | ● | ● |
+| [Cyril Ramaphosa](#cyril-ramaphosa-south-africa), South Africa |  |  | ● | ○ |
+| [Hakan Fidan](#hakan-fidan-türkiye), Türkiye |  |  | ● | ○ |
+| [Abdullah bin Zayed Al Nahyan](#abdullah-bin-zayed-al-nahyan-united-arab-emirates), United Arab Emirates |  |  | ● | ○ |
+| [António Guterres](#antónio-guterres-united-nations), United Nations |  |  | ○ | ○ |
+| [Evan Solomon](#evan-solomon-canada), Canada |  |  | ● |  |
+| [Recep Tayyip Erdoğan](#recep-tayyip-erdoğan-türkiye), Türkiye |  |  |  | ● |
+
+**Concerned, but no specific limit:** [Xi Jinping](#xi-jinping-china) (China), [Josephine Teo](#josephine-teo-singapore) (Singapore), [Takaichi Sanae](#takaichi-sanae-japan) (Japan), [Ishaq Dar](#ishaq-dar-pakistan) (Pakistan).
+
+**Against slowing or limiting AI:** [Bae Kyung-hoon](#bae-kyung-hoon-south-korea) (South Korea), [Javier Milei](#javier-milei-argentina) (Argentina), [Bola Tinubu](#bola-tinubu-nigeria) (Nigeria).
+
+## The evidence
+
+### Argentina
+
+#### Javier Milei (Argentina)
+
+President.
+
+**Opposes or resists limits**
+
+- 15 Dec 2026, [G20 speech, quoted by La Capital](https://www.lacapitalmdp.com/milei-en-el-g20-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva/): "We are not going to regulate artificial intelligence pre-emptively"
+  - Our translation.
+
+### Australia
+
+#### Anthony Albanese (Australia)
+
+Prime Minister.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 10 Nov 2026, [Prime Minister's media release](https://pm.gov.au/media/new-australian-ai-safety-and-security-protections): "strong mandatory safety and security protections will be legislated through the AI Standards and apply to all frontier AI companies that wish to operate in Australia"
+  - Announced, not yet law.
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+#### David Shoebridge (Australia)
+
+Senator and Greens leader.
+
+**Limit AI building AI; Safety rules; Deal between countries**
+
+- 14 Dec 2026, [Open letter to the Prime Minister](https://www.australiansforaisafety.com.au/letters/end-race-humans-control): "prohibiting unsafe recursive self-improvement in Australia, supported by oversight and regulation of any frontier training"
+  - The letter also asks for international rules through the G20.
+- 14 Sep 2026, [The Nightly](https://thenightly.com.au/politics/labor-downplays-ai-extinction-fears-as-tech-bosses-warn-superintelligence-race-could-put-humanity-at-risk-c-22866694): "We should be reaching out for a global treaty to put some constraints on AI"
+
+#### Kate Chaney (Australia)
+
+Independent MP.
+
+**Limit AI building AI; Safety rules; Deal between countries**
+
+- 14 Dec 2026, [Press release for the open letter](https://menafn.com/1112107960/PM-Urged-To-Rein-In-The-AI-Race-At-The-G20): "As soon as AI can build new and improved AI models without human involvement, we will have completely lost control."
+- 14 Dec 2026, [Open letter to the Prime Minister](https://www.australiansforaisafety.com.au/letters/end-race-humans-control): "prohibiting unsafe recursive self-improvement in Australia, supported by oversight and regulation of any frontier training"
+  - The letter also asks for international rules through the G20.
+
+#### Six more independent MPs and senators (Australia)
+
+David Pocock, Allegra Spender, Zali Steggall, Andrew Wilkie, Monique Ryan and Nicolette Boele.
+
+**Limit AI building AI; Safety rules; Deal between countries**
+
+- 14 Dec 2026, [Open letter to the Prime Minister](https://www.australiansforaisafety.com.au/letters/end-race-humans-control): "prohibiting unsafe recursive self-improvement in Australia, supported by oversight and regulation of any frontier training"
+  - The letter also asks for international rules through the G20.
+
+### Bahrain
+
+#### Abdullatif bin Rashid Al Zayani (Bahrain)
+
+Foreign Minister.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+### Canada
+
+#### Mark Carney (Canada)
+
+Prime Minister.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 10 Dec 2026, [News conference, BNN Bloomberg](https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/): "AI can lead to risks, whether through creation of biohazards, other manifestations of those risks, you have to take them seriously."
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+#### Evan Solomon (Canada)
+
+AI Minister.
+
+**Safety rules**
+
+- 22 Sep 2026, [CTV News](https://www.ctvnews.ca/sci-tech/article/minister-says-hes-working-with-g7-to-set-up-ai-safety-organization/): "technology stability board"
+  - A body under discussion with G7 partners, which would test models before release.
+
+#### Luc Thériault (Canada)
+
+MP, Bloc Québécois ethics critic.
+
+**Ban superintelligence; Deal between countries**
+
+- Nov 2026, [Bloc opinion in an ethics committee report (PDF)](https://www.ourcommons.ca/Content/Committee/451/ETHI/Reports/RP14335403/ethirp07/ethirp07-e.pdf): "Given that it cannot be controlled, its development should be banned worldwide."
+  - "It" is superintelligence. The full cross-party committee said only that it is "urgent to set limits".
+
+#### 22 MPs and senators (Canada)
+
+Joint campaign statement.
+
+**Ban superintelligence; Deal between countries**
+
+- 28 May 2026, [Supporters listed by the campaign group ControlAI](https://controlai.com/canada-statement/en): "Canada should negotiate an international "trust but verify" regime to prohibit the development of superintelligent AI."
+  - 11 MPs and 11 senators, from several parties; one MP signed for the whole Bloc Québécois. The list also has four former MPs. The date is the campaign's launch, and some signed later.
+
+### China
+
+#### Xi Jinping (China)
+
+President.
+
+**Wants action, measure not named**
+
+- 15 Dec 2026, [G20 speech, Xinhua text](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html): "Whether artificial intelligence or superintelligence, it should uphold a people-centred, good-oriented approach, and we must ensure it always remains a controllable and trustworthy tool of humanity"
+  - Our translation.
+- 19 Nov 2026, [Foreign ministry account of a meeting with Trump](https://www.mfa.gov.cn/eng/wjb/zzjg_663340/bmdyzs_664814/xwlb_664816/202611/t20261119_12063139.html): "China and the United States should strengthen communication and coordination, prevent the security risks of AI, and ensure that AI is always under human control."
+  - The ministry's summary, not direct speech.
+
+### Japan
+
+#### Takaichi Sanae (Japan)
+
+Prime Minister.
+
+**Wants action, measure not named**
+
+- 9 Nov 2026, [ASCII report of a Paris meeting on AI](https://weekly.ascii.jp/elem/000/004/450/4450281/): ""Loss of control" is a security issue"
+  - The reporter's summary, in our translation.
+
+### Kazakhstan
+
+#### Kassym-Jomart Tokayev (Kazakhstan)
+
+President.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+### Kenya
+
+#### William Ruto (Kenya)
+
+President.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+### Nigeria
+
+#### Bola Tinubu (Nigeria)
+
+President.
+
+**Opposes or resists limits**
+
+- 24 Sep 2026, [UN speech, read by the Vice-President](https://von.gov.ng/full-text-president-tinubus-address-to-81st-unga/): "We refuse to surrender our technological future to paranoia."
+  - *Our reading:* Resists alarm about AI, but names no limit to reject.
+
+### Pakistan
+
+#### Ishaq Dar (Pakistan)
+
+Deputy Prime Minister and Foreign Minister.
+
+**Wants action, measure not named**
+
+- 23 Sep 2026, [Tech Policy Press](https://techpolicy.press/what-nonwestern-governments-said-about-ai-at-the-un): "Pacing must not become a new form of gatekeeping"
+  - Takes calls to slow AI seriously, but fears they could shut poorer countries out.
+
+### Singapore
+
+#### Lawrence Wong (Singapore)
+
+Prime Minister.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 15 Dec 2026, [G20 closing session, unofficial transcript](https://singjupost.com/transcript-g20-leaders-deliver-closing-remarks-at-the-summit-in-doral-dec-15-2026/): "We do need guardrails, but I think we should be just as concerned that we are not moving fast enough to create value for our people."
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+#### Vivian Balakrishnan (Singapore)
+
+Foreign Minister.
+
+**Safety rules; Deal between countries**
+
+- 26 Sep 2026, [UN speech, quoted by Malay Mail](https://www.malaymail.com/news/singapore/2026/09/27/singapore-urges-swift-global-ai-rules-and-safeguards-under-un-framework/236787): "We must explore all options, including the idea of a UN Framework Convention on AI Safeguards."
+  - The same speech called halting AI unrealistic.
+
+#### Josephine Teo (Singapore)
+
+Minister for Digital Development.
+
+**Wants action, measure not named**
+
+- 6 Oct 2026, [Written reply to parliament, quoted by People Matters](https://sea.peoplemattersglobal.com/amp/news/ai-and-emerging-tech/singapore-government-reports-no-rogue-ai-attacks-urges-stronger-safeguards-52592): "work internationally on measures to address severe risks as the evidence develops"
+
+### South Africa
+
+#### Cyril Ramaphosa (South Africa)
+
+President.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+### South Korea
+
+#### Bae Kyung-hoon (South Korea)
+
+Deputy Prime Minister and Science Minister.
+
+**Opposes or resists limits**
+
+- 16 Sep 2026, [Social media post, quoted by Money Today](https://www.mt.co.kr/tech/2026/09/16/2026091614251387010): "We cannot afford to slow the pace of AI now"
+  - Rejects a slowdown, but says safety work should grow alongside. Our translation.
+
+### Türkiye
+
+#### Recep Tayyip Erdoğan (Türkiye)
+
+President.
+
+**Deal between countries**
+
+- 22 Sep 2026, [UN General Assembly, transcript of interpretation](https://www.rev.com/transcripts/2026-united-nations-general-assembly-day-one): "It is long overdue now to establish a common international legal framework for AI."
+  - About AI in general, not loss of control.
+
+#### Hakan Fidan (Türkiye)
+
+Foreign Minister.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+### United Arab Emirates
+
+#### Abdullah bin Zayed Al Nahyan (United Arab Emirates)
+
+Deputy Prime Minister and Foreign Minister.
+
+**Safety rules; Deal between countries (our reading)**
+
+- 22 Sep 2026, [A Call for Control of Frontier AI Models, joint statement](https://www.government.nl/documents/2026/09/22/a-call-for-control-of-frontier-ai-models): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
+  - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
+
+### United Nations
+
+#### António Guterres (United Nations)
+
+Secretary-General.
+
+**Safety rules (our reading); Deal between countries (our reading)**
+
+- 22 Sep 2026, [UN General Assembly, transcript](https://www.rev.com/transcripts/2026-united-nations-general-assembly-day-one): "advance the conditions for the responsible pacing of AI and the additional safeguards needed to address risks. Second, to work towards a multilateral AI risk management framework supported by credible and independent oversight"
+  - *Our reading:* A "multilateral framework" could be a treaty or something looser. "Responsible pacing" stops short of a pause.
+
+
+## What we searched, and gaps
+
+- **When:** 24 December 2026, in English, Chinese, Japanese, Korean, Spanish, Portuguese and Arabic, with some Indonesian and Malay.
+- **Nothing found on frontier limits:** the Philippines, Vietnam, Thailand, Indonesia, New Zealand, Mexico, Israel, Egypt, Saudi Arabia and Qatar. Vietnam, Thailand, Israel and the Gulf were searched only lightly.
+- **Off topic:** leaders in India, Brazil and Malaysia have spoken about AI, but mainly about fairness, data or big tech.
+- **Group statements:** the [G20's December declaration](https://whitehouse.gov/presidential-actions/2026/12/doral-declaration) and the [BRICS September declaration](https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/) mention AI risks but set no limits.
+- **Translations** are ours unless a source gives an official one.

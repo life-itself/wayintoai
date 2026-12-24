@@ -31,7 +31,7 @@ Show which political figures publicly support limits on frontier AI, what each i
 | [[politicians-ai-us]] | United States. Congress first; White House; governors, attorneys general and state legislators after | Published on 24 December 2026 |
 | [[politicians-ai-us-evidence]] | The evidence for each US entry: quote, date, source and why we read it that way | Published on 24 December 2026 |
 | Europe | EU institutions, EU governments and the UK, with its own evidence page | Phase 2 |
-| Rest of the world | South-East Asia, China, India, Japan, Korea, Canada and others | Phase 3 |
+| [[politicians-ai-world]] | South-East Asia, China, Japan, Korea, Canada, Australia, Africa and the Gulf, with evidence on the same page | Published on 24 December 2026 |
 
 ## What exists already
 
