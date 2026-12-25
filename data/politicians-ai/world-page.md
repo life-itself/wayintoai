@@ -1,6 +1,6 @@
 ---
 title: "Politicians on AI limits: the rest of the world"
-description: "Which leaders in Asia, the Americas outside the US, Africa and the Gulf support limits on frontier AI, with a source for each."
+description: "Which leaders in Asia, the Americas outside the US, Africa and the Gulf support or oppose limits on frontier AI, with a source for each."
 created: 2026-12-24
 date: 2026-12-24
 tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintelligence, international-agreement]
@@ -10,7 +10,7 @@ tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintel
 
 **In short:** We found no national leader outside the US and Europe who asks for a pause on frontier AI. Several want required safety tests and a shared international body. The strongest calls come from members of parliament in Canada, for a ban on superintelligence, and Australia, for a ban on unsafe AI building AI.
 
-This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-europe|European politicians]].
+This is part of [[moc-politicians-ai-pause|Where politicians stand on limiting AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-europe|European politicians]].
 
 ## What stands out
 
@@ -34,7 +34,11 @@ This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. 
 
 **Concerned, but no specific limit:** {{vague}}.
 
-**Against slowing AI, or against new rules:** {{opposes}}. Bola Tinubu is our reading. Bae Kyung-hoon rejects a slowdown but wants safety rules.
+## Who is openly against
+
+Against a pause, or against new binding rules on AI developers. Same marks as above. Bae Kyung-hoon rejects a slowdown but also asks for "properly working brakes".
+
+{{opposes}}
 
 ## The evidence
 

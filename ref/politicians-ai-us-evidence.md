@@ -8,7 +8,13 @@ tags: [ai-policy, ai-risk, us-politics]
 
 # US politicians on AI limits: the evidence
 
-This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each person has the kinds of limit we credit them with, then the statements and bills that support it.
+This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each person has the kinds of limit we credit them with, then the statements and bills that support it. It includes people who oppose limits:
+
+- **Against a pause** means they have rejected a pause, moratorium or slowdown of AI development.
+- **Against binding rules** means they have resisted new legal duties on AI developers, or tried to stop states setting them with little in their place.
+- **What does not count:** general praise for AI, wanting to beat China, or opposing one bill while backing others.
+
+How to read the entries:
 
 - **Our reading** marks a judgement we made because the words were vague. It covers one entry, not everything that person has said.
 - Dates are when the words were said or the bill was introduced or joined.
@@ -54,7 +60,7 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 ### Sen. Ted Budd (R-NC)
 
-**Opposes or resists limits**
+**Against a pause**
 
 - 23 Sep 2026, [Interview with Raw Story](https://www.rawstory.com/ai-trump-warning/): "I don't think you need to slow down, because China's not slowing down, but what you need to do is make sure they're focusing their engineering effort on safety."
   - Opposes slowing down, but wants companies to focus on safety. The date is that of the report.
@@ -75,24 +81,30 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 ### Sen. Chris Coons (D-DE)
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 13 Sep 2026, [Post on X](https://x.com/ChrisCoons/status/2099127546692473072): "Congress must prioritize passing meaningful guardrails in this space before it’s too late"
 
 ### Sen. Ted Cruz (R-TX)
 
-**Opposes or resists limits**
+**Wants some action, measure not named; Against a pause**
 
-- 29 Sep 2026, [Congressional Record](https://www.congress.gov/119/crec/2026/09/29/172/154/CREC-2026-09-29-senate.pdf): "I would be more than happy to work with the sponsors on approaches that do not offer such unbounded discretion to the Federal Government"
-  - Was blocking the Warner–Schatz–Kim bill.
+- 29 Sep 2026, [Senate floor, Congressional Record](https://www.govinfo.gov/content/pkg/CREC-2026-09-29/html/CREC-2026-09-29-pt1-PgS5132.htm): "I think we need guardrails particularly to protect against risks in the nuclear space with biohazards and critical infrastructure"
+  - Said this while blocking the Warner–Schatz–Kim bill, which he said gave the government too much discretion.
 - 10 Sep 2026, [Yahoo News](https://www.yahoo.com/news/politics/articles/ted-cruz-says-u-t-210518927.html): "That is an impossible endeavor, because you know who's not pausing? China."
-  - Has also said some guardrails are needed, and has joined talks on new powers against catastrophic risks.
 
 ### Sen. John Curtis (R-UT)
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 16 Sep 2026, [Joint statement with Lisa Blunt Rochester](https://www.curtis.senate.gov/press-releases/curtis-blunt-rochester-call-for-ai-hearings-regulation/): "That is why we are calling for immediate public hearings"
+
+### Sen. Steve Daines (R-MT, leaving)
+
+**Wants some action, measure not named; Against a pause**
+
+- 15 Sep 2026, [Fox News interview, on his Senate site](https://www.daines.senate.gov/2026/09/15/daines-on-fox-news-we-need-to-be-gold-medalists-in-the-ai-race/): "for those who assert that we should somehow slow down is nonsense"
+  - Also called for "appropriate guardrails".
 
 ### Senator-elect Abdul El-Sayed (D-MI)
 
@@ -102,12 +114,38 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 - 13 Oct 2026, [Report on his AI plan (Yahoo News)](https://www.yahoo.com/news/politics/articles/el-sayed-labels-ai-existential-150210800.html): "Right now, the whims of a few tech billionaires are the only thing stopping AI from developing to the point that it poses an existential threat to humanity"
   - The report says the plan pauses frontier development, bans superintelligence and bars AI that improves itself.
 
+### Sen. Joni Ernst (R-IA, leaving)
+
+**Wants some action, measure not named; Against a pause**
+
+- 30 Sep 2026, [Senate hearing, press release](https://www.ernst.senate.gov/news/press-releases/ernst-america-cant-hit-pause-on-ai-while-china-charges-ahead): "so we need to keep moving forward. If we pause, we're not going to see China pause."
+  - Same release: "Congress must continue working to ensure proper guardrails are in place".
+
+### Sen. John Fetterman (D-PA)
+
+**Safety rules; Against a pause**
+
+- 1 Oct 2026, [Op-ed by Fetterman and McCormick](https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/): "making sure we have stronger and more explicit legal liability for AI companies, combined with targeted government oversight"
+  - Covers AI that "causes catastrophic harm".
+- 1 Oct 2026, [The same op-ed](https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/): "this moment requires a bipartisan, clear-eyed approach, not histrionics and moratoriums"
+- 10 Aug 2026, [Post on X](https://x.com/SenFettermanPA/status/2086893874098642958): "America must lead in the development of AI, otherwise we live under China's rules. That must not happen."
+  - A reply to Bernie Sanders's call for a pause.
+
 ### Sen. Ruben Gallego (D-AZ)
 
 **Limit AI building AI (our reading)**
 
 - 10 Dec 2026, [Press release on a Senate hearing](https://www.gallego.senate.gov/news/press-releases/gallego-presses-national-cyber-director-nominee-on-her-commitment-to-protect-rural-water-utilities-from-ai-attacks/): "Should we ban recursive learning?"
   - *Our reading:* Put a ban on AI building AI as a question to a witness. Asked something similar on 30 September.
+
+### Sen. Bill Hagerty (R-TN)
+
+**Wants some action, measure not named; Against a pause (our reading)**
+
+- 13 Apr 2026, [Fox Business interview, transcript on his Senate site](https://www.hagerty.senate.gov/press-releases/2026/04/13/icymi-hagerty-joins-mornings-with-maria-on-fox-business-to-discuss-iran-reconciliation-ai/): "there are often voices in Washington that suggest we should shut it down, that we should stop it. But in that case, who then takes the lead? China."
+  - *Our reading:* Argues against stopping AI, but months before the main debate about a pause.
+- 13 Apr 2026, [The same interview](https://www.hagerty.senate.gov/press-releases/2026/04/13/icymi-hagerty-joins-mornings-with-maria-on-fox-business-to-discuss-iran-reconciliation-ai/): "certainly does make sense"
+  - Speaking of "rules of the road" and "guardrails". Does not want them "so overly prescriptive that it kills the industry".
 
 ### Sen. Josh Hawley (R-MO)
 
@@ -135,6 +173,13 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 - 9 Sep 2026, [Post on X](https://x.com/ChrisVanHollen/status/2097759332305715241): "It’s time to pump the brakes & take action NOW."
   - *Our reading:* Lists mandatory safeguards, a testing regime and urgent dialogue with China. Dialogue is a step short of an agreement.
 
+### Sen. Ron Johnson (R-WI)
+
+**Against binding rules**
+
+- 18 Nov 2026, [Fox Business interview, Breitbart transcript](https://www.breitbart.com/clips/2026/11/18/ron-johnson-i-can-tell-you-with-100-certainty-congress-not-capable-of-reigning-ai-in/): "We could use these instances to grow government and overregulate it, but certainly not capable of actually doing reasonable regulation to solve this problem. This is going to be up to the tech geniuses that have created this."
+  - Talking about whether Congress can control AI.
+
 ### Sen. Mark Kelly (D-AZ)
 
 **Power to stop a model; Safety rules**
@@ -144,8 +189,10 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 ### Sen. John Kennedy (R-LA)
 
-**Safety rules**
+**Safety rules; Against a pause**
 
+- 18 Sep 2026, [Daily Caller](https://dailycaller.com/2026/09/18/senate-artificial-intelligence-human-control/): "What Bernie wants to do is basically put AI on hold until the politicians can figure out a way to get control of it. I don't agree with that approach."
+  - "Bernie" is Bernie Sanders. Kennedy wrote the Senate kill switch bill, so he backs a limit but not a pause.
 - 16 Sep 2026, [Senate speech and press release](https://www.kennedy.senate.gov/public/2026/9/senate-blocks-kennedy-bill-to-require-ai-developers-to-install-an-emergency-kill-switch): "if you're going to sell an advanced AI model in the United States of America, it has got to have a kill switch"
   - The company holds the switch, not the government. Rand Paul blocked the bill.
 - 16 Sep 2026, introduced the [AI Emergency Button Act](https://www.govinfo.gov/content/pkg/BILLS-119s5417is/html/BILLS-119s5417is.htm) (S. 5417 / H.R. 10567)
@@ -160,8 +207,10 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 ### Sen. Angus King (I-ME)
 
-**Deal between countries (our reading)**
+**Safety rules; Deal between countries (our reading)**
 
+- 16 Dec 2026, [AI Cybersecurity Defense Act, S. 5981, reported by Federal News Network](https://federalnewsnetwork.com/federal-newscast/2026/12/a-new-senate-bill-protects-critical-infrastructure-from-ai-powered-cyber-attacks/)
+  - His bill's official title says it would let frontier AI developers be sued. Federal News Network says they would also pay into a $1 billion fund to repair AI-powered attacks. We could not read the full text yet.
 - 17 Sep 2026, [Letter to the Treasury Secretary](https://www.king.senate.gov/newsroom/press-releases/king-stresses-importance-of-uschina-engagement-on-ais-shared-risks): "earnest and sustained dialogue with the Chinese government is another critical element of any serious and durable AI safety strategy"
   - *Our reading:* Asks for talks with China, which is a step short of an agreement.
 
@@ -171,6 +220,22 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 - 24 Sep 2026, [Nextgov](https://www.nextgov.com/policy/2026/09/tech-bills-week-creating-ai-focused-agency-reviewing-ai-assisted-cyber-attacks-and-more/416253/): "we cannot depend on companies with little incentive to disclose their failures to give us one"
   - On a proposal for a board to investigate AI incidents.
+
+### Sen. Dave McCormick (R-PA)
+
+**Safety rules; Against a pause**
+
+- 1 Oct 2026, [Op-ed by Fetterman and McCormick](https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/): "making sure we have stronger and more explicit legal liability for AI companies, combined with targeted government oversight"
+  - Covers AI that "causes catastrophic harm".
+- 1 Oct 2026, [The same op-ed](https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/): "this moment requires a bipartisan, clear-eyed approach, not histrionics and moratoriums"
+- 22 Sep 2026, [Report by The Center Square](https://www.yahoo.com/news/politics/articles/mccormick-floats-dedicated-department-handle-223100521.html): "if you basically say we're going to just stop, as some people have called for a pause on AI development: you can do that, but the Chinese, who are our biggest adversary, are going to take the lead."
+
+### Sen. Bernie Moreno (R-OH)
+
+**Wants some action, measure not named; Against a pause**
+
+- 5 Oct 2026, [Letter to the head of Anthropic, Senate press release](https://www.moreno.senate.gov/newsroom/press-releases/moreno-blasts-anthropic-ceo-for-hypocritical-approach-to-super-intelligence/): "We must address the risks associated with frontier SI. Doing so does not require halting its development or surrendering American technological dominance."
+  - "SI" is the Trump administration's term for AI.
 
 ### Sen. Chris Murphy (D-CT)
 
@@ -183,7 +248,7 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 ### Sen. Patty Murray (D-WA)
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 9 Sep 2026, [Post on X](https://x.com/PattyMurray/status/2097721427348611452): "If we are smart enough to create such powerful AI, then we are smart enough to regulate it."
 
@@ -202,22 +267,32 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 ### Sen. Rand Paul (R-KY)
 
-**Opposes or resists limits**
+**Against binding rules**
 
+- 16 Sep 2026, [Senate floor, Congressional Record](https://www.govinfo.gov/content/pkg/CREC-2026-09-16/html/CREC-2026-09-16-pt1-PgS4747.htm): "The risk of giving bureaucrats unfettered control over AI outweighs the benefits of imposing an immediate ill-thought mandate on AI companies."
+  - Same speech: "It is imperative that the AI systems are safe and that humans remain in control".
 - 16 Sep 2026, [Daily Caller](https://dailycaller.com/2026/09/17/rand-paul-blocks-kennedys-ai-kill-switch-bill/): "If Congress acts hastily before the technology is understood, Congress risks killing innovation and taking this technology back decades"
   - Blocked the kill switch bill and proposed a study panel instead.
 
 ### Sen. Lisa Blunt Rochester (D-DE)
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 9 Sep 2026, [Post on X](https://x.com/SenLBR/status/2097747156908011765): "we should be pumping the brakes to make sure we have the proper safeguards in place"
 
 ### Sen. Jacky Rosen (D-NV)
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 14 Sep 2026, [Post on X](https://x.com/SenJackyRosen/status/2099586553500643829): "the American people need to hear for themselves about the dangers of AI and what guardrails we need to keep people safe"
+
+### Sen. Mike Rounds (R-SD)
+
+**Wants some action, measure not named; Against a pause**
+
+- 20 Sep 2026, [Fox News interview, Breitbart transcript](https://www.breitbart.com/clips/2026/09/21/mike-rounds-no-way-we-can-do-moratoriums-on-artificial-intelligence/): "these folks out here that are calling for moratoriums and so forth, there's no way we can do moratoriums on this."
+- 20 Sep 2026, [The same interview](https://www.breitbart.com/clips/2026/09/21/mike-rounds-no-way-we-can-do-moratoriums-on-artificial-intelligence/): "we can provide the American people with assurances that we'll have guidelines in place"
+  - Also wants "sandboxes" where frontier models are examined.
 
 ### Sen. Bernie Sanders (I-VT)
 
@@ -247,7 +322,7 @@ This page holds the evidence behind [[politicians-ai-us|US politicians]]. Each p
 
 Senate majority leader from 3 January 2027.
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 20 Dec 2026, [Post on X](https://x.com/SenSchumer/status/2134718248687915046): "Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails."
   - Has not said what the guardrails would be.
@@ -255,10 +330,17 @@ Senate majority leader from 3 January 2027.
 
 ### Sen. Rick Scott (R-FL)
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 14 Sep 2026, [Post on X](https://x.com/SenRickScott/status/2099557655127756985) (transcript by AI Policy Network): "Seems pretty obvious they need to slow down now."
   - Wants the companies to slow down themselves and says rules should not be rushed.
+
+### Sen. Tim Sheehy (R-MT)
+
+**Wants some action, measure not named; Against a pause**
+
+- 20 Sep 2026, [Fox News Digital](https://www.foxnews.com/politics/watch-ai-safety-scare-sparks-cap-hill-fight-over-guardrails-chinas-going-eat-our-lunch): "We don't wanna slow it down cause if we slow down, China will win"
+- 20 Sep 2026, [The same report](https://www.foxnews.com/politics/watch-ai-safety-scare-sparks-cap-hill-fight-over-guardrails-chinas-going-eat-our-lunch): "It's not unreasonable for us to expect to have some guardrails"
 
 ### Sen. Elissa Slotkin (D-MI)
 
@@ -272,7 +354,7 @@ Senate majority leader from 3 January 2027.
 
 Senate majority leader until 3 January 2027.
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 14 Sep 2026, [Yahoo News](https://www.yahoo.com/news/politics/articles/sen-thune-urges-light-touch-210152750.html): "on some of these advanced-risk-type models, some guardrails there make sense to me but I think you want to do it in a light-touch way that doesn't squash innovation"
 
@@ -308,12 +390,27 @@ Senate majority leader until 3 January 2027.
 - 24 Sep 2026, co-sponsored the [Ban Artificial Superintelligence Act](https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm) (H.R. 10538 / S. 5493)
 - 14 Dec 2026, co-sponsored the [International Artificial Intelligence Safety Act](https://www.govinfo.gov/content/pkg/BILLS-119hr11406ih/html/BILLS-119hr11406ih.htm) (H.R. 11406)
 
+### Rep. Brian Babin (R-TX)
+
+**Against a pause; Against binding rules (our reading)**
+
+- 1 Dec 2026, [Opening statement, House Science Committee](https://science.house.gov/2026/12/opening-statement-of-chairman-brian-babin-at): "we cannot afford to let fear or unnecessary government regulation stand in the way of American progress"
+  - *Our reading:* Speaking about superintelligence. "Unnecessary" leaves room for some rules.
+- 14 Sep 2026, [Politico interview](https://www.yahoo.com/news/politics/articles/house-republicans-must-decide-whether-005747597.html): "I don't think that we need to slow down in the face of Chinese opposition"
+
 ### Rep. Becca Balint (D-VT)
 
 **Safety rules**
 
 - 9 Sep 2026, [Post on X](https://x.com/RepBeccaB/status/2097791781031047472): "it’s time to pump the brakes"
 - 9 Dec 2026, co-sponsored the [CLAIM Act](https://www.govinfo.gov/content/pkg/BILLS-119hr11312ih/html/BILLS-119hr11312ih.htm) (H.R. 11312 / S. 5886)
+
+### Rep. Michael Baumgartner (R-WA)
+
+**Against binding rules**
+
+- 16 Sep 2025, [H.R. 5388, which he introduced](https://www.govinfo.gov/content/pkg/BILLS-119hr5388ih/html/BILLS-119hr5388ih.htm): "no State or political subdivision thereof may enforce, during the 5-year period beginning on the date of the enactment of this Act, any law or regulation"
+  - Would block most state AI laws for five years while national rules are worked out. In September 2026 said he wants "the right regulatory framework".
 
 ### Rep. Ami Bera (D-CA)
 
@@ -400,6 +497,13 @@ Senate majority leader until 3 January 2027.
 
 - 22 Jul 2026, co-sponsored the [AI Data Center Moratorium Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm) (H.R. 9442 / S. 4214)
 
+### Rep. Scott Fitzgerald (R-WI)
+
+**Against binding rules**
+
+- 2 Apr 2025, [House Judiciary subcommittee hearing, official transcript](https://www.govinfo.gov/content/pkg/CHRG-119hhrg59906/html/CHRG-119hhrg59906.htm): "We don't need a heavy-handed new regulatory regime to do that."
+  - Said well before the 2026 debate; we found nothing newer.
+
 ### Rep. Brian Fitzpatrick (R-PA, leaving)
 
 **Safety rules; Deal between countries (our reading)**
@@ -476,6 +580,13 @@ Senate majority leader until 3 January 2027.
 - 24 Sep 2026, co-sponsored the [Ban Artificial Superintelligence Act](https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm) (H.R. 10538 / S. 5493)
 - 24 Jun 2026, co-sponsored the [AI Data Center Moratorium Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/html/BILLS-119hr9442ih.htm) (H.R. 9442 / S. 4214)
 
+### Rep. Brett Guthrie (R-KY)
+
+**Against a pause**
+
+- 16 Sep 2026, [Politico summit, reported by Politico](https://www.yahoo.com/news/politics/articles/poll-china-fears-drive-polarization-084500225.html): "We absolutely can't surrender [...] And I think that's what it would be if we stopped AI development."
+  - Wants a national AI law with some protections.
+
 ### Rep. Erin Houchin (R-IN)
 
 **Power to stop a model; Safety rules**
@@ -524,8 +635,12 @@ Speaker of the House from January 2027.
 
 Speaker of the House until January 2027.
 
-**Opposes or resists limits**
+**Wants some action, measure not named; Against a pause; Against binding rules**
 
+- 28 Sep 2026, [Fox Business interview, transcript by RealClearPolitics](https://www.yahoo.com/news/politics/articles/speaker-johnson-ai-doom-gloom-130000685.html): "we need some oversight"
+  - Same interview: "We do not need a moratorium."
+- 15 Sep 2026, [Remarks to reporters, The National News Desk](https://nbcmontana.com/news/nation-world/some-congressional-republicans-gop-split-from-president-trump-on-ai-anthropic-warnings-threats): "They can self-police. They can self-regulate. They don't need the government to tell them to slow it down."
+  - Later that month he accepted some oversight.
 - 15 Sep 2026, [Al Jazeera](https://www.aljazeera.com/news/2026/9/15/us-speaker-rejects-ai-pause-warns-of-losing-edge-to-china): "We cannot have a moratorium on the development of AI"
   - Rejects a pause, but left room for some guardrails.
 
@@ -637,6 +752,14 @@ Incoming chair of the House Science Committee.
   - The draft lets a federal regulator block a release, limit how fast abilities grow and require humans to oversee AI research. It has no bill number yet.
 - 2 Dec 2026, [Deseret News](https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/): "We're trying to put some guardrails in place"
 
+### Rep. Rich McCormick (R-GA)
+
+**Against a pause; Against binding rules**
+
+- 3 Dec 2026, [Event hosted by The Hill, reported by Newsmax](https://www.yahoo.com/news/politics/articles/rep-mccormick-congress-halting-ai-191050222.html): "What we don't want to do is get government involved, because we get in the way of that progress"
+  - Has also said AI companies should not be exempt from liability.
+- 7 Nov 2026, [Post on X](https://x.com/RepMcCormick/status/2119101320204296372): "Democrats want to give China the biggest AI advantage of our lifetime. They are proposing a complete pause on advanced AI development and a ban on artificial superintelligence."
+
 ### Rep. Jim McGovern (D-MA)
 
 **Chip controls; Data centre pause**
@@ -691,7 +814,7 @@ Incoming chair of the House Science Committee.
 
 Moves to the Senate in January 2027, [appointed to Amy Klobuchar's seat](https://rollcall.com/2026/12/21/kelly-morrison-senate-appointed-amy-klobuchar).
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 9 Sep 2026, [Post on X](https://x.com/KellyMorrisonMN/status/2097787186665951287): "hearings, investigations, and comprehensive regulation"
 
@@ -703,8 +826,10 @@ Moves to the Senate in January 2027, [appointed to Amy Klobuchar's seat](https:/
 
 ### Rep. Jay Obernolte (R-CA)
 
-**Power to stop a model; Safety rules**
+**Power to stop a model; Safety rules; Against a pause (our reading)**
 
+- 15 Sep 2026, [Post on X](https://x.com/JayObernolte/status/2099678796001485310): "Advanced AI raises important questions about safety and accountability, but stopping American innovation is not the answer."
+  - *Our reading:* Rejects "stopping" innovation without naming a pause. He wrote the first FRONTIER Act, which sets safety rules.
 - 23 Jul 2026, introduced the [FRONTIER Act](https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm) (H.R. 9925)
 
 ### Rep. Alexandria Ocasio-Cortez (D-NY)
@@ -763,6 +888,15 @@ Incoming chair of the House Energy and Commerce Committee.
 
 - 30 Nov 2026, co-sponsored the [Ban Artificial Superintelligence Act](https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm) (H.R. 10538 / S. 5493)
 
+### Rep. Steve Scalise (R-LA)
+
+House majority leader until 3 January 2027.
+
+**Against binding rules**
+
+- 15 Sep 2026, [Daily Caller News Foundation](https://dailycaller.com/2026/09/15/lawmakers-trump-ai-threat-guardrails): "the next company that's going to be the future tech company would be crushed if you had heavy regulations"
+  - Says existing law already holds AI companies responsible for harm.
+
 ### Rep. Terri Sewell (D-AL)
 
 **Chip controls; Data centre pause**
@@ -790,7 +924,7 @@ Incoming chair of the House Energy and Commerce Committee.
 
 ### Rep. Jill Tokuda (D-HI)
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 3 Dec 2026, [Clip on X, posted by someone else](https://x.com/ONagel33303/status/2128415680479527312) (transcript by the poster): "AI is an existential threat to every human being on this planet."
 
@@ -855,7 +989,7 @@ Incoming chair of the House Energy and Commerce Committee.
 
 President.
 
-**Power to stop a model (our reading); Deal between countries (our reading); Opposes or resists limits**
+**Power to stop a model (our reading); Deal between countries (our reading); Against a pause; Against binding rules**
 
 - 16 Dec 2026, [Remarks reported by HuffPost](https://www.huffpost.com/entry/trump-xi-ai-guardrails_n_6b2303b3e4b0be1abaeff308): "My feeling is that if he does them, I want to do them"
   - *Our reading:* "He" is Xi Jinping and "them" is AI guardrails. It is conditional and names no measure.
@@ -864,34 +998,74 @@ President.
   - *Our reading:* One idea floated before talks with China, not a proposal. Does not say who would hold the power.
 - 20 Nov 2026, [Press remarks after meeting Xi Jinping (NPR)](https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference): "Problem is, it may be too super. So, President Xi and I agree that we're going to do some joint guardrails, the two of us."
   - *Our reading:* Names joint US–China guardrails but not what they would do.
+- 26 Sep 2026, [Remarks at the White House, Al Jazeera](https://www.aljazeera.com/news/2026/9/26/trump-rejects-combining-us-china-ai-efforts): "not going to be putting on brakes"
+  - Al Jazeera's partial quote. He was speaking about AI and the United States.
 - 14 Sep 2026, [Post on Truth Social, as quoted by news reports](https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html): "The only control or 'guardrails' that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT"
 
 ### JD Vance (R)
 
 Vice President.
 
-**Opposes or resists limits**
+**Against binding rules (our reading)**
 
 - 14 Sep 2026, [Remarks reported by Yahoo News](https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html): "I feel a little bit weird about the fact that you have so many frontier AI tech companies kind of coming to the government and begging the government to regulate them"
-  - Scepticism about regulation the labs ask for, not a rejection of every rule.
+  - *Our reading:* Scepticism about regulation the labs ask for, not a rejection of every rule.
 
 ### Jay Clayton (R)
 
 Director of National Intelligence and chair of the White House Super Intelligence Force.
 
-**Opposes or resists limits**
+**Against a pause**
 
 - 4 Oct 2026, [Interview quoted by NPR](https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump): "I don't think any American should think that that's a good strategy"
   - "That" is a pause. The date is NPR's report; the interview was in September.
+
+### Michael Kratsios (R)
+
+Director of the White House Office of Science and Technology Policy.
+
+**Against a pause**
+
+- 23 Sep 2026, [UN Security Council speech, quoted by The Next Web](https://thenextweb.com/news/us-rejects-global-ai-governance): "The frontier of intelligence is advancing rapidly. That is not a reason to pause its further development or to constrain it with new global governance structures"
+  - Rejects global rules too, but told the same meeting that each country should make its own.
+
+### Scott Kupor (R)
+
+Director of the Office of Personnel Management and vice chair of the White House Super Intelligence Force.
+
+**Against a pause**
+
+- 14 Oct 2026, [Fox News interview, transcript released by OPM](https://www.opm.gov/news/news-releases/icymi-director-kupor-discusses-responsible-si-leadership-on-fox-news-saturday-in-america/): "The answer, though, is not to slow down or pause. That's the absolute worst thing we can do."
+  - Also says a company that thinks its product is unsafe should slow its release. The date is that of the transcript.
+
+### David Sacks (R)
+
+Co-chair of the President's Council of Advisors on Science and Technology.
+
+**Against a pause**
+
+- 14 Sep 2026, [CBS News interview](https://www.cbsnews.com/news/david-sacks-ai-developers-safety-regulation/): "I think these risks can be managed, and I do not want to stop. I want to proceed safely"
+  - Also said that if "we just pause all development, they will race ahead", meaning China.
+
+### Emil Michael (R)
+
+Under Secretary of War for Research and Engineering and vice chair of the White House Super Intelligence Force.
+
+**Against binding rules (our reading)**
+
+- 16 Sep 2026, [CNBC interview, quoted by The Next Web](https://thenextweb.com/news/emil-michael-pentagon-ai-stakes-regulation-cnbc): "I think that's a matter of engineering, research, and investment. I don't know what kind of regulation would stop that from happening."
+  - *Our reading:* "That" is an AI breaking into another company's systems. Doubts that regulation would help, without ruling out every rule.
 
 ### Scott Bessent (R)
 
 Treasury Secretary.
 
-**Opposes or resists limits**
+**Against a pause; Against binding rules (our reading)**
 
 - 3 Oct 2026, [Axios interview, quoted by Bloomberg](https://theedgemalaysia.com/node/820432): "Well, then they should slow down."
   - *Our reading:* A reply to AI executives who asked for regulation: puts the duty on the companies, not on law. Also backs a US–China system for reporting AI incidents.
+- 8 Sep 2026, [Breitbart News event, quoted by Crypto Briefing](https://cryptobriefing.com/bessent-opposes-ai-pause-china-competition/): "We can't pause"
+  - Went on: "the Chinese won't pause."
 
 ## Governors
 
@@ -1149,6 +1323,6 @@ State senator.
 
 Mayor of New York City.
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 5 Oct 2026, [Yahoo News](https://www.yahoo.com/news/politics/articles/10-chance-humanity-could-come-101006415.html): "I think that there has to be regulation of this technology at every single level"

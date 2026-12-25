@@ -6,9 +6,10 @@
   party: R
   group: whitehouse
   entries:
-    - {date: 2026-09-14, where: "Post on Truth Social, as quoted by news reports", url: "https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html", quote: "The only control or 'guardrails' that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT", asks: [opposes]}
+    - {date: 2026-09-26, where: "Remarks at the White House, Al Jazeera", url: "https://www.aljazeera.com/news/2026/9/26/trump-rejects-combining-us-china-ai-efforts", quote: "not going to be putting on brakes", asks: [nopause], note: "Al Jazeera's partial quote. He was speaking about AI and the United States."}
+    - {date: 2026-09-14, where: "Post on Truth Social, as quoted by news reports", url: "https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html", quote: "The only control or 'guardrails' that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT", asks: [norules]}
     - {date: 2026-11-20, where: "Press remarks after meeting Xi Jinping (NPR)", url: "https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference", quote: "Problem is, it may be too super. So, President Xi and I agree that we're going to do some joint guardrails, the two of us.", asks: [treaty], reading: "Names joint US–China guardrails but not what they would do."}
-    - {date: 2026-12-15, where: "Statement at the G20 summit", url: "https://www.freemalaysiatoday.com/category/highlight/2026/12/16/trump-tells-g20-us-totally-rejects-global-ai-oversight", quote: "totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence", asks: [opposes]}
+    - {date: 2026-12-15, where: "Statement at the G20 summit", url: "https://www.freemalaysiatoday.com/category/highlight/2026/12/16/trump-tells-g20-us-totally-rejects-global-ai-oversight", quote: "totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence", asks: [norules]}
     - {date: 2026-12-15, where: "Remarks at the G20, Newsweek", url: "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html", quote: "We could address issues in a very collaborative form, or sort of a cease-and-desist power, where you have to immediately get at it on a case-by-case basis", asks: [power], reading: "One idea floated before talks with China, not a proposal. Does not say who would hold the power."}
     - {date: 2026-12-16, where: "Remarks reported by HuffPost", url: "https://www.huffpost.com/entry/trump-xi-ai-guardrails_n_6b2303b3e4b0be1abaeff308", quote: "My feeling is that if he does them, I want to do them", asks: [treaty], reading: "\"He\" is Xi Jinping and \"them\" is AI guardrails. It is conditional and names no measure."}
 - name: JD Vance
@@ -16,13 +17,37 @@
   party: R
   group: whitehouse
   entries:
-    - {date: 2026-09-14, where: "Remarks reported by Yahoo News", url: "https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html", quote: "I feel a little bit weird about the fact that you have so many frontier AI tech companies kind of coming to the government and begging the government to regulate them", asks: [opposes], note: "Scepticism about regulation the labs ask for, not a rejection of every rule."}
+    - {date: 2026-09-14, where: "Remarks reported by Yahoo News", url: "https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html", quote: "I feel a little bit weird about the fact that you have so many frontier AI tech companies kind of coming to the government and begging the government to regulate them", asks: [norules], reading: "Scepticism about regulation the labs ask for, not a rejection of every rule."}
 - name: Jay Clayton
   office: Director of National Intelligence and chair of the White House Super Intelligence Force
   party: R
   group: whitehouse
   entries:
-    - {date: 2026-10-04, where: "Interview quoted by NPR", url: "https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump", quote: "I don't think any American should think that that's a good strategy", asks: [opposes], note: "\"That\" is a pause. The date is NPR's report; the interview was in September."}
+    - {date: 2026-10-04, where: "Interview quoted by NPR", url: "https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump", quote: "I don't think any American should think that that's a good strategy", asks: [nopause], note: "\"That\" is a pause. The date is NPR's report; the interview was in September."}
+- name: Michael Kratsios
+  office: Director of the White House Office of Science and Technology Policy
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-23, where: "UN Security Council speech, quoted by The Next Web", url: "https://thenextweb.com/news/us-rejects-global-ai-governance", quote: "The frontier of intelligence is advancing rapidly. That is not a reason to pause its further development or to constrain it with new global governance structures", asks: [nopause], note: "Rejects global rules too, but told the same meeting that each country should make its own."}
+- name: Scott Kupor
+  office: Director of the Office of Personnel Management and vice chair of the White House Super Intelligence Force
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-10-14, where: "Fox News interview, transcript released by OPM", url: "https://www.opm.gov/news/news-releases/icymi-director-kupor-discusses-responsible-si-leadership-on-fox-news-saturday-in-america/", quote: "The answer, though, is not to slow down or pause. That's the absolute worst thing we can do.", asks: [nopause], note: "Also says a company that thinks its product is unsafe should slow its release. The date is that of the transcript."}
+- name: David Sacks
+  office: Co-chair of the President's Council of Advisors on Science and Technology
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-14, where: "CBS News interview", url: "https://www.cbsnews.com/news/david-sacks-ai-developers-safety-regulation/", quote: "I think these risks can be managed, and I do not want to stop. I want to proceed safely", asks: [nopause], note: "Also said that if \"we just pause all development, they will race ahead\", meaning China."}
+- name: Emil Michael
+  office: Under Secretary of War for Research and Engineering and vice chair of the White House Super Intelligence Force
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-16, where: "CNBC interview, quoted by The Next Web", url: "https://thenextweb.com/news/emil-michael-pentagon-ai-stakes-regulation-cnbc", quote: "I think that's a matter of engineering, research, and investment. I don't know what kind of regulation would stop that from happening.", asks: [norules], reading: "\"That\" is an AI breaking into another company's systems. Doubts that regulation would help, without ruling out every rule."}
 - name: Maura Healey
   office: Governor
   party: D
@@ -221,4 +246,5 @@
   party: R
   group: whitehouse
   entries:
-    - {date: 2026-10-03, where: "Axios interview, quoted by Bloomberg", url: "https://theedgemalaysia.com/node/820432", quote: "Well, then they should slow down.", asks: [opposes], reading: "A reply to AI executives who asked for regulation: puts the duty on the companies, not on law. Also backs a US–China system for reporting AI incidents."}
+    - {date: 2026-09-08, where: "Breitbart News event, quoted by Crypto Briefing", url: "https://cryptobriefing.com/bessent-opposes-ai-pause-china-competition/", quote: "We can't pause", asks: [nopause], note: "Went on: \"the Chinese won't pause.\""}
+    - {date: 2026-10-03, where: "Axios interview, quoted by Bloomberg", url: "https://theedgemalaysia.com/node/820432", quote: "Well, then they should slow down.", asks: [norules], reading: "A reply to AI executives who asked for regulation: puts the duty on the companies, not on law. Also backs a US–China system for reporting AI incidents."}

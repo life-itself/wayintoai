@@ -10,7 +10,7 @@ AI is not only a new set of tools. It is changing how knowledge is made, how wor
 
 - [The case for catastrophic risk from AI, as an argument map →](/ref/ai-catastrophic-risk-argument-map) — the core argument in fifteen steps, with the evidence for each and where sceptics push back.
 - [Pacing the Frontier →](/ref/pacing-the-frontier) — why 1,384 frontier-AI employees called for the capacity to deliberately slow development when needed.
-- [Politicians who want limits on AI →](/ref/moc-politicians-ai-pause) — who in politics backs a pause, a ban or safety rules, with evidence for each.
+- [Where politicians stand on limiting AI →](/ref/moc-politicians-ai-pause) — who in politics backs a pause, a ban or safety rules, and who is openly against, with evidence for each.
 - [AI Security Incidents & Escalations →](/ref/moc-ai-security-incidents) — real incidents, research, and policy responses around increasingly autonomous systems.
 - [Is AI putting graduates out of work already? →](/ref/ai-graduates-employment) — early evidence on AI exposure and employment for recent graduates.
 - [AI and Mathematics →](/ref/moc-ai-and-mathematics) — a running record of what rapidly improving systems mean for research and discovery.

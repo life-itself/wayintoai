@@ -9,10 +9,10 @@ from xml.sax.saxutils import escape
 
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent.parent
-CSS = (".bg{fill:#fbfbf9}.t{fill:#1b1b1d}.tm{fill:#5f5f66}.g{fill:#dcdcd7}.l{fill:#a9b6ea}.a{fill:#2140c4}.w{fill:#fbfbf9}"
+CSS = (".bg{fill:#fbfbf9}.t{fill:#1b1b1d}.tm{fill:#5f5f66}.g{fill:#dcdcd7}.l{fill:#a9b6ea}.c{fill:#c8611a}.k{fill:none;stroke:#1b1b1d;stroke-width:1.8}.a{fill:#2140c4}.w{fill:#fbfbf9}"
        ".o{fill:#fbfbf9;stroke:#2140c4;stroke-width:2}.r{stroke:#e2e2de;fill:none}.e{stroke:#fbfbf9;stroke-width:.7}"
        ".f{font:13px 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-weight:600}.x{font-size:11px}.big{font-size:17px}.n{font-size:17px}.m{fill:#8a8a90}"
-       "@media (prefers-color-scheme:dark){.bg{fill:#0e0e10}.t{fill:#e9e9e6}.tm{fill:#a5a5ad}.g{fill:#34343a}.l{fill:#4a5a9e}.a{fill:#93a6ff}.w{fill:#0e0e10}"
+       "@media (prefers-color-scheme:dark){.bg{fill:#0e0e10}.t{fill:#e9e9e6}.tm{fill:#a5a5ad}.g{fill:#34343a}.l{fill:#4a5a9e}.c{fill:#e8894a}.k{stroke:#e9e9e6}.a{fill:#93a6ff}.w{fill:#0e0e10}"
        ".o{fill:#0e0e10;stroke:#93a6ff}.r{stroke:#2c2c31}.e{stroke:#0e0e10}}")
 # Countries whose leader or minister has signed the joint call, as of December 2026.
 SIGNED = """Norway Finland Armenia Australia Austria Bahrain Canada Costa_Rica Croatia Cyprus Denmark Estonia France Germany
@@ -81,21 +81,40 @@ def seats(n, cx, cy, r0, r1, rows, dot):
     per = [round(n * r / sum(radii)) for r in radii]
     per[-1] += n - sum(per)
     pts = [(math.pi * (1 - k / (c - 1)), r) for r, c in zip(radii, per) for k in range(c)]
-    return [(cx + r * math.cos(a), cy - r * math.sin(a)) for a, r in sorted(pts, key=lambda p: (-round(p[0], 3), -p[1]))]
+    return [(cx + r * math.cos(a), cy - r * math.sin(a)) for a, r in sorted(pts, key=lambda p: (-round(p[0], 3), -p[1] if p[0] > math.pi / 2 else p[1]))]
+
+OPPOSED = {"nopause", "norules"}
+LIMITS = {"ban", "pause", "rsi", "power", "rules", "treaty", "chips", "datacentres"}
+
+def side(p):
+    """Which group a member's seat goes in. Backing a limit outranks also rejecting a pause."""
+    got = set(p["got"])
+    return "a" if got & {"ban", "pause"} else "l" if got & LIMITS else "c" if got & OPPOSED else "g"
 
 def congress(people):
-    """people: sitting members with at least one ask."""
-    strong = lambda p: bool({"ban", "pause"} & set(p["got"]))
-    body, desc = [], []
+    """people: all sitting members we hold. Each needs label, url and got; key people also have a role."""
+    body, desc, n_side = [], [], {}
+    names = {"a": "backs a pause or ban", "l": "backs another limit", "c": "against a pause or binding rules", "g": "no clear position found"}
     for g, name, n, cx, r0, r1, rows, dot in (("senate", "Senate", 100, 145, 48, 122, 5, 5.6), ("house", "House", 435, 492, 78, 206, 10, 4.9)):
-        ps = [p for p in people if p["group"] == g]
-        a = sum(map(strong, ps)); b = len(ps) - a
-        for i, (x, y) in enumerate(seats(n, cx, 232, r0, r1, rows, dot)):
-            body.append(f'<circle class="{"a" if i < a else "l" if i < a + b else "g"}" cx="{x:.1f}" cy="{y:.1f}" r="{dot}"/>')
-        body += [text(cx, 218, f"{len(ps)}", "t f s big", "middle"), text(cx, 234, f"of {n}", "tm f", "middle"), text(cx, 262, name, "t f s", "middle")]
-        desc.append(f"{name}: {a} back a pause or ban, {b} more back another limit, {n - a - b} neither found")
-    body += key([("a", "Pause or ban"), ("l", "Another limit only"), ("g", "None found")], 20, 296)
-    save("politicians-ai-us-seats-2026-12.svg", 342, "Seats in the incoming US Congress by support for limits on frontier AI", "; ".join(desc), body)
+        by = {k: sorted((p for p in people if p["group"] == g and side(p) == k), key=lambda p: (not p.get("role"), p["name"].split()[-1])) for k in "alcg"}
+        blank = [None] * (n - sum(map(len, by.values())))
+        order = [(k, p) for k in "al" for p in by[k]] + [("g", p) for p in blank[:len(blank) // 2] + by["g"] + blank[len(blank) // 2:]] + [("c", p) for p in reversed(by["c"])]
+        for (k, p), (x, y) in zip(order, seats(n, cx, 232, r0, r1, rows, dot)):
+            c = f'<circle class="{k}" cx="{x:.1f}" cy="{y:.1f}" r="{dot}"/>'
+            if p:
+                ring = f'<circle class="k" cx="{x:.1f}" cy="{y:.1f}" r="{dot + .6}"/>' if p.get("role") else ""
+                tip = f"{p['label']}: {names[k]}" + (f". {p['role']}" if p.get("role") else "")
+                c = f'<a href="{escape(p["url"])}" target="_top"><title>{escape(tip)}</title>{c}{ring}</a>'
+            body.append(c)
+        yes, no = len(by["a"]) + len(by["l"]), len(by["c"])
+        n_side[g] = yes, no
+        body += [text(cx, 262, name, "t f s", "middle"), text(cx, 281, f"{yes} for limits", "t f", "middle"), text(cx, 298, f"{no} against", "t f", "middle")]
+        desc.append(f"{name}: {len(by['a'])} back a pause or ban, {len(by['l'])} more back another limit, {no} are openly against, {n - yes - no} no clear position found")
+    for (cls, label), (x, y) in zip([("a", "Backs a pause or ban"), ("l", "Backs another limit"), ("c", "Against a pause or rules"), ("g", "No clear position found")], [(20, 330), (250, 330), (20, 354), (250, 354)]):
+        body += [f'<circle class="{cls}" cx="{x + 6}" cy="{y - 5}" r="6"/>', text(x + 20, y, label)]
+    body += ['<circle class="g" cx="496" cy="325" r="5"/><circle class="k" cx="496" cy="325" r="6"/>', text(510, 330, "Party or committee leader")]
+    save("politicians-ai-us-seats-2026-12.svg", 400, "Seats in the incoming US Congress by position on limits to frontier AI", "; ".join(desc), body)
+    return n_side
 
 def states(people):
     c, s = 56, 3
@@ -123,7 +142,7 @@ def states(people):
     save("politicians-ai-us-states-2026-12.svg", int(y + 46), "Members of the incoming Congress who back at least one limit on frontier AI, by state", "; ".join(desc), body)
 
 LADDER = [("ban", "Ban superintelligence"), ("pause", "Pause"), ("rsi", "Limit AI building AI"), ("power", "Power to stop"), ("rules", "Safety rules"),
-          ("treaty", "Deal between countries"), ("unspecified", "Concerned, no measure named"), ("opposes", "Against new rules")]
+          ("treaty", "Deal between countries"), ("unspecified", "Concerned, no measure named"), ("against", "Against a pause or new rules")]
 
 def ladder(who):
     """who: list of (label, got) for senior figures; each is placed once: against limits, or at the furthest-reaching thing they back."""
@@ -131,9 +150,10 @@ def ladder(who):
     for a, label in LADDER:
         here = []
         for n, got in who:
-            top = "opposes" if "opposes" in got else next((k for k, _ in LADDER if k in got), None)
+            against = OPPOSED & set(got)
+            top = "against" if against and not set(got) & LIMITS or "norules" in got else next((k for k, _ in LADDER if k in got), None)
             if top == a:
-                here.append((n, got[a]))
+                here.append((n, got[a] if a in got else min((got[k] for k in against), key=["stated", "reading"].index)))
         if not here:
             continue
         body.append(text(20, y, label, "t f s n"))
@@ -141,7 +161,7 @@ def ladder(who):
         for i in range(0, len(here), 2):
             for k, (n, st) in enumerate(here[i:i + 2]):
                 x = 28 + k * 350
-                cls = "o" if st == "reading" else "m" if a in ("opposes", "unspecified") else "a"
+                cls = "o" if st == "reading" else "c" if a == "against" else "m" if a == "unspecified" else "a"
                 body += [f'<circle class="{cls}" cx="{x}" cy="{y - 5}" r="6"/>', text(x + 15, y, n, "t f n")]
             y += 27
         body.append(f'<path class="r" d="M20 {y - 9}H700"/>')
@@ -158,9 +178,9 @@ SENIOR = [("Bernie Sanders", "Bernie Sanders, US"), ("Abdul El-Sayed", "Abdul El
           ("Pete Buttigieg", "Pete Buttigieg, US"), ("Andy Burnham", "Andy Burnham, UK"), ("Emmanuel Macron", "Emmanuel Macron, France"), ("Friedrich Merz", "Friedrich Merz, Germany"), ("Pedro Sánchez", "Pedro Sánchez, Spain"),
           ("Mark Carney", "Mark Carney, Canada"), ("Anthony Albanese", "Anthony Albanese, Australia"), ("Lawrence Wong", "Lawrence Wong, Singapore"), ("Cyril Ramaphosa", "Cyril Ramaphosa, South Africa"),
           ("Recep Tayyip Erdoğan", "R. T. Erdoğan, Türkiye"), ("Chuck Schumer", "Chuck Schumer, US"), ("Xi Jinping", "Xi Jinping, China"), ("Takaichi Sanae", "Takaichi Sanae, Japan"),
-          ("Donald Trump", "Donald Trump, US"), ("Javier Milei", "Javier Milei, Argentina")]
+          ("Donald Trump", "Donald Trump, US"), ("Scott Bessent", "Scott Bessent, US"), ("Mike Johnson", "Mike Johnson, US"), ("Ted Cruz", "Ted Cruz, US"), ("Javier Milei", "Javier Milei, Argentina"), ("Ben Spencer", "Ben Spencer, UK")]
 
 def draw_all(sitting, everyone):
-    world_map(); europe_map(); congress(sitting); states(sitting)
+    world_map(); europe_map(); states(sitting)
     got = {p["name"]: p["got"] for p in everyone}
     ladder([(label, got[n]) for n, label in SENIOR])

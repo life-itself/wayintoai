@@ -1,6 +1,6 @@
 ---
 title: "Politicians on AI limits: the rest of the world"
-description: "Which leaders in Asia, the Americas outside the US, Africa and the Gulf support limits on frontier AI, with a source for each."
+description: "Which leaders in Asia, the Americas outside the US, Africa and the Gulf support or oppose limits on frontier AI, with a source for each."
 created: 2026-12-24
 date: 2026-12-24
 tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintelligence, international-agreement]
@@ -10,7 +10,7 @@ tags: [moc, ai-policy, politics, china, singapore, canada, australia, superintel
 
 **In short:** We found no national leader outside the US and Europe who asks for a pause on frontier AI. Several want required safety tests and a shared international body. The strongest calls come from members of parliament in Canada, for a ban on superintelligence, and Australia, for a ban on unsafe AI building AI.
 
-This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-europe|European politicians]].
+This is part of [[moc-politicians-ai-pause|Where politicians stand on limiting AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-europe|European politicians]].
 
 ## What stands out
 
@@ -58,7 +58,16 @@ This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. 
 
 **Concerned, but no specific limit:** [Xi Jinping](/ref/politicians-ai-world#xi-jinping-china) (China), [Josephine Teo](/ref/politicians-ai-world#josephine-teo-singapore) (Singapore), [Takaichi Sanae](/ref/politicians-ai-world#takaichi-sanae-japan) (Japan), [Ishaq Dar](/ref/politicians-ai-world#ishaq-dar-pakistan) (Pakistan).
 
-**Against slowing AI, or against new rules:** [Bae Kyung-hoon](/ref/politicians-ai-world#bae-kyung-hoon-south-korea) (South Korea), [Javier Milei](/ref/politicians-ai-world#javier-milei-argentina) (Argentina), [Bola Tinubu](/ref/politicians-ai-world#bola-tinubu-nigeria) (Nigeria). Bola Tinubu is our reading. Bae Kyung-hoon rejects a slowdown but wants safety rules.
+## Who is openly against
+
+Against a pause, or against new binding rules on AI developers. Same marks as above. Bae Kyung-hoon rejects a slowdown but also asks for "properly working brakes".
+
+| Who | Against a pause | Against binding rules | But backs |
+|---|:-:|:-:|---|
+| [Ximena Lincolao, Chile](/ref/politicians-ai-world#ximena-lincolao-chile) |  | ○ |  |
+| [Javier Milei, Argentina](/ref/politicians-ai-world#javier-milei-argentina) |  | ● |  |
+| [Federico Sturzenegger, Argentina](/ref/politicians-ai-world#federico-sturzenegger-argentina) |  | ● |  |
+| [Bae Kyung-hoon, South Korea](/ref/politicians-ai-world#bae-kyung-hoon-south-korea) | ● |  |  |
 
 ## The evidence
 
@@ -68,9 +77,18 @@ This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. 
 
 President.
 
-**Opposes or resists limits**
+**Against binding rules**
 
 - 15 Dec 2026, [G20 speech, quoted by La Capital](https://www.lacapitalmdp.com/milei-en-el-g20-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva/): "We are not going to regulate artificial intelligence pre-emptively"
+  - Our translation.
+
+#### Federico Sturzenegger (Argentina)
+
+Minister of Deregulation.
+
+**Against binding rules**
+
+- 18 Jun 2026, [Interview with Bloomberg Línea](https://www.bloomberglinea.com/latinoamerica/argentina/la-respuesta-de-sturzenegger-a-harari-sobre-la-ia-y-el-desafio-de-atraer-a-tesla-a-la-argentina/): "let's not regulate out of fears about what we think could have happened; let's regulate if we have a problem"
   - Our translation.
 
 ### Armenia
@@ -177,13 +195,24 @@ Joint campaign statement.
 - 28 May 2026, [Supporters listed by the campaign group ControlAI](https://controlai.com/canada-statement/en): "Canada should negotiate an international "trust but verify" regime to prohibit the development of superintelligent AI."
   - 11 MPs and 11 senators, from several parties; one MP signed for the whole Bloc Québécois. The list also has four former MPs. The date is the campaign's launch, and some signed later.
 
+### Chile
+
+#### Ximena Lincolao (Chile)
+
+Science Minister.
+
+**Against binding rules (our reading)**
+
+- 15 Dec 2026, [El Mercurio interview, quoted by Bloomberg Línea](https://www.bloomberglinea.com/latinoamerica/chile/gobierno-de-kast-propone-una-regulacion-mas-flexible-de-ia-para-atraer-inversiones-a-chile/): "we have to move away from the models that hold back innovation"
+  - *Our reading:* Is replacing a stricter AI bill with a lighter one, which still gives regulators a role. Our translation.
+
 ### China
 
 #### Xi Jinping (China)
 
 President.
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 15 Dec 2026, [G20 speech, Xinhua text](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html): "Whether artificial intelligence or superintelligence, it should uphold a people-centred, good-oriented approach, and we must ensure it always remains a controllable and trustworthy tool of humanity"
   - Our translation.
@@ -207,7 +236,7 @@ President.
 
 Prime Minister.
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 9 Nov 2026, [ASCII report of a Paris meeting on AI](https://weekly.ascii.jp/elem/000/004/450/4450281/): ""Loss of control" is a security issue"
   - The reporter's summary, in our translation. Japan did not sign the meeting's safety declaration.
@@ -245,24 +274,13 @@ Prime Minister.
 - 28 Oct 2026, [A Call for Control of Frontier AI Models, joint statement (PDF)](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf): "Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation"
   - *Our reading:* The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.
 
-### Nigeria
-
-#### Bola Tinubu (Nigeria)
-
-President.
-
-**Opposes or resists limits**
-
-- 24 Sep 2026, [UN speech, read by the Vice-President](https://von.gov.ng/full-text-president-tinubus-address-to-81st-unga/): "We refuse to surrender our technological future to paranoia."
-  - *Our reading:* Resists alarm about AI, but names no limit to reject.
-
 ### Pakistan
 
 #### Ishaq Dar (Pakistan)
 
 Deputy Prime Minister and Foreign Minister.
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 23 Sep 2026, [Tech Policy Press](https://techpolicy.press/what-nonwestern-governments-said-about-ai-at-the-un): "Pacing must not become a new form of gatekeeping"
   - Takes calls to slow AI seriously, but fears they could shut poorer countries out.
@@ -314,7 +332,7 @@ Foreign Minister.
 
 Minister for Digital Development.
 
-**Wants action, measure not named**
+**Wants some action, measure not named**
 
 - 6 Oct 2026, [Written reply to parliament, quoted by People Matters](https://sea.peoplemattersglobal.com/amp/news/ai-and-emerging-tech/singapore-government-reports-no-rogue-ai-attacks-urges-stronger-safeguards-52592): "work internationally on measures to address severe risks as the evidence develops"
 
@@ -335,7 +353,7 @@ President.
 
 Deputy Prime Minister and Science Minister.
 
-**Opposes or resists limits**
+**Against a pause**
 
 - 16 Sep 2026, [Social media post, quoted by Money Today](https://www.mt.co.kr/tech/2026/09/16/2026091614251387010): "We cannot afford to slow the pace of AI now"
   - Rejects a slowdown, not safety rules: also asks for "properly working brakes". Our translation.

@@ -1,28 +1,30 @@
 ---
-title: "US politicians who want limits on AI"
-description: "Which members of Congress, governors and other US politicians support limits on frontier AI, and what each one asks for."
+title: "Where US politicians stand on limiting AI"
+description: "Which members of Congress, governors and other US politicians support or oppose limits on frontier AI, and what each one asks for."
 created: 2026-12-24
 date: 2026-12-24
 tags: [moc, ai-policy, ai-pause, politics, us-politics, superintelligence, regulation]
 ---
 
-# US politicians who want limits on AI
+# Where US politicians stand on limiting AI
 
 **In short:** {{n_sitting}} members of the Congress that starts on 3 January 2027 back at least one specific limit on the most powerful AI. Only {{n_pause}} back a pause and {{n_ban}} a ban on superintelligence, none of them Republican. Two ideas have real support in both parties: safety rules ({{n_rules}} members) and a power for government to stop a dangerous model ({{n_power}}).
 
-This is the US part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. Every name links to [[politicians-ai-us-evidence|the evidence page]], with quotes, dates and sources.
+**On the other side**, {{n_against}} members of the new Congress are openly against a pause or against binding rules, and back no limit we could find. President Trump and several of his senior AI officials also reject a pause.
+
+This is the US part of [[moc-politicians-ai-pause|Where politicians stand on limiting AI]]. Every name links to [[politicians-ai-us-evidence|the evidence page]], with quotes, dates and sources.
 
 ## What Congress supports
 
 ![Bar chart of members of the incoming Congress by the kind of AI limit they support](/assets/{{chart}})
 
-*Members of the Congress starting 3 January 2027, out of 535, by what they have said or sponsored up to 24 December 2026. R is Republicans. One person can support several. Includes a few statements we had to interpret, marked ○ in the tables below.*
+*Members of the Congress starting 3 January 2027, out of 535, by what they have said or sponsored up to 25 December 2026. R is Republicans. One person can support several. Includes a few statements we had to interpret, marked ○ in the tables below.*
 
-### How far that is from a majority
+### For and against, seat by seat
 
-![Two half circles of dots, one per seat, showing how many members of the incoming Senate and House back a pause or ban, another limit, or none we could find](/assets/politicians-ai-us-seats-2026-12.svg)
+![Two half circles of dots, one per seat, showing how many members of the incoming Senate and House back a pause or ban, back another limit, are against, or have no clear position](/assets/politicians-ai-us-seats-2026-12.svg)
 
-*One dot per seat. {{n_senate}} of 100 senators and {{n_house}} of 435 House members back at least one limit. Seats are ordered by support, not by party. "None found" means we found no public support, not that they object.*
+*One dot per seat, ordered by position and not by party. {{n_senate}} of 100 senators and {{n_house}} of 435 House members back at least one limit. Four members who reject a pause but back another limit are in light blue. A ring marks a party or committee leader. Grey means we found no clear position either way. [Open the chart on its own](/assets/politicians-ai-us-seats-2026-12.svg) to hover over a dot and see who it is.*
 
 ### By state
 
@@ -67,7 +69,20 @@ No Republican in Congress has backed a pause or a ban on superintelligence. {{r_
 - **[Jay Obernolte](/ref/politicians-ai-us-evidence#rep-jay-obernolte-r-ca)** co-wrote the first FRONTIER Act, which lets the Commerce Secretary suspend one.
 - **[Celeste Maloy](/ref/politicians-ai-us-evidence#rep-celeste-maloy-r-ut)** goes furthest. The draft SAFE AI Act would also let a regulator limit how fast AI abilities grow.
 - **[Jim Banks](/ref/politicians-ai-us-evidence#sen-jim-banks-r-in)** wants Commerce to be able to order a lab to stop a dangerous activity for 30 days at a time.
-- **[Ted Cruz](/ref/politicians-ai-us-evidence#sen-ted-cruz-r-tx)**, **[Ted Budd](/ref/politicians-ai-us-evidence#sen-ted-budd-r-nc)**, **[Rand Paul](/ref/politicians-ai-us-evidence#sen-rand-paul-r-ky)** and **[Mike Johnson](/ref/politicians-ai-us-evidence#rep-mike-johnson-r-la)** have opposed a pause or blocked bills. Cruz and Johnson leave room for some guardrails.
+- **[Dave McCormick](/ref/politicians-ai-us-evidence#sen-dave-mccormick-r-pa)** wants AI companies to be legally liable for catastrophic harm. He and Democrat [John Fetterman](/ref/politicians-ai-us-evidence#sen-john-fetterman-d-pa) both reject a pause.
+- **Against:** see [who is openly against](/ref/politicians-ai-us#who-is-openly-against).
+
+## Who is openly against
+
+{{n_nopause}} members of the new Congress have rejected a pause and {{n_norules}} have resisted binding rules on AI developers. The usual reason is that China would not stop. John Fetterman is the only Democrat.
+
+Many of them still accept some guardrails, shown in the last column. "Leaving" means out of Congress from January.
+
+{{opposes}}
+
+**Outside Congress:**
+
+{{opposes_other}}
 
 ## The main bills
 

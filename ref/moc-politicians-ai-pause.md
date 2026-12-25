@@ -1,14 +1,14 @@
 ---
-title: "Politicians who want limits on AI"
-description: "Which senior politicians around the world support limits on frontier AI, and what each one asks for."
+title: "Where politicians stand on limiting AI"
+description: "Which senior politicians around the world support or oppose limits on frontier AI, and what each one asks for."
 created: 2026-12-09
-updated: 2026-12-24
+updated: 2026-12-25
 tags: [moc, ai-pause, ai-policy, politics, us-politics, uk-politics, superintelligence, regulation]
 newsletter_sent: 2026-12-16
 newsletter_url: https://wayintoai.com/weekly/2026-w51
 ---
 
-# Politicians who want limits on AI
+# Where politicians stand on limiting AI
 
 **In short:** We have found no head of government who demands a pause on frontier AI. What many do back is safety testing: leaders and ministers of 37 countries have signed a joint call for it. The US, China and the UK have not. Calls for a pause or ban come from members of parliaments, above all in the US Congress and the UK.
 
@@ -16,9 +16,9 @@ This page covers the most senior figures. The full lists, with evidence for ever
 
 ## Where senior politicians stand
 
-![Senior politicians grouped by the furthest-reaching limit on AI they back, from banning superintelligence to opposing new rules](/assets/politicians-ai-where-leaders-stand-2026-12.svg)
+![Senior politicians grouped by the furthest-reaching limit on AI they back, from banning superintelligence to opposing a pause or new rules](/assets/politicians-ai-where-leaders-stand-2026-12.svg)
 
-*Each person appears once, at the furthest-reaching limit we found. Most back others too. A selection of senior figures, up to 24 December 2026.*
+*Each person appears once, at the furthest-reaching limit we found. Most back others too. A selection of senior figures, up to 25 December 2026.*
 
 ## The joint call
 
@@ -79,6 +79,22 @@ In the UK, Labour MP [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-k
 | [Anthony Albanese](/ref/politicians-ai-world#anthony-albanese-australia), Prime Minister of Australia | No | Required safety protections for frontier AI companies, not yet law; signed the joint call |
 | [Lawrence Wong](/ref/politicians-ai-world#lawrence-wong-singapore), Prime Minister of Singapore | No | Guardrails, but also faster adoption; signed the joint call |
 | [Javier Milei](/ref/politicians-ai-world#javier-milei-argentina), President of Argentina | Opposes | "We are not going to regulate artificial intelligence pre-emptively" |
+
+## Who is openly against
+
+The usual argument is that China will not stop, so the US and its allies must not either.
+
+| Who | What they reject | In their words |
+|---|---|---|
+| [President Donald Trump (R)](/ref/politicians-ai-us-evidence#donald-trump-r) | A pause, and new rules | The only guardrail needed is "a STRONG AND SMART (High IQ!) PRESIDENT" |
+| [Scott Bessent (R)](/ref/politicians-ai-us-evidence#scott-bessent-r), US Treasury Secretary | A pause | "We can't pause" |
+| [Michael Kratsios (R)](/ref/politicians-ai-us-evidence#michael-kratsios-r), White House science adviser | A pause, and global rules | Rapid progress "is not a reason to pause" |
+| [Rep. Mike Johnson (R)](/ref/politicians-ai-us-evidence#rep-mike-johnson-r-la), House Speaker until 3 January | A pause, and heavy regulation | "They can self-police. They can self-regulate." |
+| [Sen. Ted Cruz (R)](/ref/politicians-ai-us-evidence#sen-ted-cruz-r-tx), who chairs the Senate committee on technology until January | A pause | "That is an impossible endeavor" |
+| [Javier Milei](/ref/politicians-ai-world#javier-milei-argentina), President of Argentina | New rules in advance | "We are not going to regulate artificial intelligence pre-emptively" |
+| [Ben Spencer](/ref/politicians-ai-europe#ben-spencer-united-kingdom), UK Conservative spokesperson on AI | Regulating AI itself | "I genuinely do not understand what regulating AI means" |
+
+Some of them accept narrower steps. Trump has talked about guardrails with China, and Johnson has asked for "some oversight". The full lists are on the [US](/ref/politicians-ai-us#who-is-openly-against), [Europe](/ref/politicians-ai-europe#who-is-openly-against) and [rest of the world](/ref/politicians-ai-world#who-is-openly-against) pages.
 
 ## Business leaders asking government to act
 

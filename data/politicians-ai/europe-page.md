@@ -1,6 +1,6 @@
 ---
 title: "European politicians on AI limits"
-description: "Which leaders, ministers and members of parliament in the EU, the UK and the rest of Europe support limits on frontier AI, with a source for each."
+description: "Which leaders, ministers and members of parliament in the EU, the UK and the rest of Europe support or oppose limits on frontier AI, with a source for each."
 created: 2026-12-24
 date: 2026-12-24
 tags: [moc, ai-policy, ai-pause, politics, eu, uk-politics, superintelligence, international-agreement]
@@ -10,7 +10,7 @@ tags: [moc, ai-policy, ai-pause, politics, eu, uk-politics, superintelligence, i
 
 **In short:** European leaders mostly want required safety tests and an international agreement, not a pause. We found no European head of government who demands a pause. Clear calls for one come from the UK's Liberal Democrats, the Conservative MP John Hayes, Rupert Lowe of Restore Britain, and Germany's Greens.
 
-This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-world|the rest of the world]].
+This is part of [[moc-politicians-ai-pause|Where politicians stand on limiting AI]]. See also [[politicians-ai-us|US politicians]] and [[politicians-ai-world|the rest of the world]].
 
 ## What stands out
 
@@ -36,7 +36,11 @@ This is part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. 
 
 **Concerned, but no specific limit:** {{vague}}.
 
-**Resists a pause or new laws for now:** {{opposes}}.
+## Who is openly against
+
+Against a pause, or against new binding rules on AI developers. Same marks as above.
+
+{{opposes}}
 
 ## The evidence
 

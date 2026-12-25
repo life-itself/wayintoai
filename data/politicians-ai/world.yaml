@@ -14,7 +14,7 @@
 - {name: Takaichi Sanae, office: Prime Minister, country: Japan, entries: [
     {date: 2026-11-09, where: "ASCII report of a Paris meeting on AI", url: "https://weekly.ascii.jp/elem/000/004/450/4450281/", quote: "\"Loss of control\" is a security issue", original: "「制御の喪失」が安全保障上の課題になる", asks: [unspecified], note: "The reporter's summary, in our translation. Japan did not sign the meeting's safety declaration."}]}
 - {name: Bae Kyung-hoon, office: Deputy Prime Minister and Science Minister, country: South Korea, entries: [
-    {date: 2026-09-16, where: "Social media post, quoted by Money Today", url: "https://www.mt.co.kr/tech/2026/09/16/2026091614251387010", quote: "We cannot afford to slow the pace of AI now", original: "우리는 지금 AI의 속도를 늦출 여유가 없다", asks: [opposes], note: "Rejects a slowdown, not safety rules: also asks for \"properly working brakes\". Our translation."}]}
+    {date: 2026-09-16, where: "Social media post, quoted by Money Today", url: "https://www.mt.co.kr/tech/2026/09/16/2026091614251387010", quote: "We cannot afford to slow the pace of AI now", original: "우리는 지금 AI의 속도를 늦출 여유가 없다", asks: [nopause], note: "Rejects a slowdown, not safety rules: also asks for \"properly working brakes\". Our translation."}]}
 - {name: Mark Carney, office: Prime Minister, country: Canada, entries: [
     {date: 2026-12-10, where: "News conference, BNN Bloomberg", url: "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/10/carney-says-ai-poses-existential-risk-that-must-be-managed/", quote: "if those who are most informed have the concern … that AI can lead to risks, whether through creation of biohazards, other manifestations of those risks, you have to take them seriously. Canada takes that seriously.", asks: [unspecified], note: "At the G20 days later, [pitched a global \"technology stability board\"](https://thelogic.co/briefing/carney-pitches-global-ai-watchdog-as-world-leaders-warn-of-catastrophe/)."},
     {joint: call}]}
@@ -36,15 +36,13 @@
 - {name: Six more independent MPs and senators, office: "David Pocock, Allegra Spender, Zali Steggall, Andrew Wilkie, Monique Ryan and Nicolette Boele", country: Australia, entries: [
     {joint: ausletter}]}
 - {name: Javier Milei, office: President, country: Argentina, entries: [
-    {date: 2026-12-15, where: "G20 speech, quoted by La Capital", url: "https://www.lacapitalmdp.com/milei-en-el-g20-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva/", quote: "We are not going to regulate artificial intelligence pre-emptively", original: "no vamos a regular la inteligencia artificial de manera preventiva", asks: [opposes], note: "Our translation."}]}
+    {date: 2026-12-15, where: "G20 speech, quoted by La Capital", url: "https://www.lacapitalmdp.com/milei-en-el-g20-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva/", quote: "We are not going to regulate artificial intelligence pre-emptively", original: "no vamos a regular la inteligencia artificial de manera preventiva", asks: [norules], note: "Our translation."}]}
 - {name: Recep Tayyip Erdoğan, office: President, country: Türkiye, entries: [
     {date: 2026-09-22, where: "UN General Assembly, transcript of interpretation", url: "https://www.rev.com/transcripts/2026-united-nations-general-assembly-day-one", quote: "It is long overdue now to establish a common international legal framework for AI.", asks: [treaty], note: "About AI in general, not loss of control."}]}
 - {name: Hakan Fidan, office: Foreign Minister, country: Türkiye, entries: [{joint: call}]}
 - {name: Kassym-Jomart Tokayev, office: President, country: Kazakhstan, entries: [{joint: call}]}
 - {name: William Ruto, office: President, country: Kenya, entries: [{joint: call}]}
 - {name: Cyril Ramaphosa, office: President, country: South Africa, entries: [{joint: call}]}
-- {name: Bola Tinubu, office: President, country: Nigeria, entries: [
-    {date: 2026-09-24, where: "UN speech, read by the Vice-President", url: "https://von.gov.ng/full-text-president-tinubus-address-to-81st-unga/", quote: "We refuse to surrender our technological future to paranoia.", asks: [opposes], reading: "Resists alarm about AI, but names no limit to reject."}]}
 - {name: Ishaq Dar, office: Deputy Prime Minister and Foreign Minister, country: Pakistan, entries: [
     {date: 2026-09-23, where: "Tech Policy Press", url: "https://techpolicy.press/what-nonwestern-governments-said-about-ai-at-the-un", quote: "Pacing must not become a new form of gatekeeping", asks: [unspecified], note: "Takes calls to slow AI seriously, but fears they could shut poorer countries out."}]}
 - {name: Abdullah bin Zayed Al Nahyan, office: Deputy Prime Minister and Foreign Minister, country: United Arab Emirates, entries: [{joint: call}]}
@@ -56,3 +54,7 @@
 - {name: Nyam-Osor Uchral, office: Prime Minister, country: Mongolia, entries: [{joint: call, date: 2026-10-28}]}
 - {name: Keiko Fujimori, office: President, country: Peru, entries: [{joint: call, date: 2026-12-03}]}
 - {name: Julius Maada Bio, office: President, country: Sierra Leone, entries: [{joint: call, date: 2026-09-23}]}
+- {name: Federico Sturzenegger, office: Minister of Deregulation, country: Argentina, entries: [
+    {date: 2026-06-18, where: "Interview with Bloomberg Línea", url: "https://www.bloomberglinea.com/latinoamerica/argentina/la-respuesta-de-sturzenegger-a-harari-sobre-la-ia-y-el-desafio-de-atraer-a-tesla-a-la-argentina/", quote: "let's not regulate out of fears about what we think could have happened; let's regulate if we have a problem", original: "no regulemos por los miedos que pensamos de lo que pudo ocurrir; regulemos si tenemos un problema", asks: [norules], note: "Our translation."}]}
+- {name: Ximena Lincolao, office: Science Minister, country: Chile, entries: [
+    {date: 2026-12-15, where: "El Mercurio interview, quoted by Bloomberg Línea", url: "https://www.bloomberglinea.com/latinoamerica/chile/gobierno-de-kast-propone-una-regulacion-mas-flexible-de-ia-para-atraer-inversiones-a-chile/", quote: "we have to move away from the models that hold back innovation", original: "tenemos que alejarnos de los modelos que frenan la innovacion", asks: [norules], reading: "Is replacing a stricter AI bill with a lighter one, which still gives regulators a role. Our translation."}]}

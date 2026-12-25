@@ -10,7 +10,7 @@
   office: "Business Secretary"
   country: "United Kingdom"
   entries:
-    - {date: 2026-12-06, where: "LBC interview", url: "https://www.lbc.co.uk/article/uk-brakes-ai-domestic-legislation-business-secretary-5Hjdp5F_2/", quote: "I don't think that is possible", asks: [opposes], note: "Asked if the UK could push for a global pause. Added: \"I'm not ruling it out\" for the future."}
+    - {date: 2026-12-06, where: "LBC interview", url: "https://www.lbc.co.uk/article/uk-brakes-ai-domestic-legislation-business-secretary-5Hjdp5F_2/", quote: "I don't think that is possible", asks: [nopause], reading: "Says a pause is not possible, not that it would be wrong. Asked if the UK could push for a global pause. Added: \"I'm not ruling it out\" for the future."}
 - name: "Kanishka Narayan"
   office: "AI minister"
   country: "United Kingdom"
@@ -219,3 +219,23 @@
   country: United Kingdom
   entries:
     - {date: 2026-09-10, where: "Anadolu Agency, on the Green Party plan", url: "https://aa.com.tr/en/europe/uk-green-party-proposes-5-point-plan-to-tighten-ai-regulation/4052925", quote: "Greens want strong regulation of AI, with clear safeguards against harmful uses and proper democratic accountability.", asks: [rules]}
+- name: "Ben Spencer"
+  office: "Conservative spokesperson on AI"
+  country: "United Kingdom"
+  entries:
+    - {date: 2026-11-19, where: "Hansard, House of Commons", url: "https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x", quote: "I genuinely do not understand what regulating AI means, any more than I can understand regulating calculus or relativity.", check: "https://hansard-api.parliament.uk/debates/debate/950A02CE-0D7C-4572-ACF6-11B7E5A8D258.json", asks: [norules], note: "Wants to regulate harms, \"not the technology or tools used\"."}
+- name: "Roland Lescure"
+  office: "Finance Minister"
+  country: "France"
+  entries:
+    - {date: 2026-09-16, where: "Reuters interview, via Global Banking and Finance", url: "https://www.globalbankingandfinance.com/calls-slow-down-ai-development-serve-interests-us-ai-leaders/", quote: "I can clearly see that the calls to slow down are now coming from those at the top of the class", asks: [nopause], reading: "Dismisses the American labs' call to slow down as self-interest. Does not discuss a pause that applies to everyone."}
+- name: "Arba Kokalari"
+  office: "Member of the European Parliament, European People's Party"
+  country: "Sweden"
+  entries:
+    - {date: 2026-10-22, where: "European Parliament debate", url: "https://www.europarl.europa.eu/doceo/document/CRE-10-2026-10-22-ITM-002_EN.html", quote: "I think it's really out of scope to ask for more bureaucracy, more regulation when European start-ups are fighting with the Chinese and Americans on who can build the best AI products", check: "https://data.europarl.europa.eu/api/v2/speeches/MTG-PL-2026-10-22-OTH-2017100464695?format=application%2Fld%2Bjson&include-output=xml_fragment", asks: [norules], note: "Against adding rules to the AI Act, not against the AI Act: also said its rules \"need to be implemented properly\"."}
+- name: "András László"
+  office: "Member of the European Parliament, Patriots for Europe"
+  country: "Hungary"
+  entries:
+    - {date: 2026-10-22, where: "European Parliament debate", url: "https://www.europarl.europa.eu/doceo/document/CRE-10-2026-10-22-ITM-002_EN.html", quote: "Instead of special compliance rules for AI companies, we should have special exemptions on compliance and regulations for AI start-ups", check: "https://data.europarl.europa.eu/api/v2/speeches/MTG-PL-2026-10-22-OTH-2017100464699?format=application%2Fld%2Bjson&include-output=xml_fragment", asks: [norules], note: "About the burden on start-ups. Did not discuss frontier risks."}

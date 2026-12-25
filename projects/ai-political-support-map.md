@@ -14,6 +14,7 @@ status_notes:
 - "2026-12-24: Drafted from Rufus's request."
 - "2026-12-24: Rufus: split into sub-pages. World overview for top-level figures only; a page for the US centred on Congress, where law gets passed, with governors secondary; then the EU; then South-East Asia and others. Use videos and posts on X as evidence, not just official statements. Link to sources; no need to keep our own copies. Prominent people outside politics are a separate project, stubbed for later."
 - "2026-12-24: Published on wayintoai.com after a full check of every entry by separate reviewers. Added maps and charts."
+- "2026-12-25: Rufus: also track politicians who actively oppose a pause or back unrestricted AI development, since the seat chart showed most people as unknown. Added, with two positions kept apart: against a pause, and against binding rules. Party and committee leaders have a ring in the seat chart. For a later round: charts you can hover over inside the page, not only when opened on their own."
 ---
 
 # Who in politics backs limits on AI, and what they are asking for
@@ -50,7 +51,7 @@ Both of those cover Congress only. The gap we fill is **what people are asking f
 
 **Out:** positions only about deepfakes, child safety, copyright or jobs. Chip export bills count only when the person links them to AI safety, because most are about competing with China. Losing candidates, former leaders and business leaders are out.
 
-**Opponents:** the pages are about support. We also record the position of heads of government and legislative leaders when they oppose limits, because they decide what passes.
+**Opponents:** in, on the same standard of evidence. A person counts as against a pause if they have rejected a pause, moratorium or slowdown, and as against binding rules if they have resisted new legal duties on AI developers. Praise for AI, or wanting to beat China, is not enough. We always show any limit they do back.
 
 ## What they are asking for: the categories
 

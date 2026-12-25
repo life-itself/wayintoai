@@ -23,7 +23,8 @@ ASKS = collections.OrderedDict([
     ("chips", ("Chips", "Chip controls")),
     ("datacentres", ("Data centres", "Data centre pause")),
 ])
-OTHER = {"unspecified": "Wants action, measure not named", "opposes": "Opposes or resists limits"}
+OPP = collections.OrderedDict([("nopause", "Against a pause"), ("norules", "Against binding rules")])
+OTHER = {"unspecified": "Wants some action, measure not named", **OPP}
 CHART = "politicians-ai-us-asks-2026-12.svg"
 load = lambda f: yaml.safe_load((HERE / f).read_text()) if (HERE / f).exists() else []
 TITLE = {"senate": "Sen.", "house": "Rep."}
@@ -75,9 +76,18 @@ def grid(people):
         out.append(f"| [{name}](/ref/politicians-ai-us-evidence#{slug(heading(p))}) | " + " | ".join(cells) + " |")
     return "\n".join(out)
 
+def opp_grid(people, link, label):
+    """Table of people against a pause or binding rules, with any limit they do back."""
+    out = ["| Who | Against a pause | Against binding rules | But backs |", "|---|:-:|:-:|---|"]
+    for p in sorted((p for p in people if set(p["got"]) & set(OPP)), key=lambda p: ("norules" not in p["got"], "nopause" not in p["got"], p["name"].split()[-1])):
+        cells = [{"stated": "●", "reading": "○"}.get(p["got"].get(a), "") for a in OPP]
+        backs = ", ".join((s.lower() if s[:2] != "AI" else "limits on AI building AI") + (" (our reading)" if p["got"][a] == "reading" else "") for a, (s, _) in ASKS.items() if a in p["got"])
+        out.append(f"| [{label(p)}]({link(p)}) | " + " | ".join(cells) + f" | {backs or ('some guardrails, not specified' if 'unspecified' in p['got'] else '')} |")
+    return "\n".join(out)
+
 def evidence(p, region=False):
     got = [n + (" (our reading)" if p["got"][a] == "reading" else "") for a, (_, n) in ASKS.items() if a in p["got"]]
-    got += [v for k, v in OTHER.items() if k in p["got"]]
+    got += [v + (" (our reading)" if p["got"][k] == "reading" else "") for k, v in OTHER.items() if k in p["got"]]
     out = [f"### {p['name']} ({p['country']})" if region else f"### {heading(p)}", ""]
     if p.get("office"):
         out += [f"{p['office']}.", ""]
@@ -106,11 +116,11 @@ def region(key, slugname):
     for p in sorted((p for p in people if set(p["got"]) & set(ASKS)), key=lambda p: (order(p)[:2], p["country"], p["name"])):
         cells = [{"stated": "●", "reading": "○"}.get(p["got"].get(a), "") for a in used]
         rows.append(f"| [{p['name']}](/ref/{slugname}#{slug(head(p))}), {p['country']} | " + " | ".join(cells) + " |")
-    lst = lambda k: ", ".join(f"[{p['name']}](/ref/{slugname}#{slug(head(p))}) ({p['country']})" for p in people if k in p["got"])
+    lst = lambda k: ", ".join(f"[{p['name']}](/ref/{slugname}#{slug(head(p))}) ({p['country']})" for p in people if k in p["got"] and not set(p["got"]) & set(OPP))
     body = []
     for c in sorted({p["country"] for p in people}):
         body += [f"### {c}", ""] + [evidence(p, region=True).replace("### ", "#### ", 1) for p in people if p["country"] == c]
-    ctx = {"grid": "\n".join(rows), "opposes": lst("opposes"), "vague": lst("unspecified"), "evidence": "\n".join(body)}
+    ctx = {"grid": "\n".join(rows), "opposes": opp_grid(people, lambda p: f"/ref/{slugname}#{slug(head(p))}", lambda p: f"{p['name']}, {p['country']}"), "vague": lst("unspecified"), "evidence": "\n".join(body)}
     text = (HERE / f"{key}-page.md").read_text()
     (ROOT / f"ref/{slugname}.md").write_text(re.sub(r"\{\{(\w+)\}\}", lambda m: ctx[m.group(1)], text))
     print(key, len(people), collections.Counter(a for p in people for a in p["got"]))
@@ -155,7 +165,7 @@ def main():
     counts = {a: (sum(a in p["got"] for p in sitting), sum(a in p["got"] and p["party"] == "R" for p in sitting)) for a in ASKS}
     chart(counts)
     names = lambda ps: ", ".join(f"[{heading(p)}](/ref/politicians-ai-us-evidence#{slug(heading(p))})" for p in sorted(ps, key=lambda p: p["name"].split()[-1]))
-    vague = [p for p in byg("senate") + byg("house") if "unspecified" in p["got"]]
+    vague = [p for p in byg("senate") + byg("house") if "unspecified" in p["got"] and not set(p["got"]) & set(OPP)]
     ctx = {
         "chart": CHART, "senate_grid": grid(byg("senate", A)), "house_grid": grid(byg("house", A)),
         "governor_grid": grid(byg("governor", A)), "national_grid": grid(byg("national", A)), "vague": names(vague),
@@ -165,6 +175,20 @@ def main():
     }
     for a, (t, r) in counts.items():
         ctx["n_" + a], ctx["r_" + a] = t, r
+    url = lambda p: f"/ref/politicians-ai-us-evidence#{slug(heading(p))}"
+    roles = {(r["name"], r["group"]): r for r in load("us-roles.yaml")}
+    members = [dict(p, label=heading(p), url="https://wayintoai.com" + url(p), role=roles.pop((p["name"], p["group"]), {}).get("role")) for p in byg("senate") + byg("house") if not p.get("leaving")]
+    members += [dict(r, got={}, label=heading(r)) for r in roles.values()]
+    print("leaders with no position:", ", ".join(r["name"] for r in roles.values()))
+    for g, (yes, no) in charts.congress(members).items():
+        ctx["against_" + g] = no
+        ctx["n_against"] = ctx.get("n_against", 0) + no
+        assert yes == ctx["n_" + g], (g, yes)
+    opp = [p for p in byg("senate") + byg("house") if not p.get("leaving")]
+    ctx["opposes"] = opp_grid(byg("senate") + byg("house"), url, heading)
+    ctx["opposes_other"] = opp_grid([p for p in people.values() if p["group"] not in TITLE], url, heading)
+    for a in OPP:
+        ctx["n_" + a] = sum(a in p["got"] for p in opp)
     fill = lambda t: re.sub(r"\{\{(\w+)\}\}", lambda m: str(ctx[m.group(1)]), t)
     (ROOT / "ref/politicians-ai-us.md").write_text(fill((HERE / "us-page.md").read_text()))
     sections = [("senate", "Senate"), ("house", "House of Representatives"), ("whitehouse", "White House"), ("governor", "Governors"), ("national", "National figures out of office"), ("ag", "Attorneys general"), ("state", "State legislators"), ("mayor", "Mayors")]

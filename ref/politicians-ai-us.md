@@ -1,28 +1,30 @@
 ---
-title: "US politicians who want limits on AI"
-description: "Which members of Congress, governors and other US politicians support limits on frontier AI, and what each one asks for."
+title: "Where US politicians stand on limiting AI"
+description: "Which members of Congress, governors and other US politicians support or oppose limits on frontier AI, and what each one asks for."
 created: 2026-12-24
 date: 2026-12-24
 tags: [moc, ai-policy, ai-pause, politics, us-politics, superintelligence, regulation]
 ---
 
-# US politicians who want limits on AI
+# Where US politicians stand on limiting AI
 
-**In short:** 89 members of the Congress that starts on 3 January 2027 back at least one specific limit on the most powerful AI. Only 18 back a pause and 14 a ban on superintelligence, none of them Republican. Two ideas have real support in both parties: safety rules (71 members) and a power for government to stop a dangerous model (54).
+**In short:** 91 members of the Congress that starts on 3 January 2027 back at least one specific limit on the most powerful AI. Only 18 back a pause and 14 a ban on superintelligence, none of them Republican. Two ideas have real support in both parties: safety rules (74 members) and a power for government to stop a dangerous model (54).
 
-This is the US part of [[moc-politicians-ai-pause|Politicians who want limits on AI]]. Every name links to [[politicians-ai-us-evidence|the evidence page]], with quotes, dates and sources.
+**On the other side**, 15 members of the new Congress are openly against a pause or against binding rules, and back no limit we could find. President Trump and several of his senior AI officials also reject a pause.
+
+This is the US part of [[moc-politicians-ai-pause|Where politicians stand on limiting AI]]. Every name links to [[politicians-ai-us-evidence|the evidence page]], with quotes, dates and sources.
 
 ## What Congress supports
 
 ![Bar chart of members of the incoming Congress by the kind of AI limit they support](/assets/politicians-ai-us-asks-2026-12.svg)
 
-*Members of the Congress starting 3 January 2027, out of 535, by what they have said or sponsored up to 24 December 2026. R is Republicans. One person can support several. Includes a few statements we had to interpret, marked ○ in the tables below.*
+*Members of the Congress starting 3 January 2027, out of 535, by what they have said or sponsored up to 25 December 2026. R is Republicans. One person can support several. Includes a few statements we had to interpret, marked ○ in the tables below.*
 
-### How far that is from a majority
+### For and against, seat by seat
 
-![Two half circles of dots, one per seat, showing how many members of the incoming Senate and House back a pause or ban, another limit, or none we could find](/assets/politicians-ai-us-seats-2026-12.svg)
+![Two half circles of dots, one per seat, showing how many members of the incoming Senate and House back a pause or ban, back another limit, are against, or have no clear position](/assets/politicians-ai-us-seats-2026-12.svg)
 
-*One dot per seat. 25 of 100 senators and 64 of 435 House members back at least one limit. Seats are ordered by support, not by party. "None found" means we found no public support, not that they object.*
+*One dot per seat, ordered by position and not by party. 27 of 100 senators and 64 of 435 House members back at least one limit. Four members who reject a pause but back another limit are in light blue. A ring marks a party or committee leader. Grey means we found no clear position either way. [Open the chart on its own](/assets/politicians-ai-us-seats-2026-12.svg) to hover over a dot and see who it is.*
 
 ### By state
 
@@ -76,26 +78,72 @@ Democrats take over both chambers on 3 January 2027. Reuters notes that new rule
 | [Chris Murphy (D-CT)](/ref/politicians-ai-us-evidence#sen-chris-murphy-d-ct) |  |  |  | ○ | ● |  |  |  |
 | [Senator-elect Chris Pappas (D-NH)](/ref/politicians-ai-us-evidence#senator-elect-chris-pappas-d-nh) |  |  |  | ● | ● |  |  |  |
 | [Adam Schiff (D-CA)](/ref/politicians-ai-us-evidence#sen-adam-schiff-d-ca) |  |  |  | ● | ● |  |  |  |
+| [Angus King (I-ME)](/ref/politicians-ai-us-evidence#sen-angus-king-i-me) |  |  |  |  | ● | ○ |  |  |
 | [Jon Ossoff (D-GA)](/ref/politicians-ai-us-evidence#sen-jon-ossoff-d-ga) |  |  |  |  | ● | ● |  |  |
 | [Marsha Blackburn (R-TN, leaving)](/ref/politicians-ai-us-evidence#sen-marsha-blackburn-r-tn-leaving) |  |  |  |  | ● |  |  |  |
 | [Richard Blumenthal (D-CT)](/ref/politicians-ai-us-evidence#sen-richard-blumenthal-d-ct) |  |  |  |  | ● |  |  |  |
 | [Maria Cantwell (D-WA)](/ref/politicians-ai-us-evidence#sen-maria-cantwell-d-wa) |  |  |  |  | ● |  |  |  |
+| [John Fetterman (D-PA)](/ref/politicians-ai-us-evidence#sen-john-fetterman-d-pa) |  |  |  |  | ● |  |  |  |
 | [Josh Hawley (R-MO)](/ref/politicians-ai-us-evidence#sen-josh-hawley-r-mo) |  |  |  |  | ● |  |  |  |
 | [John Kennedy (R-LA)](/ref/politicians-ai-us-evidence#sen-john-kennedy-r-la) |  |  |  |  | ● |  |  |  |
 | [Ed Markey (D-MA)](/ref/politicians-ai-us-evidence#sen-ed-markey-d-ma) |  |  |  |  | ● |  |  |  |
+| [Dave McCormick (R-PA)](/ref/politicians-ai-us-evidence#sen-dave-mccormick-r-pa) |  |  |  |  | ● |  |  |  |
 | [Brian Schatz (D-HI)](/ref/politicians-ai-us-evidence#sen-brian-schatz-d-hi) |  |  |  |  | ● |  |  |  |
 | [Mark Warner (D-VA)](/ref/politicians-ai-us-evidence#sen-mark-warner-d-va) |  |  |  |  | ● |  |  |  |
-| [Angus King (I-ME)](/ref/politicians-ai-us-evidence#sen-angus-king-i-me) |  |  |  |  |  | ○ |  |  |
 
 ## Republicans
 
-No Republican in Congress has backed a pause or a ban on superintelligence. 10 in the new Congress back a power to stop a model, and 12 back safety rules.
+No Republican in Congress has backed a pause or a ban on superintelligence. 10 in the new Congress back a power to stop a model, and 13 back safety rules.
 
 - **[Nathaniel Moran](/ref/politicians-ai-us-evidence#rep-nathaniel-moran-r-tx)** co-leads the AI Kill Switch Act, which lets Homeland Security shut down a dangerous model.
 - **[Jay Obernolte](/ref/politicians-ai-us-evidence#rep-jay-obernolte-r-ca)** co-wrote the first FRONTIER Act, which lets the Commerce Secretary suspend one.
 - **[Celeste Maloy](/ref/politicians-ai-us-evidence#rep-celeste-maloy-r-ut)** goes furthest. The draft SAFE AI Act would also let a regulator limit how fast AI abilities grow.
 - **[Jim Banks](/ref/politicians-ai-us-evidence#sen-jim-banks-r-in)** wants Commerce to be able to order a lab to stop a dangerous activity for 30 days at a time.
-- **[Ted Cruz](/ref/politicians-ai-us-evidence#sen-ted-cruz-r-tx)**, **[Ted Budd](/ref/politicians-ai-us-evidence#sen-ted-budd-r-nc)**, **[Rand Paul](/ref/politicians-ai-us-evidence#sen-rand-paul-r-ky)** and **[Mike Johnson](/ref/politicians-ai-us-evidence#rep-mike-johnson-r-la)** have opposed a pause or blocked bills. Cruz and Johnson leave room for some guardrails.
+- **[Dave McCormick](/ref/politicians-ai-us-evidence#sen-dave-mccormick-r-pa)** wants AI companies to be legally liable for catastrophic harm. He and Democrat [John Fetterman](/ref/politicians-ai-us-evidence#sen-john-fetterman-d-pa) both reject a pause.
+- **Against:** see [who is openly against](/ref/politicians-ai-us#who-is-openly-against).
+
+## Who is openly against
+
+14 members of the new Congress have rejected a pause and 8 have resisted binding rules on AI developers. The usual reason is that China would not stop. John Fetterman is the only Democrat.
+
+Many of them still accept some guardrails, shown in the last column. "Leaving" means out of Congress from January.
+
+| Who | Against a pause | Against binding rules | But backs |
+|---|:-:|:-:|---|
+| [Rep. Brian Babin (R-TX)](/ref/politicians-ai-us-evidence#rep-brian-babin-r-tx) | ● | ○ |  |
+| [Rep. Mike Johnson (R-LA)](/ref/politicians-ai-us-evidence#rep-mike-johnson-r-la) | ● | ● | some guardrails, not specified |
+| [Rep. Rich McCormick (R-GA)](/ref/politicians-ai-us-evidence#rep-rich-mccormick-r-ga) | ● | ● |  |
+| [Rep. Michael Baumgartner (R-WA)](/ref/politicians-ai-us-evidence#rep-michael-baumgartner-r-wa) |  | ● |  |
+| [Rep. Scott Fitzgerald (R-WI)](/ref/politicians-ai-us-evidence#rep-scott-fitzgerald-r-wi) |  | ● |  |
+| [Sen. Ron Johnson (R-WI)](/ref/politicians-ai-us-evidence#sen-ron-johnson-r-wi) |  | ● |  |
+| [Sen. Rand Paul (R-KY)](/ref/politicians-ai-us-evidence#sen-rand-paul-r-ky) |  | ● |  |
+| [Rep. Steve Scalise (R-LA)](/ref/politicians-ai-us-evidence#rep-steve-scalise-r-la) |  | ● |  |
+| [Sen. Ted Budd (R-NC)](/ref/politicians-ai-us-evidence#sen-ted-budd-r-nc) | ● |  |  |
+| [Sen. Ted Cruz (R-TX)](/ref/politicians-ai-us-evidence#sen-ted-cruz-r-tx) | ● |  | some guardrails, not specified |
+| [Sen. Steve Daines (R-MT, leaving)](/ref/politicians-ai-us-evidence#sen-steve-daines-r-mt-leaving) | ● |  | some guardrails, not specified |
+| [Sen. Joni Ernst (R-IA, leaving)](/ref/politicians-ai-us-evidence#sen-joni-ernst-r-ia-leaving) | ● |  | some guardrails, not specified |
+| [Sen. John Fetterman (D-PA)](/ref/politicians-ai-us-evidence#sen-john-fetterman-d-pa) | ● |  | safety rules |
+| [Rep. Brett Guthrie (R-KY)](/ref/politicians-ai-us-evidence#rep-brett-guthrie-r-ky) | ● |  |  |
+| [Sen. Bill Hagerty (R-TN)](/ref/politicians-ai-us-evidence#sen-bill-hagerty-r-tn) | ○ |  | some guardrails, not specified |
+| [Sen. John Kennedy (R-LA)](/ref/politicians-ai-us-evidence#sen-john-kennedy-r-la) | ● |  | safety rules |
+| [Sen. Dave McCormick (R-PA)](/ref/politicians-ai-us-evidence#sen-dave-mccormick-r-pa) | ● |  | safety rules |
+| [Sen. Bernie Moreno (R-OH)](/ref/politicians-ai-us-evidence#sen-bernie-moreno-r-oh) | ● |  | some guardrails, not specified |
+| [Rep. Jay Obernolte (R-CA)](/ref/politicians-ai-us-evidence#rep-jay-obernolte-r-ca) | ○ |  | power to stop, safety rules |
+| [Sen. Mike Rounds (R-SD)](/ref/politicians-ai-us-evidence#sen-mike-rounds-r-sd) | ● |  | some guardrails, not specified |
+| [Sen. Tim Sheehy (R-MT)](/ref/politicians-ai-us-evidence#sen-tim-sheehy-r-mt) | ● |  | some guardrails, not specified |
+
+**Outside Congress:**
+
+| Who | Against a pause | Against binding rules | But backs |
+|---|:-:|:-:|---|
+| [Scott Bessent (R)](/ref/politicians-ai-us-evidence#scott-bessent-r) | ● | ○ |  |
+| [Donald Trump (R)](/ref/politicians-ai-us-evidence#donald-trump-r) | ● | ● | power to stop (our reading), deal between countries (our reading) |
+| [Emil Michael (R)](/ref/politicians-ai-us-evidence#emil-michael-r) |  | ○ |  |
+| [JD Vance (R)](/ref/politicians-ai-us-evidence#jd-vance-r) |  | ○ |  |
+| [Jay Clayton (R)](/ref/politicians-ai-us-evidence#jay-clayton-r) | ● |  |  |
+| [Michael Kratsios (R)](/ref/politicians-ai-us-evidence#michael-kratsios-r) | ● |  |  |
+| [Scott Kupor (R)](/ref/politicians-ai-us-evidence#scott-kupor-r) | ● |  |  |
+| [David Sacks (R)](/ref/politicians-ai-us-evidence#david-sacks-r) | ● |  |  |
 
 ## The main bills
 
