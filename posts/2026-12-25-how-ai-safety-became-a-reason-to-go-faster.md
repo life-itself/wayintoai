@@ -20,7 +20,7 @@ Much of the early worry about AI came from two overlapping groups: the rationali
 
 On AI, that ran deep. MIRI, one of the first institutes to take the problem seriously, argued against relying on regulation from 2001 until 2023.[^miri] When the researcher Katja Grace made [the case for slowing AI down](https://aiimpacts.org/lets-think-about-slowing-down-ai/) in December 2022, she said that in her corner of the community the idea had mostly been dismissed.
 
-There was money for research and for policy advice. What hardly anyone did was campaign to slow the technology down. (The [appendix](#appendix-how-politics-got-sidelined) has the history.)
+There was money for research and for policy advice. What hardly anyone did was campaign to slow the technology down. ([Appendix 1](#appendix-1-how-politics-got-sidelined) has the history.)
 
 They had reasons. Politics is slow and regulators are clumsy. The best argument was that if a single reckless team could end the world, stopping almost everyone is not enough.[^defector] But alignment, the work of making AI reliably do what we want, was slow and uncertain too, and by their own account might allow only one try. And the two were never rivals. If you need time to solve alignment, slowing down is how you get it.
 
@@ -70,7 +70,7 @@ Bostrom opens his book with sparrows who want an owl to help build their nests. 
 
 I'm not against owl-taming. We should do that work, and far more of it. But it was never a reason to fetch the egg. If nobody knows how to tame an owl, the sensible thing is to agree to leave the egg where it is. Getting the sparrows to agree is politics. It is slow and hard, and it's the part we left too late.
 
-## Appendix: how politics got sidelined
+## Appendix 1: how politics got sidelined
 
 The political option was on the table from the start. Bill Joy, a co-founder of Sun Microsystems, argued in 2000 for giving up the most dangerous new technologies. For the next twenty years, the best-known people thinking about AI risk mostly set that option aside, in three ways:
 
@@ -93,7 +93,17 @@ The political option was on the table from the start. Bill Joy, a co-founder of 
 
 This is a history of the best-known voices, not a survey of everyone. There were surely people who disagreed at the time, and I'd like to hear about them.
 
-[^cset]: A big example is the [Center for Security and Emerging Technology](https://www.georgetown.edu/news/largest-us-center-on-artificial-intelligence-and-policy-comes-to-georgetown) (CSET) at Georgetown University, launched in 2019 with $55 million from Open Philanthropy. Its founding director was Jason Matheny, who had run the US intelligence agencies' research arm. Its job was non-partisan analysis and advice on AI and national security. That may be useful work, but it isn't a campaign to control or stop AI.
+## Appendix 2: what the companies did when a real law came along
+
+In 2015 Sam Altman told Elon Musk that their new lab would strongly support regulation. In 2024 California put that to the test.
+
+SB 1047 wasn't a bill to stop AI or slow it down. It asked the developers of the very largest models to write safety plans, have them audited, and be able to switch a model off. The safety community campaigned for it: the Center for AI Safety was one of its sponsors.
+
+OpenAI, Meta and Google wrote to oppose it. Microsoft sought large changes. The investors Andreessen Horowitz and Y Combinator campaigned against it. Anthropic opposed the first draft, got it softened, and then gave it cautious support. More than a hundred current and former staff of the leading AI companies signed a letter in favour.
+
+It passed both houses, and Governor Newsom vetoed it. The [full account](/ref/sb-1047-california-ai-safety-bill) has who did what, with sources.
+
+[^cset]: A big example is the [Center for Security and Emerging Technology](https://www.georgetown.edu/news/largest-us-center-on-artificial-intelligence-and-policy-comes-to-georgetown) (CSET) at Georgetown University, launched in 2019 with $55 million from Open Philanthropy. It has produced research on AI, chips and China, translated Chinese policy documents, and given evidence to Congress. Its founding director, Jason Matheny, [left in 2021 for senior technology and security posts in the Biden White House](https://cset.georgetown.edu/article/jason-matheny-to-serve-biden-white-house-in-national-security-and-tech-roles/). Much of its work is about US national security and competition with China. That may be useful, but it isn't a campaign to control or stop AI.
 
 [^miri]: MIRI is the Machine Intelligence Research Institute, founded in 2000 as the Singularity Institute. It softened its view in 2008 without reversing it. The [full history](/ref/moc-miri-positions) has the sources.
 
