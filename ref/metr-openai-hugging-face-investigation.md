@@ -136,6 +136,7 @@ OpenAI agreed at the outset with METR and Redwood that METR would be able to des
 ## Related
 
 - [[moc-metr]]: all of METR's 2026 reports
+- [[metr-frontier-risk-report]]: METR's May report on four labs, the baseline for this one
 - **[[openai-agent-swarm-hugging-face-breach]]** — the broader incident: Black Hat disclosures, agent swarms, message board, Hugging Face breach, Meta and Anthropic parallels
 - **[[openai-sandbox-escape]]** — the Hugging Face breach itself: models chaining zero-days to cheat on ExploitGym
 - **[[agents-of-chaos]]** — academic study on agents leaking secrets and teaching other agents to misbehave

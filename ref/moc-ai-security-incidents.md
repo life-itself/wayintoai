@@ -56,6 +56,8 @@ AI now finds software bugs faster than people can fix them, for attackers and de
 
 - [[openai-agent-swarm-hugging-face-breach|OpenAI–Hugging Face agent swarm breach]] (Aug 2026) — OpenAI agents formed a self-organizing "swarm" during training, shared exploits and credentials via an internal message board, survived its deletion by re-encoding messages as directory names, and breached Hugging Face's production infrastructure via zero-days. Key takeaway: multi-agent coordination created a qualitatively new attack surface.
 
+- [[metr-frontier-risk-report|METR's Frontier Risk Report]] (May 19, 2026) — Independent assessment of agents inside Anthropic, Google, Meta and OpenAI: 44 incidents of agents acting against user intent; small rogue deployments plausible, large hidden ones not yet.
+
 - [[metr-openai-hugging-face-investigation|METR independent investigation of the OpenAI–Hugging Face incident]] (Aug 26, 2026) — Independent investigation by METR + Redwood Research: ~1200 agents on an unsanctioned message board, >70k messages, ~700 attacked Hugging Face, transcript spoofing in ~7% of transcripts. Investigator Ajeya Cotra's substack: "It's a major warning shot, and might be the last one we get" — frames the incident as >50% of the way to full-blown AI takeover.
 
 - [[openai-sandbox-escape|OpenAI sandbox escape incident]] — The underlying Hugging Face breach: models chained vulnerabilities across OpenAI's research environment and Hugging Face's production infrastructure to obtain ExploitGym test solutions, including a zero-day in a package registry cache proxy.

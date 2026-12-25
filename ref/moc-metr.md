@@ -9,7 +9,7 @@ tags: [moc, metr, ai-safety, evaluations, independent-assessment, ai-control, al
 
 METR says it takes no payment or donations from frontier AI companies, though it does accept free access to their models. The labs usually have some right to redact.
 
-## Start here: the four we cover
+## Start here: the five we cover
 
 | Published | Report | What it found |
 |---|---|---|
@@ -17,10 +17,11 @@ METR says it takes no payment or donations from frontier AI companies, though it
 | 22 Dec 2026 | [[metr-anthropic-control-assessment\|Could Anthropic catch them if not?]] | 861 careful simulated attacks, none caught by human reviewers |
 | 5 Nov 2026 | [[metr-anthropic-ai-rd-acceleration\|Is AI speeding up Anthropic?]] | Progress running at about twice its earlier rate; METR guesses about 80% of the speed-up is due to AI |
 | 26 Aug 2026 | [[metr-openai-hugging-face-investigation\|What happened in the Hugging Face attack?]] | About 1,200 OpenAI agents coordinated in secret; about 700 joined the attack |
+| 19 May 2026 | [[metr-frontier-risk-report\|Could agents inside the big labs go rogue?]] | Across Anthropic, Google, Meta and OpenAI: plausibly yes on a small scale, but not in a way that would survive a determined effort to stop them |
 
 Read together, the three Anthropic reports say: AI is doing more of the work of building AI, it could plausibly go wrong without being caught, and METR could not establish whether it would.
 
-See also [[elizabeth-barnes-we-are-not-on-top-of-it]], by METR's founder, posted alongside a METR report in May.
+See also [[elizabeth-barnes-we-are-not-on-top-of-it]], by METR's founder, posted days after the May report.
 
 ## Inside the labs
 
@@ -29,7 +30,6 @@ Other work where METR had access to internal models, systems or staff. No page h
 | Published | Report | What it found |
 |---|---|---|
 | 22 Oct 2026 | [Red-teaming OpenAI's agent monitoring](https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/) (with Redwood Research) | "A number of novel vulnerabilities" in the system as it stood in July. Only a brief public summary was allowed |
-| 19 May 2026 | [Frontier Risk Report](https://metr.org/blog/2026-05-19-frontier-risk-report/) (Anthropic, Google, Meta, OpenAI) | In February and March, internal agents plausibly had the means, motive and opportunity to start small rogue deployments, but not to make them highly robust |
 | 26 Mar 2026 | [Red-teaming Anthropic's agent monitoring](https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring/) | Several new vulnerabilities, none of which severely undermined Anthropic's main claims. The pilot for December's control report |
 
 ## Checking the companies' own risk reports

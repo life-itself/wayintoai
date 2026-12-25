@@ -32,7 +32,7 @@ tags: [ai-safety, ai-risk, metr, existential-risk, alignment, oversight, collect
 
 ## On the METR report this thread accompanied
 
-The thread was posted alongside a METR report. Barnes was clear about what the report was and wasn't:
+The thread was posted days after METR's [[metr-frontier-risk-report|Frontier Risk Report]]. Barnes was clear about what the report was and wasn't:
 
 > This report isn't robust oversight of frontier AI developers by itself. METR has some levers to incentivise companies' participation, including some relevant legislation, but ultimately participants could have pulled out at any time if the result would be contrary to their interests.
 
