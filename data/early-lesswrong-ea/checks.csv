@@ -1,0 +1,23 @@
+set,check,sample,result,meaning
+ea,second coding: same topic,60,90%,kappa 0.85
+ea,second coding: political action or not,60,97%,kappa 0.92
+ea,second coding: same stance,18,78%,kappa 0.67
+lw posts,second coding: same topic,60,93%,kappa 0.87
+lw posts,second coding: political action or not,60,93%,kappa 0.80
+lw posts,second coding: same stance,11,100%,
+lw comments,second coding: same topic,60,88%,kappa 0.79
+lw comments,second coding: political action or not,60,95%,kappa 0.83
+lw comments,second coding: same stance,9,78%,kappa 0.68
+ea,political keyword match was not about political action,233,76%,all matches read
+lw posts,political keyword match was not about political action,334,78%,all matches read
+lw comments,political keyword match was not about political action,1130,75%,all matches read
+ea,technical keyword match was false,60,2%,
+lw posts,technical keyword match was false,60,0-3%,
+lw comments,technical keyword match was false,60,22%,passing mentions of friendly AI
+ea,policy advice keyword match was false,60,18%,
+lw posts,policy advice keyword match was false,60,10%,
+lw comments,policy advice keyword match was false,60,18%,
+ea,political action missed by the keywords,200,2 (up to 4 with borderline),about 33 of 3290 unmatched items; 95% range 4 to 117
+lw posts,political action missed by the keywords,200,1 (up to 2 with borderline),about 22 of 4409 unmatched items; 95% range 1 to 121
+lw comments,political action missed by the keywords,200,2 (up to 8 with borderline),about 377 of 37674 unmatched items; 95% range 46 to 1344
+lw comments,technical alignment by reading rather than keyword,200,48 clear and 40 partly,random AI comments without a political match

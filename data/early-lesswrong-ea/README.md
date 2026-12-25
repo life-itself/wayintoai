@@ -3,7 +3,7 @@ title: "Data: AI politics and alignment on LessWrong and the EA Forum, 2010–20
 publish: false
 ---
 
-Scripts and small tables behind [the findings note](../../drafts/early-ea-lesswrong-ai-politics-findings.md). The raw posts and comments are not here and should not be committed.
+Scripts and small tables behind [the findings note](../../drafts/early-ea-lesswrong-ai-politics-findings.md). The raw posts and comments are not here and should not be committed: this repository is public. A private copy, with every coding decision, is in Rufus's Life Itself Google Drive, in `My Drive/Way Into AI - research data/2026-12 LessWrong and EA Forum 2010-2020`. Start with its `README.md`.
 
 | File | What it is |
 |---|---|

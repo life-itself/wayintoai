@@ -81,3 +81,7 @@ Each Open Philanthropy grant on AI to the end of 2020 gets one code: TECHNICAL (
 - Styling code that comes with formulas on LessWrong is now removed before matching. A reader checking the sample spotted it. Removing it changed no counts.
 - LessWrong posts, LessWrong comments and EA Forum items were coded in separate batches, and checked separately.
 - The funding table has one extra code, LAB, for the 2017 grant to OpenAI. It is a grant to a company building AI, and none of the original codes fits it.
+- LessWrong comments were coded in five date batches as they downloaded, by different readers, using the same rules. After the download finished, a separate reader who had not seen those codes coded a random 60 again.
+- `political-items.csv` has a `close_call` column: "yes" where the reader marked the coding as a close call.
+- One grant that the funding script had wrongly dropped (general support for the Future of Life Institute, October 2019) was added after a critic spotted it.
+- One check was added: a reader judged how many of the 200 random LessWrong comments without a political match were about technical alignment, so that the two topics could be compared by reading as well as by keyword.

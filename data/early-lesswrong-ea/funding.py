@@ -61,7 +61,8 @@ NOTE = {
 FLI = {"1186000": ("TECHNICAL", "FLI's 2015 research grants round, mostly technical"),
        "250000": ("OTHER", "General support; main use an AI safety research grants round"),
        "2016-03": ("OTHER", "General support: news, nuclear weapons campaign, AI safety conference"),
-       "2017-05": ("OTHER", "General support; main use an AI safety research grants round")}
+       "2017-05": ("OTHER", "General support; main use an AI safety research grants round"),
+       "2019-10": ("OTHER", "General support")}
 here = os.path.dirname(os.path.abspath(__file__))
 rows = []
 for f in sorted(glob.glob(os.path.join(sys.argv[1], "*.sql"))):
@@ -72,7 +73,7 @@ for f in sorted(glob.glob(os.path.join(sys.argv[1], "*.sql"))):
         if d["donation_date"] >= "2021" or not (ai_file or d["donee"] in ("Future of Life Institute", "Center for a New American Security", "Center for Security and Emerging Technology", "Future of Humanity Institute")):
             continue
         blob = " ".join(str(v) for v in d.values())
-        if not ai_file and not re.search(r"\bAI\b|artificial intelligence", blob):
+        if not ai_file and d["donee"] != "Future of Life Institute" and not re.search(r"\bAI\b|artificial intelligence", blob):
             continue
         ym = d["donation_date"][:7]
         if d["donee"] == "Future of Life Institute":

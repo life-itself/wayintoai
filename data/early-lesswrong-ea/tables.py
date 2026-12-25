@@ -31,6 +31,7 @@ for i, r in items.items():
     if i not in code:
         continue
     _, topic, stance, reasons = code[i][:4]
+    close = "close" in code[i][5].lower() if len(code[i]) > 5 else False
     c = n[r["site"], r["kind"], r["date"][:4]]
     c["candidates"] += 1; c[topic] += 1
     if topic == "POL":
@@ -39,7 +40,7 @@ for i, r in items.items():
         for x in {x.strip() for x in reasons.split(",")} - {"", "-"}:
             why[r["site"], stance][x] += 1
     if topic.startswith("POL"):
-        rows.append([r["date"], r["site"], r["kind"][:-1], topic, stance, reasons if reasons != "-" else "", r["karma"], r["url"].replace("forum-bots.", "forum.")])
+        rows.append([r["date"], r["site"], r["kind"][:-1], topic, stance, reasons if reasons != "-" else "", "yes" if close else "", r["karma"], r["url"].replace("forum-bots.", "forum.")])
 
 
 def write(name, head, data):
@@ -50,4 +51,4 @@ def write(name, head, data):
 cols = ["candidates"] + TOPICS + STANCES
 write("coded-counts.csv", ["forum", "kind", "year"] + cols, [list(k) + [n[k][c] for c in cols] for k in sorted(n)])
 write("reasons.csv", ["forum", "stance", "reason", "items"], [[*k, x, v] for k in sorted(why) for x, v in why[k].most_common()])
-write("political-items.csv", ["date", "forum", "kind", "topic", "stance", "reasons", "karma", "url"], sorted(rows))
+write("political-items.csv", ["date", "forum", "kind", "topic", "stance", "reasons", "close_call", "karma", "url"], sorted(rows))
