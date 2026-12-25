@@ -87,8 +87,12 @@ For single tests and release dates, see [[moc-frontier-model-releases]].
 
 An index can hide the moment AI overtakes people in a field. Maths is the clearest case:
 
-![Line chart of famous maths problems solved since 2000, cumulative: a slow climb to about 90 by 2024, then a jump to over 320 by late 2026](/assets/maths-problems-solved-since-2000.png)
-*Famous maths problems solved since 2000, plus Erdős problems from September 2025. Shared on X in late November 2026; maker unknown. Adding the Erdős problems part-way makes the jump look sharper.*
+![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer](/assets/maths-problems-solved-2000-2026.svg)
+*One square is one problem. Grey: solved by people. Orange: solved with AI. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026).*
+
+From 2000 to 2025, people solved about four famous problems a year. In 2026 the count was 23, and AI was used in 22 of them. Three are Millennium Prize problems: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer.
+
+**Read it with care.** Wikipedia's editors decide what is famous, and may add AI results faster than others. Outsiders have checked some of these proofs, including Riemann, but not all.
 
 | Field | State of play | Go to |
 |---|---|---|

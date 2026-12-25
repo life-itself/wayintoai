@@ -2,9 +2,9 @@
 
 Major discoveries and milestones where AI systems have contributed to — or independently produced — mathematical proofs, conjecture disproofs, and original research.
 
-![Chart: famous maths problems solved since 2000 (Wikipedia list) plus Erdős problems from September 2025, cumulative. The line climbs slowly from 0 to about 90 by 2024 (Poincaré, Green–Tao, bounded prime gaps), then shoots to over 320 by late 2026 with the AI wave on Erdős problems, the Jacobian conjecture and Hadamard 668](/assets/maths-problems-solved-since-2000.png)
+![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer](/assets/maths-problems-solved-2000-2026.svg)
 
-*Chart circulating on X in late November 2026; maker unknown.*
+*One square is one problem. Grey: solved by people. Orange: solved with AI. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026). Not every 2026 proof has been checked by outsiders.*
 
 ## 2025–2026: The acceleration
 

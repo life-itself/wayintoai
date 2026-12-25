@@ -13,3 +13,4 @@ Work-in-progress drafts for Way Into AI guides, not yet published. Each file has
 - `unfalsifiable-ai-risk-tweets.md`: tweet and thread drafts (2026-12-15) to promote the post `posts/2026-12-15-you-can-reason-about-what-you-cant-test.md` (published 2026-12-15).
 - `how-ai-safety-became-a-reason-to-go-faster.md`: full essay draft (2026-12-25), waiting for Rufus to read. The early safety community bet on alignment over politics, and that became the labs' case for speed.
 - `who-got-us-here.md`: background research for that essay (2026-12-25) on the people who saw AI risk first and why they bet on alignment over politics. Three possible theses, sources and our own survey charts (drawn by `data/ai-expert-surveys/charts.py`).
+- `ai-progress-tweets.md`: X thread and single tweet (2026-12-25) to promote the evidence map `ref/moc-ai-acceleration-evidence.md`, with links to the media.
