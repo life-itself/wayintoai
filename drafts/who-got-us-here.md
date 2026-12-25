@@ -10,7 +10,7 @@ Stub, started 25 December 2026 from Rufus's voice notes. Not published. The thes
 
 ## Possible theses
 
-**A. They ranked politics far below alignment for about fifteen years (recommended).** The people who understood the danger first said alignment was extremely hard and allowed one try. They bet on it anyway, because they thought global political action was harder still. Building a safe superintelligence was a hard problem worth a lifetime. Slowing the whole thing down was, by one insider's account, mostly dismissed. For Yudkowsky, MIRI and Bostrom we can show this from their own words. For rationalists and effective altruists (EAs) in general we can't yet.
+**A. They wrote politics off when they thought alignment was easy, and kept writing it off after they decided it was hard (recommended).** In 2001 Yudkowsky called giving up AI "implausible to the point of impossibility" and expected safety to be a small part of the work. By 2004 he thought safety was very hard and allowed one try. The view of politics softened a little in 2008, with a new argument, but did not turn round until 2023. Building a safe superintelligence was a hard problem worth a lifetime. Slowing the whole thing down was, by one insider's account, mostly dismissed. For Yudkowsky, MIRI and Bostrom we can show this from their own words. For rationalists and effective altruists (EAs) in general we can't yet.
 
 **B. They helped start the race.** Safety-minded money, talent and ideas helped build DeepMind, OpenAI and Anthropic. This is the "who got us into this situation?" piece. It is a bigger claim, needs careful evidence on cause, and must deal with the reply that the labs would have come anyway.
 
@@ -32,11 +32,15 @@ The notes are dated 2018, and a copy was in Rufus's private notebook repository 
 |---|---|---|
 | 2000 | Yudkowsky and the Atkinses found the institute to reach smarter-than-human AI as fast as possible, assuming more intelligence means more morality | [MIRI, 2024](https://intelligence.org/2024/01/04/miri-2024-mission-and-strategy-update/) |
 | About 2003 | He decides that assumption was "completely wrong". Focus moves to alignment | Same |
+| 2001 | *Creating Friendly AI* rejects regulation and "relinquishment". It also expects safety to be the cheap part | [CFAI](https://intelligence.org/files/CFAI.pdf), sections 6.1.3 and 6.2 |
+| 2003 | Bill Hibbard tells them that ignoring politics is "a fundamental error" | [Critique](https://www.ssec.wisc.edu/~billh/g/SIAI_critique.html) |
 | 2008 | He sets out why he prefers technical work to politics (below) | [Global risk chapter](https://intelligence.org/files/AIPosNegFactor.pdf), sections 9, 11 and 13 |
 | About 2006–2012 | Main focus is building communities concerned with existential risk, such as the rationality community | MIRI, 2024 |
 | 2013–2020 | Mathematical "agent foundations" research, then a new engineering-heavy programme from 2017 | MIRI, 2024 |
 | December 2020 | Soares: the 2017 programme has "largely failed" | [MIRI, 2020](https://intelligence.org/2020/12/21/2020-updates-and-strategy/) |
 | 2023 | Strategy shifts to an international agreement to halt progress. Yudkowsky calls for a shutdown in TIME | MIRI, 2024 |
+
+MIRI's Rob Bensinger has since charted all this himself. His governance row shows one position from 2000 to 2022, then a "full reversal". The chart, quotes and sources are in [[moc-miri-positions]].
 
 **The 2008 argument.** Yudkowsky sorts strategies by how many people must cooperate:
 
@@ -48,8 +52,8 @@ The notes are dated 2018, and a copy was in Rufus's private notebook repository 
 
 **Three weak points in it:**
 
-1. **They had a real start available.** Fifteen years passed between that chapter and the 2023 shift. If a movement takes decades, that is a reason to begin early.
-2. **He considered controlling computing power and dismissed it.** "Yesterday's supercomputer is tomorrow's laptop", and AI was "not like the problem of nuclear proliferation". Frontier AI turned out to need huge, visible computing. MIRI's 2023 ask, a moratorium on large training runs, depends on that.
+1. **They had the decades.** Twenty-two years passed between *Creating Friendly AI* and the 2023 shift, and fifteen after this chapter. If a movement takes decades, that is a reason to begin early.
+2. **He considered controlling computing power and dismissed it.** "Yesterday's supercomputer is tomorrow's laptop", and AI was "not like the problem of nuclear proliferation". Frontier AI turned out to need huge, visible computing. Hibbard had said so in 2003: the dangerous systems would be on "the $5,000,000,000 computers owned by wealthy organizations". MIRI's 2023 ask, a moratorium on large training runs, depends on that.
 3. **His own plan was just as fragile.** The technical task was one of "extreme difficulty", to be got right "on the first try, before anyone else builds AI to a lower standard". Slowing others down would have helped that plan too.
 
 **Why they changed.** MIRI gives two reasons: less hope of a technical fix in time, and surprise that the public and policymakers listened. It had been "more receptive to arguments about existential risk from AGI than we expected". So "under duress" is half right. The other half is that people turned out to be reachable. Either MIRI had underestimated them, or ChatGPT had changed their minds. MIRI's account allows both.
@@ -62,7 +66,7 @@ Near the end of his 2014 book comes the bomb passage: "The chances that we will 
 
 His 2026 working paper, [Optimal Timing for Superintelligence](https://nickbostrom.com/optimal.pdf), asks a different question: what timing is best for people alive today? It compares building superintelligence to "risky surgery for a condition that will otherwise prove fatal", and its models suggest that "even high catastrophe probabilities are often worth accepting".
 
-This is the best evidence so far for the "AI is amazing, it will cure cancer" strand. Two cautions: he leaves the interests of future generations to later work, and says the analysis does not by itself support any policy.
+This is some of the best evidence so far for the "AI is amazing, it will cure cancer" strand. Two cautions: he leaves the interests of future generations to later work, and says the analysis does not by itself support any policy.
 
 ## What the surveys show
 
@@ -103,18 +107,19 @@ This cuts against the simple version of the piece. Today the safety community ba
 
 - **On his premises there was no double standard.** If one defector can end the world, partial political success is worth little. This is the strongest reply. The answer has to be that slowing down buys time for alignment, so the two were never rivals.
 - **A pause only buys time.** Someone still has to solve alignment in the end.
-- **Politics may really have been hopeless before ChatGPT.** Few were listening in 2008 or 2014.
+- **Politics may really have been hopeless before ChatGPT.** Few were listening in 2008 or 2014. (But Hibbard was making the case in 2003.)
 - **They built the field** that made today's warnings credible. Without them there might be no pause movement.
-- **They did not rule politics out.** Yudkowsky called it slow and usually worse than local work. Bostrom's chapter 14 discusses slowing down and collaboration, though mostly collaboration on building it.
+- **They did not rule politics out.** In 2008 Yudkowsky called it slow and usually worse than local work, which is softer than in 2001. Bostrom's chapter 14 discusses slowing down and collaboration, though mostly collaboration on building it.
 
 ## Still to check
 
-- **Who said "we can sort safety" and "it will cure cancer"?** Find named rationalists or EAs, with dates. So far we have only Bostrom's 2026 paper. Lab leaders are a separate group.
+- **Who said "we can sort safety" and "it will cure cancer"?** Find named rationalists or EAs, with dates. So far we have Bostrom's 2026 paper, and a MIRI paper from about 2010 saying AI "could help us eradicate diseases". Lab leaders are a separate group.
 - **AI governance work before 2022:** who was doing it, and how much money went to it compared with technical work?
-- **For thesis B:** Open Philanthropy's 2017 grant to OpenAI ($30 million and a board seat), Yudkowsky's part in DeepMind meeting Peter Thiel, and [[jaan-tallinn]] leading Anthropic's first round.
+- **For thesis B:** Open Philanthropy's 2017 grant to OpenAI ($30 million and a board seat), Yudkowsky introducing DeepMind's founders to Peter Thiel in 2010 (Bensinger's chart says he did, "with the only compliment on any AI project he ever heard from me"), and [[jaan-tallinn]] leading Anthropic's first round.
 
 ## Related
 
+- [[moc-miri-positions]]
 - [[if-anyone-builds-it-everyone-dies]]
 - [[moc-ai-pause-movement]]
 - [[pew-ai-risks-regulation-2025]]
