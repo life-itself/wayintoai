@@ -14,7 +14,8 @@ status_notes:
 - "2026-12-24: Drafted from Rufus's request."
 - "2026-12-24: Rufus: split into sub-pages. World overview for top-level figures only; a page for the US centred on Congress, where law gets passed, with governors secondary; then the EU; then South-East Asia and others. Use videos and posts on X as evidence, not just official statements. Link to sources; no need to keep our own copies. Prominent people outside politics are a separate project, stubbed for later."
 - "2026-12-24: Published on wayintoai.com after a full check of every entry by separate reviewers. Added maps and charts."
-- "2026-12-25: Rufus: also track politicians who actively oppose a pause or back unrestricted AI development, since the seat chart showed most people as unknown. Added, with two positions kept apart: against a pause, and against binding rules. Party and committee leaders have a ring in the seat chart. For a later round: charts you can hover over inside the page, not only when opened on their own."
+- "2026-12-25: Rufus: also track politicians who actively oppose a pause or back unrestricted AI development, since the seat chart showed most people as unknown. Added, with two positions kept apart: against a pause, and against binding rules. Party and committee leaders have a ring in the seat chart."
+- "2026-12-25: Rufus: wants the chart interactive on a page of its own, with hover, and a click that opens a popup and links on in a new tab. Built as a standalone HTML page and embedded in the US page. It names all 535 seats, with filters by name, state, party and position."
 ---
 
 # Who in politics backs limits on AI, and what they are asking for
@@ -31,6 +32,7 @@ Show which political figures publicly support limits on frontier AI, what each i
 |---|---|---|
 | [[moc-politicians-ai-pause]] | World overview: only presidents, prime ministers, national legislative leaders and senators | Published on 24 December 2026 |
 | [[politicians-ai-us]] | United States. Congress first; White House; governors, attorneys general and state legislators after | Published on 24 December 2026 |
+| [Interactive chart of Congress](/ref/politicians-ai-congress.html) | Every seat in the new Congress, with a popup of quotes and sources | Published on 25 December 2026 |
 | [[politicians-ai-us-evidence]] | The evidence for each US entry: quote, date, source and why we read it that way | Published on 24 December 2026 |
 | [[politicians-ai-europe]] | EU institutions, EU governments and the UK, with evidence on the same page | Published on 24 December 2026 |
 | [[politicians-ai-world]] | South-East Asia, China, Japan, Korea, Canada, Australia, Africa and the Gulf, with evidence on the same page | Published on 24 December 2026 |

@@ -106,6 +106,7 @@ Not politicians, but relevant to what politicians are being asked for:
 ## Related
 
 - [[politicians-ai-us|US politicians]]: every US politician we have found, by what they ask for
+- [Interactive chart of the US Congress](/ref/politicians-ai-congress.html): hover over any seat to see who it is and where they stand
 - [[politicians-ai-europe|European politicians]]: the EU, the UK and other European countries
 - [[politicians-ai-world|the rest of the world]]: Asia, Canada, Australia, Africa and the Gulf
 - [[ai-risk-us-midterms]]: how AI risk entered the 2026 elections

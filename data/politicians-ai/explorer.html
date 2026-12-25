@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where Congress stands on limiting AI: interactive chart</title>
+<meta name="description" content="Every seat in the new US Congress, by position on limiting the most powerful AI. Hover for a name, click for quotes and sources.">
+<meta property="og:title" content="Where Congress stands on limiting AI">
+<meta property="og:description" content="Every seat in the new US Congress, by position on limiting the most powerful AI. Hover for a name, click for quotes and sources.">
+<meta property="og:image" content="https://wayintoai.com/assets/social-card.jpg">
+<link rel="canonical" href="https://wayintoai.com/ref/politicians-ai-congress.html">
+<link rel="icon" href="https://wayintoai.com/assets/logo-160.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:#fbfbf9;--fg:#1b1b1d;--mute:#5f5f66;--rule:#dcdcd7;--a:#2140c4;--l:#a9b6ea;--c:#c8611a;--g:#dcdcd6;--panel:#fff;
+--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--serif:"Newsreader","Iowan Old Style",Charter,Georgia,serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e10;--fg:#e9e9e6;--mute:#a5a5ad;--rule:#303036;--a:#93a6ff;--l:#4a5a9e;--c:#e8894a;--g:#36363c;--panel:#17171a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 var(--mono)}
+main{max-width:1080px;margin:0 auto;padding:20px 20px 48px}
+a{color:var(--a)}
+h1{font:400 clamp(1.7rem,4vw,2.4rem)/1.15 var(--serif);margin:14px 0 8px;text-wrap:balance}
+.lede{font:400 1.1rem/1.5 var(--serif);max-width:44rem;margin:0 0 20px}
+.home{color:var(--fg);font-weight:600;text-decoration:none}
+.bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end;margin:0 0 10px}
+.bar label{display:grid;gap:3px;font-size:12px;color:var(--mute)}
+.bar label.check{display:flex;gap:7px;align-items:center;height:36px;color:var(--fg);font-size:13px}
+input,select,button{font:13px var(--mono);color:var(--fg);background:var(--bg);border:1px solid var(--rule);border-radius:0;height:36px;padding:0 9px}
+input[type=checkbox]{height:16px;width:16px;accent-color:var(--a);margin:0}
+input[type=search]{width:150px}select{width:150px}#po{width:215px}
+button{cursor:pointer}
+button:hover{border-color:var(--fg)}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.seg{display:flex}
+.seg button+button{border-left:0}
+.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.status{min-height:1.5em;color:var(--mute);font-size:13px;margin:0 0 4px}
+.charts{display:grid;grid-template-columns:3fr 5fr;gap:0 24px;align-items:end}
+figure{margin:0}
+figcaption{text-align:center;padding-top:4px}
+figcaption b{display:block}
+.sides{display:flex;justify-content:space-between;color:var(--mute);font-size:12px}
+svg{display:block;width:100%;height:auto;overflow:visible;touch-action:manipulation}
+.dot{cursor:pointer;transition:transform .6s cubic-bezier(.4,0,.2,1),opacity .2s}
+.dot circle{stroke:none}
+.dot.a .d{fill:var(--a)}.dot.l .d{fill:var(--l)}.dot.c .d{fill:var(--c)}.dot.g .d{fill:var(--g)}
+.dot .ring{fill:none;stroke:var(--fg);stroke-width:1.7}
+.dot .halo{fill:none;stroke:var(--fg);stroke-width:2;opacity:0}
+.dot.on .halo,.dot:focus-visible .halo{opacity:1}
+.dot:focus{outline:none}
+.dot.off{opacity:.13}
+.split{stroke:var(--mute);stroke-dasharray:3 4;transition:opacity .4s}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;padding:0;margin:18px 0 0;font-size:13px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+#tip{position:fixed;z-index:5;pointer-events:none;max-width:300px;background:var(--panel);border:1px solid var(--fg);padding:9px 12px;font-size:12.5px;line-height:1.45;visibility:hidden;left:0;top:0}
+#tip b{display:block;font-size:14px}
+#tip .q{font:400 15px/1.35 var(--serif);margin-top:5px}
+#tip .m{color:var(--mute)}
+.pos{font-weight:600}.pos i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+dialog{width:min(560px,calc(100vw - 24px));max-height:min(86vh,720px);overflow:auto;border:1px solid var(--fg);background:var(--panel);color:var(--fg);padding:20px 22px 22px}
+dialog::backdrop{background:rgb(0 0 0/.35)}
+dialog h2{font:500 1.55rem/1.2 var(--serif);margin:0 44px 2px 0}
+dialog .x{position:absolute;right:12px;top:12px;width:36px;padding:0;font-size:18px;background:var(--panel)}
+dialog .m{color:var(--mute);margin:0 0 12px}
+dialog ul{list-style:none;padding:0;margin:12px 0}
+dialog li{border-top:1px solid var(--rule);padding:11px 0}
+dialog blockquote{font:400 1.08rem/1.45 var(--serif);margin:0 0 5px}
+dialog li p{margin:4px 0 0;font-size:12.5px;color:var(--mute)}
+dialog .more{display:inline-block;font-weight:600}
+details{margin-top:26px;border-top:1px solid var(--rule);padding-top:12px}
+summary{cursor:pointer;font-weight:600}
+table{border-collapse:collapse;width:100%;margin-top:10px;font-size:13px}
+td,th{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td button{border:0;height:auto;padding:0;background:none;color:var(--a);text-align:left;text-decoration:underline}
+.foot{color:var(--mute);font-size:12.5px;margin-top:22px;max-width:46rem}
+.embed main{padding:4px 2px 8px;max-width:none}
+.embed .page{display:none}
+.only{display:none}.embed .only{display:inline}
+.embed .foot{margin-top:12px}
+@media (max-width:700px){main{padding:14px 14px 40px}.charts{grid-template-columns:1fr;gap:22px}.charts figure:first-child{width:72%;margin:0 auto}
+input[type=search]{width:100%}.bar label:first-child{flex:1 1 100%}.bar label.sel{flex:1 1 40%}.bar .sel select{width:100%}}
+@media (prefers-reduced-motion:reduce){.dot,.split{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<a class="home page" href="https://wayintoai.com">Way Into AI</a>
+<h1 class="page">Where Congress stands on limiting AI</h1>
+<p class="lede page">Each dot is a seat in the US Congress that starts on 3 January 2027. Hover to see who it is. Click or tap for what they said, with sources.</p>
+<div class="bar">
+<label>Name<input type="search" id="q" placeholder="e.g. Warren" autocomplete="off"></label>
+<label class="sel">State<select id="st"><option value="">All states</option></select></label>
+<label class="sel">Party<select id="pa"><option value="">Both parties</option><option value="D">Democrats and independents</option><option value="R">Republicans</option></select></label>
+<label class="sel">Position<select id="po"><option value="">Any position</option></select></label>
+<label class="check"><input type="checkbox" id="le">Leaders only</label>
+<div class="seg" role="group" aria-label="Arrange seats"><button id="byp" aria-pressed="true">By position</button><button id="byr" aria-pressed="false">By party</button></div>
+<button id="reset" hidden>Reset</button>
+</div>
+<p class="status" id="status" aria-live="polite"></p>
+<div class="charts" id="charts"></div>
+<ul class="legend">
+<li><i style="background:var(--a)"></i>Backs a pause or ban</li><li><i style="background:var(--l)"></i>Backs another limit</li>
+<li><i style="background:var(--c)"></i>Against a pause or rules</li><li><i style="background:var(--g)"></i>No clear position found</li>
+<li><i style="border:2px solid var(--fg)"></i>Party or committee leader</li>
+</ul>
+<details class="page" id="list"><summary>Show as a list</summary><div id="table"></div></details>
+<p class="foot"><span class="only"><a href="politicians-ai-congress.html" target="_blank" rel="noopener">Open full page</a>. </span><span class="page">Positions up to __DATE__, from quotes, letters and bills. A few are our reading of a vague statement, and are marked. Someone who backs a limit but rejects a pause is light blue. <a href="https://wayintoai.com/ref/politicians-ai-us">Read the full US page</a>, or see <a href="https://wayintoai.com/ref/moc-politicians-ai-pause">politicians worldwide</a>.</span></p>
+</main>
+<div id="tip" role="tooltip"></div>
+<dialog id="dlg" aria-labelledby="dn"><button class="x" aria-label="Close">×</button><div id="dc"></div></dialog>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embed');
+const POS={a:'Backs a pause or ban',l:'Backs another limit',c:'Against a pause or rules',g:'No clear position found'},ORD='alcg';
+const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
+const sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const party={D:'Democrat',R:'Republican',I:'Independent'};
+const seat=m=>`${party[m.p]}, ${D.states[m.s]}${m.d?(m.d==='AL'?' (whole state)':', district '+m.d):''}`;
+const last=m=>m.n.replace(/ (Jr\.?|Sr\.?|I{2,3}|IV)$/,'').split(' ').pop();
+const job=m=>[m.r,m.o].filter(Boolean).join('. ');
+const side=m=>m.p==='R'?'R':'D';
+let mode='position',tipFor=null;
+const chambers=D.chambers.map(c=>{
+  const fig=el('figure'),svg=sv('svg',{viewBox:`0 0 ${c.w} ${c.h}`,role:'group','aria-label':`${c.name}: use the arrow keys to move between seats, Enter for details`});
+  const split=sv('path',{class:'split',opacity:0});svg.append(split);
+  const ms=D.members.filter(m=>m.g===c.key);
+  ms.forEach(m=>{const g=sv('g',{class:'dot '+m.k,tabindex:-1,role:'button','aria-label':`${m.n}, ${seat(m)}. ${POS[m.k]}${m.r?'. '+m.r:''}`});
+    g.append(sv('circle',{class:'d',r:c.r}));if(m.r)g.append(sv('circle',{class:'ring',r:c.r+.4}));g.append(sv('circle',{class:'halo',r:c.r+2.6}));m.e=g;m.c=c;g.m=m;svg.append(g)});
+  const cap=el('figcaption'),sides=el('div','sides'),cnt=el('span');cap.append(sides,el('b',0,c.name),cnt);fig.append(svg,cap);$('charts').append(fig);
+  const o={...c,svg,split,ms,cnt,sides,order:[]};
+  const near=ev=>{const p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(svg.getScreenCTM().inverse());let b=null,bd=(c.r*2.4)**2;for(const m of ms){const d=(m.x-p.x)**2+(m.y-p.y)**2;if(d<bd){bd=d;b=m}}return b};
+  svg.addEventListener('pointermove',ev=>{if(ev.pointerType!=='mouse')return;const m=near(ev);svg.style.cursor=m?'pointer':'';m?tip(m,ev.clientX,ev.clientY):hide()});
+  svg.addEventListener('pointerleave',hide);
+  svg.addEventListener('click',ev=>{const m=near(ev);if(m)open(m)});
+  svg.addEventListener('keydown',ev=>{const i=o.order.indexOf(document.activeElement.m);if(i<0)return;const s={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[ev.key];
+    if(s){ev.preventDefault();const n=o.order[(i+s+o.order.length)%o.order.length];focus(o,n)}else if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();open(o.order[i])}});
+  svg.addEventListener('focusin',ev=>{const m=ev.target.m;if(m&&ev.target.matches(':focus-visible')){const r=m.e.getBoundingClientRect();tip(m,r.right,r.bottom)}});
+  svg.addEventListener('focusout',hide);
+  return o});
+function focus(o,m){o.ms.forEach(x=>x.e.setAttribute('tabindex',-1));m.e.setAttribute('tabindex',0);m.e.focus()}
+function arrange(){
+  for(const o of chambers){
+    const by=(l,k)=>l.filter(m=>m.k===k).sort((a,b)=>!!b.r-!!a.r||last(a).localeCompare(last(b)));
+    const mid=l=>{const g=by(l,'g'),r=g.filter(m=>m.r),n=g.filter(m=>!m.r),h=n.length>>1;return[...n.slice(0,h),...r,...n.slice(h)]};
+    const run=l=>[...by(l,'a'),...by(l,'l'),...mid(l),...by(l,'c').reverse()];
+    const L=o.ms.filter(m=>side(m)==='D'),R=o.ms.filter(m=>side(m)==='R');
+    o.order=mode==='position'?run(o.ms):[...run(L),...run(R)];
+    o.order.forEach((m,i)=>{[m.x,m.y]=o.pts[i];m.e.style.transform=`translate(${m.x}px,${m.y}px)`;m.e.setAttribute('tabindex',i?-1:0)});
+    o.sides.replaceChildren();
+    if(mode==='party'){const t=(a,b)=>{const p=[a,b].map(([x,y])=>Math.atan2(o.cy-y,x-o.cx));return(p[0]+p[1])/2},q=t(o.pts[L.length-1],o.pts[L.length]);
+      const at=r=>`${o.cx+r*Math.cos(q)} ${o.cy-r*Math.sin(q)}`;o.split.setAttribute('d',`M${at(o.r0-12)}L${at(o.r1+12)}`);
+      o.sides.append(el('span',0,`${L.length} Democrats${L.some(m=>m.p==='I')?' and independents':''}`),el('span',0,`${R.length} Republicans`))}
+    o.split.setAttribute('opacity',mode==='party'?1:0)}
+}
+const fold=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function filter(){
+  const q=fold($('q').value.trim()),st=$('st').value,pa=$('pa').value,po=$('po').value,le=$('le').checked,any=q||st||pa||po||le;
+  const ok=m=>(!q||fold(m.n).includes(q))&&(!st||m.s===st)&&(!pa||side(m)===pa)&&(!le||m.r)&&(!po||(po.length===1?m.k===po:(m.t||[]).some(t=>t[0]===po)));
+  const hit=D.members.filter(m=>{const y=ok(m);m.e.classList.toggle('off',!y);return y});
+  $('reset').hidden=!any;
+  const n=(l,...k)=>l.filter(m=>k.includes(m.k)).length;
+  $('status').textContent=any?`${hit.length} of 535 members match: ${n(hit,'a','l')} for limits, ${n(hit,'c')} against, ${n(hit,'g')} with no clear position.`:'';
+  for(const o of chambers){const h=hit.filter(m=>m.c.key===o.key);o.cnt.textContent=`${n(h,'a','l')} for limits, ${n(h,'c')} against`}
+  const rows=(any?hit:hit.filter(m=>m.k!=='g')).sort((a,b)=>ORD.indexOf(a.k)-ORD.indexOf(b.k)||last(a).localeCompare(last(b)));
+  const t=el('table'),h=el('tr');['Who','Seat','Position'].forEach(x=>{const c=el('th',0,x);c.scope='col';h.append(c)});t.append(h);
+  rows.forEach(m=>{const r=el('tr'),a=el('td'),b=el('button',0,m.n);b.onclick=()=>open(m);a.append(b);r.append(a,el('td',0,`${m.g==='senate'?'Senate':'House'}, ${m.p}-${m.s}`),el('td',0,POS[m.k]));t.append(r)});
+  $('table').replaceChildren(t);
+}
+function pos(m){const p=el('div','pos'),i=el('i');i.style.background=`var(--${m.k})`;p.append(i,POS[m.k]);return p}
+const low=s=>/^AI/.test(s)?s:s[0].toLowerCase()+s.slice(1),opp=new Map(D.opp);
+const tags=m=>{const f=(l,g)=>l.map(([k,s,read])=>low(g(s))+(read?' (our reading)':'')).join(', '),t=m.t||[],r=t.filter(x=>opp.has(x[0])),v=t.some(x=>x[0]==='unspecified'),b=t.filter(x=>!opp.has(x[0])&&x[0]!=='unspecified');
+  const o=[];if(b.length)o.push('Backs: '+f(b,s=>s));if(v)o.push('Wants some action, but has not named a measure');if(r.length)o.push('Rejects: '+f(r,s=>s.replace('Against ','')));return o};
+function tip(m,x,y){const t=$('tip');if(tipFor!==m){if(tipFor)tipFor.e.classList.remove('on');tipFor=m;m.e.classList.add('on');
+    t.replaceChildren(el('b',0,m.n),el('div','m',seat(m)));if(job(m))t.append(el('div','m',job(m)));t.append(pos(m));tags(m).forEach(s=>t.append(el('div',0,s)));
+    const q=(m.q||[]).find(e=>e.quote);if(q)t.append(el('div','q','“'+(q.quote.length>150?q.quote.slice(0,150).replace(/\s\S*$/,'')+'…':q.quote)+'”'));
+    t.append(el('div','m',m.q||m.b?'Click for quotes and sources':'Click for details'))}
+  const w=t.offsetWidth,h=t.offsetHeight;t.style.left=Math.max(6,Math.min(x+16,innerWidth-w-6))+'px';t.style.top=(y+18+h>innerHeight?Math.max(6,y-h-14):y+18)+'px';t.style.visibility='visible'}
+function hide(){$('tip').style.visibility='hidden';if(tipFor)tipFor.e.classList.remove('on');tipFor=null}
+const out=(u,s,c)=>{const a=el('a',c,s);a.href=u;a.target='_blank';a.rel='noopener';return a};
+function open(m){hide();const c=$('dc');c.replaceChildren();const h=el('h2',0,m.n);h.id='dn';
+  c.append(h,el('p','m',seat(m)+(job(m)?'. '+job(m):'')),pos(m));tags(m).forEach(s=>c.append(el('div',0,s)));
+  if(m.v)c.append(el('p',0,m.v));else if(!m.q&&!m.b)c.append(el('p',0,'We found no public statement or bill from them on limiting the most powerful AI. That does not mean they are against it.'));
+  const ul=el('ul');
+  (m.q||[]).forEach(e=>{const li=el('li');if(e.quote)li.append(el('blockquote',0,'“'+e.quote+'”'));const s=el('div');s.append(e.date+', ',out(e.url,e.where+' ↗'));li.append(s);if(e.reading)li.append(el('p',0,'Our reading: '+e.reading));if(e.note)li.append(el('p',0,e.note));ul.append(li)});
+  (m.b||[]).forEach(b=>{const li=el('li');li.append(`${b.date}, ${b.role} the `,out(b.url,b.title+' ↗'),el('p',0,b.does));ul.append(li)});
+  if(ul.children.length)c.append(ul);if(m.u)c.append(out(m.u,'See this on the evidence page ↗','more'));
+  $('dlg').showModal();$('dlg').scrollTop=0}
+$('dlg').addEventListener('click',ev=>{if(ev.target===$('dlg')||ev.target.closest('.x'))$('dlg').close()});
+Object.entries(D.states).forEach(([k,v])=>{const o=el('option',0,v);o.value=k;$('st').append(o)});
+const og=(label,l)=>{const g=el('optgroup');g.label=label;l.forEach(([v,t])=>{const o=el('option',0,t);o.value=v;g.append(o)});$('po').append(g)};
+og('Overall',[...ORD].map(k=>[k,POS[k]]));og('What they back',D.asks);og('What they reject',D.opp);
+['q','st','pa','po','le'].forEach(i=>$(i).addEventListener('input',filter));
+$('reset').onclick=()=>{$('q').value=$('st').value=$('pa').value=$('po').value='';$('le').checked=false;filter()};
+const setMode=m=>{mode=m;$('byp').setAttribute('aria-pressed',m==='position');$('byr').setAttribute('aria-pressed',m==='party');hide();arrange()};
+$('byp').onclick=()=>setMode('position');$('byr').onclick=()=>setMode('party');
+arrange();filter();
+</script>
+</body>
+</html>

@@ -22,9 +22,11 @@ This is the US part of [[moc-politicians-ai-pause|Where politicians stand on lim
 
 ### For and against, seat by seat
 
-![Two half circles of dots, one per seat, showing how many members of the incoming Senate and House back a pause or ban, back another limit, are against, or have no clear position](/assets/politicians-ai-us-seats-2026-12.svg)
+<iframe src="/ref/politicians-ai-congress.html?embed" title="Interactive chart: every seat in the new US Congress, by position on limiting AI" width="100%" height="600" loading="lazy"></iframe>
 
-*One dot per seat, ordered by position and not by party. 27 of 100 senators and 64 of 435 House members back at least one limit. Four members who reject a pause but back another limit are in light blue. A ring marks a party or committee leader. Grey means we found no clear position either way. [Open the chart on its own](/assets/politicians-ai-us-seats-2026-12.svg) to hover over a dot and see who it is.*
+*One dot per seat: hover to see who it is, click or tap for quotes and sources. 27 of 100 senators and 64 of 435 House members back at least one limit. Four members who reject a pause but back another limit are in light blue. Grey means we found no clear position either way.*
+
+[Open the chart on its own page](/ref/politicians-ai-congress.html), or get it [as an image](/assets/politicians-ai-us-seats-2026-12.svg).
 
 ### By state
 

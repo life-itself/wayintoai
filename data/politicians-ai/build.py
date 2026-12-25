@@ -9,7 +9,7 @@ their sources first, run check.py.
 """
 import collections, pathlib, re, datetime
 import yaml
-import charts
+import charts, explorer
 
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent.parent
@@ -25,6 +25,7 @@ ASKS = collections.OrderedDict([
 ])
 OPP = collections.OrderedDict([("nopause", "Against a pause"), ("norules", "Against binding rules")])
 OTHER = {"unspecified": "Wants some action, measure not named", **OPP}
+CHECKED = "25 December 2026"  # shown on the interactive chart
 CHART = "politicians-ai-us-asks-2026-12.svg"
 load = lambda f: yaml.safe_load((HERE / f).read_text()) if (HERE / f).exists() else []
 TITLE = {"senate": "Sen.", "house": "Rep."}
@@ -180,7 +181,10 @@ def main():
     members = [dict(p, label=heading(p), url="https://wayintoai.com" + url(p), role=roles.pop((p["name"], p["group"]), {}).get("role")) for p in byg("senate") + byg("house") if not p.get("leaving")]
     members += [dict(r, got={}, label=heading(r)) for r in roles.values()]
     print("leaders with no position:", ", ".join(r["name"] for r in roles.values()))
-    for g, (yes, no) in charts.congress(members).items():
+    seats = charts.congress(members)
+    page = explorer.build(load("us-members.yaml"), members, ASKS, OPP, day, CHECKED)
+    assert page == seats, (page, seats)
+    for g, (yes, no) in seats.items():
         ctx["against_" + g] = no
         ctx["n_against"] = ctx.get("n_against", 0) + no
         assert yes == ctx["n_" + g], (g, yes)
