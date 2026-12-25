@@ -1,64 +1,97 @@
 ---
 created: 2026-12-24
-tags: [moc, acceleration, ai-progress, evidence, data, benchmarks, recursive-self-improvement, epoch-ai, metr]
-image: /assets/ai-acceleration-question-tree-2026-12.svg
+updated: 2026-12-25
+tags: [moc, ai-progress, acceleration, evidence, data, charts, benchmarks, recursive-self-improvement, epoch-ai, metr]
+image: /assets/ai-task-length-metr-2026-12.svg
 ---
 
-# Is AI progress speeding up? A map of the evidence
+# How fast is AI advancing, and is the pace picking up?
 
-**Short answer:** AI is improving very fast, and most measures say faster than before. How much faster is disputed: from no change to more than double, depending on the measure, the dates and whose models you count. The strongest figures come from the labs themselves.
+**AI is doubling what it can do every three to four months.** Before 2024 it took about eight. The measure is the length of task it can finish: minutes of human work in 2023, more than a day's work by spring 2026.
 
-This page breaks the question into six smaller ones. Each has its best evidence and how far to trust it. It favours data over opinion.
+**The pace clearly picked up around 2024.** Whether it picked up again in 2026 is disputed. The labs' own data says yes, roughly twofold. Public data shows only a small rise. We found no main measure that shows AI slowing down.
 
-![Question tree. Is AI progress speeding up? 1. Are models improving faster? 2. Are they passing human experts? 3. Is AI speeding up AI research? 4. Is more going in? 5. Can you see it yourself? 6. What if it's an illusion?](/assets/ai-acceleration-question-tree-2026-12.svg)
+![Answer tree. AI's reach doubles every 3–4 months; before 2024 it took about 8. 1. Growing about twice as fast as before 2024 (solid). 2. It is passing experts, starting with maths (solid in maths). 3. AI is now speeding up its own development (likely). 4. Much more goes in, but that's not all of it (solid). 5. You can see a year's change in one prompt (anecdote). 6. Whether 2026 sped up again is still open (disputed)](/assets/ai-advance-answers-tree-2026-12.svg)
+*The answers. The word on the right says how far to trust each one.*
 
-## First: over what time scale?
+## The evidence in brief
 
-"Accelerating" means different things over 50 years and over one. Long series are steadier, but mostly measure what goes in. Recent ones measure what models can do, but cover only a few years.
+1. **Abilities are growing about twice as fast as before 2024.** In September 2024 the best model could do software tasks that take a person 20 minutes. By April 2026 it was about 16 hours. [Charts](#1-how-fast-are-its-abilities-growing)
+2. **AI is passing experts, starting with maths.** Several Millennium Prize problems have been claimed as solved since September 2026. Hacking is close behind; physics and history have their first cases. [More](#2-is-it-passing-human-experts)
+3. **AI is now speeding up its own development.** An outside audit found Anthropic progressing about twice as fast as before, and put most of the extra down to AI. [More](#3-is-ai-speeding-up-ai-research)
+4. **Much more is going in, but that isn't all of it.** The computing power used to train models doubles about every six months. That rate hasn't changed much since 2010. [Chart](#4-how-much-more-is-going-in)
+5. **You can see it for yourself.** The same prompt gave a flat cartoon from a model at the start of 2026 and a lifelike short film at the end. [Examples](#5-can-you-see-it-yourself)
+6. **A fresh speed-up in 2026 isn't settled.** The tests are close to maxed out, and the strongest figures come from the labs themselves. [The doubts](#6-how-sure-can-we-be)
+
+## The pace in one chart
+
+![Line chart on a log scale: the length of software task AI can finish half the time, 2019 to April 2026. GPT-2 about 3 seconds, GPT-4 4 minutes, o1 39 minutes, GPT-5 3.4 hours, Claude Opus 4.6 12 hours, Claude Mythos Preview about 17 hours. Doubling about every 8 months to 2023, and every 3 to 4 months since 2024](/assets/ai-task-length-metr-2026-12.svg)
+*How long a task takes a skilled person, for tasks AI finishes half the time. Blue: record-setters. Bars: 95% range. Data: [METR](https://metr.org/time-horizons/), CC BY; trend lines are ours.*
+
+**How to read it.** Each step up the side is a multiple, not an amount. A straight line means steady doubling, which is already very fast: at one doubling every four months, tasks get eight times longer each year. When the line gets *steeper*, the doubling itself is speeding up. That is what happened around 2024.
+
+**Where it stops.** METR's data ends in April 2026. Its tests are too short to measure anything reliably above 16 hours, and it has stopped updating the page. For the rest of 2026 we have to use the indexes below.
+
+## The questions behind it
+
+![Question tree. How fast is AI advancing, and is the pace picking up? 1. How fast are its abilities growing? 2. Is it passing human experts? 3. Is AI speeding up AI research? 4. How much more is going in? 5. Can you see it yourself? 6. How sure can we be?](/assets/ai-advance-question-tree-2026-12.svg)
+
+The answer also depends on how far back you look:
 
 | Time scale | What we can measure | What it shows |
 |---|---|---|
-| **Decades** (1950 on) | Computing power used to train models | Doubled about every 20 months before 2010, then about every 6 ([Epoch, 2022](https://epoch.ai/publications/compute-trends)) |
-| **Since 2023** | Capability indexes, length of task | Faster since "reasoning" models arrived in late 2024: 14 points a year on Epoch's index, up from 6 ([Epoch, Sep 2026](https://epoch.ai/data-insights/eci-frontier-trend)) |
-| **Last 12–15 months** | Labs' own indexes and internal data | A second speed-up, about 2× in the labs' own figures; smaller or absent in public data |
+| **Decades** (1950 on) | Computing power used in training | Doubling every 20 months to 2010, every 6 since |
+| **Since 2019** | Length of task | Doubling every 8 months or so to 2023, every 3–4 since |
+| **Since 2023** | Capability indexes | Big gains every year from 2024 |
+| **Last 12–15 months** | Labs' own indexes and internal data | About twice as fast again, on the labs' figures |
 
-The first two are fairly well established. The argument is about the third.
+## 1. How fast are its abilities growing?
 
-## 1. Are models improving faster?
+A capability index combines many tests into one score. [[openai-eci-over-time]] explains how that works. As a rule of thumb, 5 points is one doubling in length of task.
 
-### Capability indexes: many tests in one score
+### The public index: fast and fairly steady
 
-These are the best single charts. All three use Epoch AI's method: [[openai-eci-over-time]] explains what the scores mean. Don't compare scores between them, because each uses different tests.
+![Line chart of the Epoch Capabilities Index, 2023 to December 2026, with every model as a grey dot and the best score so far in blue. The best score rises from 123 (GPT-4) to 141 (o1) at the end of 2024, 157 (GPT-5.2 Pro) at the end of 2025 and 177 (GPT-Ada) at the end of 2026: gains of 18, 16 and 20 points](/assets/epoch-capabilities-index-2023-2026-12.svg)
+*Best score so far (blue) and every other model (grey). Data: [Epoch AI](https://epoch.ai/eci), 24 Dec 2026, CC BY; chart ours. 29 low scores are off the bottom.*
 
-| Index | Earlier pace | Recent pace | Speed-up |
-|---|---|---|---|
-| **Anthropic's own** ([[anthropic-acceleration-in-ai-capabilities]]) | 15.3 a year to Oct 2025 | 32.3 a year since | 2.1× |
-| **OpenAI's own** ([[openai-eci-over-time]]) | +9.4 in 2025 | +22.3 in 2026 | 2.4× |
-| **All labs, METR's analysis** ([[metr-anthropic-ai-rd-acceleration]]) | 17 a year to Oct 2025 | 24 a year since | 1.4× |
-| **Epoch's public index**, best OpenAI model ([data](https://epoch.ai/data/eci_scores.csv)) | +16.2 in 2025 | +20.1 in 2026 | 1.2× |
+Epoch AI is a non-profit, and anyone can check its data. The best score rose 18 points in 2024, 16 in 2025 and 20 in 2026. That is a doubling every three to four months, every year, with 2026 only a little faster.
 
-*Points on each index. Last row is our calculation, 24 Dec 2026. The labs' own rows include unreleased models.*
+Epoch puts the earlier change of pace down to "reasoning" models, which work through a problem before answering. The first came out in September 2024.
 
-The pattern: the more a measure relies on a lab's private tests and unreleased models, the bigger the speed-up. That could mean the labs see it first, or that they flatter themselves.
+### The labs' own indexes: a sharp bend
 
-### Length of task
+![OpenAI chart, "OpenAI ECI v1.3.1 over time": its best score rises 9.4 points during 2025 and 22.3 points from January to 1 December 2026, reaching about 177](/assets/openai-eci-over-time-2026-12.png)
+*OpenAI's index of its own and rival models, 23 Dec 2026. Diamonds are internal models. Full entry: [[openai-eci-over-time]].*
 
-METR measures the longest software task, in human hours, that a model finishes half the time. Since 2023 that has doubled about every 4 months, against about 6 over the whole series ([METR](https://metr.org/time-horizons/)).
+![Anthropic chart of its capability index for Claude models, January 2024 to December 2026: 15.3 points a year until October 2025, then 32.3 points a year, with internal models at about 180 to 186](/assets/anthropic-rsi-pace-fig1-aeci-frontier.png)
+*Anthropic's index of Claude models, 10 Dec 2026. Full entry: [[anthropic-acceleration-in-ai-capabilities]].*
 
-This was the best-known chart in the field, but it has run out. METR says measurements above 16 hours are unreliable, and stopped actively updating the page in September 2026.
+### Side by side
 
-### Single tests and release dates
+| Index | Earlier pace | Recent pace | Speed-up | Doubling time |
+|---|---|---|---|---|
+| **Anthropic's own** | 15.3 a year to Oct 2025 | 32.3 a year since | 2.1× | 4 → 2 months |
+| **OpenAI's own** | +9.4 in 2025 | +22.3 in 2026 | 2.4× | 6 → 3 months |
+| **All labs, METR's analysis** ([[metr-anthropic-ai-rd-acceleration]]) | 17 a year to Oct 2025 | 24 a year since | 1.4× | 3½ → 2½ months |
+| **Epoch's public index** | +16.2 in 2025 | +20.1 in 2026 | 1.2× | 4 → 3 months |
 
-- [[moc-frontier-model-releases]]: every major release, with the few test scores that stay comparable between them.
+*Points on each index. Doubling times are ours, rounded, from the 5-point rule, so treat them as rough. Scores can't be compared between indexes. The labs' own rows include unreleased models.*
 
-## 2. Are they passing human experts?
+All four agree that recent progress is very fast: a doubling every two to three months. They disagree about how slow things were before. The more a measure relies on a lab's private tests and unreleased models, the bigger the speed-up. Either the labs see it first, or they flatter themselves.
 
-An index can hide the moment AI overtakes people in a field. These are cases, not trends, but they are hard to explain away.
+For single tests and release dates, see [[moc-frontier-model-releases]].
+
+## 2. Is it passing human experts?
+
+An index can hide the moment AI overtakes people in a field. Maths is the clearest case:
+
+![Line chart of famous maths problems solved since 2000, cumulative: a slow climb to about 90 by 2024, then a jump to over 320 by late 2026](/assets/maths-problems-solved-since-2000.png)
+*Famous maths problems solved since 2000, plus Erdős problems from September 2025. Shared on X in late November 2026; maker unknown. Adding the Erdős problems part-way makes the jump look sharper.*
 
 | Field | State of play | Go to |
 |---|---|---|
-| **Maths** | Clearest case: several Millennium Prize problems claimed as solved since September 2026 | [[moc-ai-and-mathematics]] |
-| **Cybersecurity** | Break-ins cut from weeks to minutes; strong trend data | [[moc-ai-cyber-attacks]] |
+| **Maths** | Several Millennium Prize problems claimed as solved since September 2026 | [[moc-ai-and-mathematics]] |
+| **Hacking** | Break-ins cut from weeks to minutes | [[moc-ai-cyber-attacks]] |
 | **Physics** | Agents chose, solved and wrote up a paper | [[herzog-stergiou-ai-physics-cft]] |
 | **History and literature** | First real discoveries, late 2026 | [[moc-ai-and-humanities]] |
 | **Software** | Anthropic says AI writes over 90% of the changes to its core code | [[claude-fable-5-2]] |
@@ -67,21 +100,27 @@ An index can hide the moment AI overtakes people in a field. These are cases, no
 
 ## 3. Is AI speeding up AI research?
 
-This matters most, because it could make the speed-up feed itself. The full map is [[recursive-self-improvement]]. The main data:
+This matters most, because progress could then feed itself. The full map is [[recursive-self-improvement]].
 
-- **Outside audit:** [[metr-anthropic-ai-rd-acceleration]]. METR estimates Anthropic is progressing about twice as fast as before, and guesses about 80% of the extra comes from AI. Most of the evidence was redacted.
-- **Anthropic's metrics:** [[anthropic-recursive-self-improvement]]. Code per engineer up 8×, which Anthropic itself calls "almost certainly an overstatement".
+![Anthropic chart of code merged per engineer by quarter, 2021 to 2026: flat at about 1× until the end of 2024, then 2.5× by late 2025 and 8× in the second quarter of 2026](/assets/anthropic-recursive-self-improvement-code-per-person.png)
+*Code merged per engineer at Anthropic, against its pre-2025 average. Anthropic calls this measure "almost certainly an overstatement". Full entry: [[anthropic-recursive-self-improvement]].*
+
+- **Outside audit:** [[metr-anthropic-ai-rd-acceleration]]. METR estimates Anthropic is progressing about twice as fast as before, and guesses about 80% of the speed-up comes from AI. Most of the evidence was redacted.
 - **OpenAI's metrics:** [[openai-research-acceleration-view-inside]] (September) and its [November report](https://openai.com/index/research-acceleration-jagged-frontier/). Agents finished 46% of two-to-four-hour research tasks without help in October, up from 23% in March.
 - **Forecasts built on this:** [[ai-futures-timelines-2027-after-all]], [[anthropic-acceleration-in-ai-capabilities]].
 
-## 4. Is more going in?
+## 4. How much more is going in?
 
-If capability is speeding up, is that just more money and chips? Partly, but METR is "confident" that Anthropic's speed-up did not come from faster growth in training compute.
+This is the one series that goes back decades.
 
-- **Computing power:** for the largest language models, up about 5× a year since 2020 ([Epoch](https://epoch.ai/trends), Nov 2026). Fast, but steady.
-- **Money:** the cost of training them is up about 3.5× a year (same source).
+![Scatter chart on a log scale of computing power used to train 550 notable AI models, 1950 to December 2026. It doubled about every 20 months to 2010 and about every 6 months since, from Theseus in 1950 to GPT-6 Astra in 2026](/assets/ai-training-compute-1950-2026-12.svg)
+*Calculations used to train each model. Many are estimates. Data: [Epoch AI](https://epoch.ai/data/ai-models), Dec 2026, CC BY; trend lines are ours and match [Epoch's own 2022 finding](https://epoch.ai/publications/compute-trends).*
+
+Computing power sped up around 2010 and has grown at a similar rate since. So it helps explain why AI advances fast, but not why it sped up in 2024. METR is also "confident" that faster growth in computing power isn't behind Anthropic's recent speed-up.
+
+- **Money:** the cost of training the largest models is up about 3.5× a year since 2020 ([Epoch](https://epoch.ai/trends), Nov 2026).
 - **Better methods:** [[anthropic-roadshow-compute-multiplier-slide]]. Bends upward, but the axis has no numbers.
-- **Learning from raw text:** a basic measure of how well a model predicts text has improved 4 to 10 times faster at OpenAI since early 2026 than in 2022–25 ([METR](https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/), Nov 2026). Test scores haven't jumped to match, and METR's staff disagree about what that means.
+- **Learning from raw text:** at OpenAI this has improved 4 to 10 times faster since early 2026 than in 2022–25 ([METR](https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/), Nov 2026). Test scores haven't jumped to match, and METR's staff disagree about what that means.
 
 ## 5. Can you see it yourself?
 
@@ -92,17 +131,20 @@ Weak as proof, but the quickest way to feel it.
 - [[jacob-tsimerman-riemann-herald]]: a Fields Medallist who says he has no career to go back to.
 - [[ai-capability-perception-gap]]: why many people don't see it.
 
-## 6. What if it's an illusion?
+## 6. How sure can we be?
+
+That AI is advancing fast: very. That it sped up again in 2026: not yet.
 
 - **The tests are running out.** Near 100%, a test can't tell a good model from a better one, so the newest scores are the least certain.
-- **You can choose your dates.** Paul Kedrosky finds [no significant change of pace](https://paulkedrosky.com/the-ai-re-acceleration-that-wasnt/) when all of Epoch's models are counted, not only the record-setters (Sep 2026; full method behind a paywall). OpenAI itself drew [one straight line](/ref/openai-eci-over-time#is-the-speed-up-real) two days before its "accelerated" chart.
+- **You can choose your dates.** OpenAI drew [one straight line](/ref/openai-eci-over-time#is-the-speed-up-real) through its index two days before publishing the "accelerated" chart above.
+- **Some see no speed-up.** Paul Kedrosky finds [no significant change of pace](https://paulkedrosky.com/the-ai-re-acceleration-that-wasnt/) when every model on Epoch's index is counted, not only the record-setters. He also says relative gains have shrunk since a 2024 peak. That is the nearest we found to a case that AI is slowing (Sep 2026; full method paywalled).
 - **It isn't everywhere.** Epoch found a speed-up on [three of four measures](https://epoch.ai/publications/have-ai-capabilities-accelerated) (Apr 2026), mostly in coding and maths, where answers are easy to check.
-- **Catching up isn't speeding up.** Anthropic trailed the leaders before late 2025, so part of its jump may be catch-up. That is one reason the all-labs figure is lower.
+- **Catching up isn't speeding up.** Anthropic trailed the leaders before late 2025, so part of its jump may be catch-up.
 - **The labs mark their own work.** They pick the tests, and they gain from looking fast.
 
-## What would settle it?
+### What would settle it?
 
-- Harder tests, so the next models don't all score near 100%.
+- Harder tests and longer tasks, so the next models don't all score near 100%.
 - The labs publishing their private tests, or letting outsiders run them.
 - Another six months of Epoch's public index. If the labs are seeing something real, it should bend too.
 

@@ -70,6 +70,7 @@ Partly. How big it looks depends on whose index you use and how you draw the lin
 *OpenAI's figures run to 1 December. Epoch row: our calculation from [its public scores](https://epoch.ai/data/eci_scores.csv), 24 Dec 2026. It includes the "Pro" versions; without them it is +13.4 and +22.8, or 1.7×.*
 
 - **The two agree about 2026:** 20 to 23 points. They disagree about how slow 2025 was.
+- **On Epoch's index every recent year was fast:** 18 points in 2024, 16 in 2025, 20 in 2026 ([chart](/ref/moc-ai-acceleration-evidence#1-how-fast-are-its-abilities-growing)).
 - **OpenAI drew it as a straight line two days earlier.** The GPT-Ada system card plots v1.3 of the same index, public releases only, with one line of 14.1 points a year from o1 to GPT-6.3 Astra. No bend is claimed there.
 - **The new chart uses internal dates and models,** and compares two calendar years. That shows recent progress sooner, but any start and end point is a choice.
 - **The top scores are the shakiest.** GPT-Ada's 90% interval is 170.9 to 179.5, from only 43 of the 108 test groups. Epoch warns that many tests are close to maxed out.
@@ -79,7 +80,7 @@ OpenAI doesn't claim to know the cause. It says it will keep watching the index 
 
 ## See also
 
-- [[moc-ai-acceleration-evidence]]: where this fits in the wider evidence
+- [[moc-ai-acceleration-evidence]]: how fast AI is advancing overall, in charts
 - [[anthropic-acceleration-in-ai-capabilities]]: Anthropic's version of the same index, with the same kind of bend
 - [[metr-anthropic-ai-rd-acceleration]]: an outside check of Anthropic's
 - [[openai-research-acceleration-view-inside]]: OpenAI's September report on AI speeding up its own research
