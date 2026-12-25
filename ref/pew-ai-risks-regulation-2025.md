@@ -16,6 +16,8 @@ tags: [ai-regulation, public-opinion, ai-experts, survey, risk-perception, bias,
 - **Published**: April 3, 2025
 - **Organization**: Pew Research Center
 
+See also [[experts-vs-public-ai]], which sets this beside newer surveys.
+
 ## Overview
 
 Major comparative survey examining where AI experts and the American public diverge and align on AI's challenges and opportunities. Key findings: experts are far more enthusiastic while the public is increasingly concerned, but both groups worry about insufficient regulation and lack confidence in government and industry to address AI responsibly.
