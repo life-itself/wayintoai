@@ -7,15 +7,15 @@ Drafted 25 December 2026 to point at [the evidence map](../ref/moc-ai-accelerati
 
 ## Thread
 
-**1.** Media: maths chart (screenshot)
+**1.** Media: answers tree (screenshot)
 
-Famous maths problems solved, 2000 to 2025: about 4 a year.
+Is AI progress speeding up?
 
-In 2026: 23.
+I built a wiki page to pull the evidence together: what's solid, what's likely and what's disputed.
 
-AI was used in 22 of them, including the Riemann hypothesis and Navier–Stokes.
+Short answer: it clearly sped up around 2024. Whether it did again in 2026 is still open. 🧵
 
-Maths went first. Here's how fast the rest is moving 🧵
+https://wayintoai.com/ref/moc-ai-acceleration-evidence
 
 **2.** Media: task length chart (screenshot)
 
@@ -27,7 +27,17 @@ September, on harder tests: about 40.
 
 It gets those right half the time. But the length keeps doubling, every 3 to 4 months.
 
-**3.** Media: both pelican videos
+**3.** Media: maths chart (screenshot)
+
+Maths is where it shows most.
+
+Famous problems solved, 2000 to 2025: about 4 a year.
+
+In 2026: 23.
+
+AI was used in 22 of them, including the Riemann hypothesis and Navier–Stokes.
+
+**4.** Media: both pelican videos
 
 You can see it in one prompt: "a pelican riding a bicycle".
 
@@ -35,7 +45,7 @@ First, the best Claude at the start of 2026. Then the best Claude at the end.
 
 One year apart. (By @alexalbert__ at Anthropic)
 
-**4.** Media: Anthropic chart
+**5.** Media: Anthropic chart
 
 And AI is now helping to build AI.
 
@@ -43,16 +53,16 @@ METR, an outside tester, was let inside Anthropic. Its estimate: progress there 
 
 Caveat: Anthropic blacked out most of the key evidence.
 
-**5.** Media: OpenAI chart
+**6.** Media: OpenAI chart
 
-So is AI speeding up again? Depends who's counting.
+So did it speed up again in 2026? Depends who's counting.
 
 OpenAI's own index: up 9 points in 2025, 22 in 2026.
 Epoch's public one, for OpenAI's models: 16, then 20.
 
 Very fast either way. Faster than last year? Not settled.
 
-**6.** No media, so the link shows its card
+**7.** No media, so the link shows its card
 
 I looked for a main measure that shows AI slowing down. I didn't find one.
 
@@ -75,9 +85,10 @@ https://wayintoai.com/ref/moc-ai-acceleration-evidence
 
 | Tweet | File |
 |---|---|
-| 1 | [Maths chart](https://wayintoai.com/assets/maths-problems-solved-2000-2026.svg) |
+| 1 | [Answers tree](https://wayintoai.com/assets/ai-advance-answers-tree-2026-12.svg) |
 | 2 | [Task length chart](https://wayintoai.com/assets/ai-task-length-metr-2026-12.svg) |
-| 3 | [Pelican, start of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-4-5.mp4) (15 seconds) and [end of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-5-6.mp4) (112 seconds, sound). Or quote [the original post](https://x.com/alexalbert__/status/2135100921264971953), which is sharper |
-| 4 | [Anthropic chart](https://wayintoai.com/assets/anthropic-rsi-pace-fig1-aeci-frontier.png) |
-| 5 | [OpenAI chart](https://wayintoai.com/assets/openai-eci-over-time-2026-12.png) |
+| 3 | [Maths chart](https://wayintoai.com/assets/maths-problems-solved-2000-2026.svg) |
+| 4 | [Pelican, start of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-4-5.mp4) (15 seconds) and [end of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-5-6.mp4) (112 seconds, sound). Or quote [the original post](https://x.com/alexalbert__/status/2135100921264971953), which is sharper |
+| 5 | [Anthropic chart](https://wayintoai.com/assets/anthropic-rsi-pace-fig1-aeci-frontier.png) |
+| 6 | [OpenAI chart](https://wayintoai.com/assets/openai-eci-over-time-2026-12.png) |
 | Spare | [Will Smith eating pasta, 2023 to 2026](https://wayintoai.com/assets/ai-evolution-willsmith-pasta.mp4). Found on X, said to be from Reddit; maker unknown |

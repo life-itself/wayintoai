@@ -117,10 +117,10 @@ This matters most, because progress could then feed itself. The full map is [[re
 
 ## 4. How much more is going in?
 
-This is the one series that goes back decades.
+Training an AI model takes a huge number of calculations. This chart shows how many went into each notable model since 1950. It is the one measure that goes back decades.
 
 ![Scatter chart on a log scale of computing power used to train 550 notable AI models, 1950 to December 2026. It doubled about every 20 months to 2010 and about every 6 months since, from Theseus in 1950 to GPT-6 Astra in 2026](/assets/ai-training-compute-1950-2026-12.svg)
-*Calculations used to train each model. Many are estimates. Data: [Epoch AI](https://epoch.ai/data/ai-models), Dec 2026, CC BY; trend lines are ours and match [Epoch's own 2022 finding](https://epoch.ai/publications/compute-trends).*
+*The computing power used to train AI models: how many calculations went into making each one. One dot is one model, and many are estimates. Data: [Epoch AI](https://epoch.ai/data/ai-models), Dec 2026, CC BY; trend lines are ours and match [Epoch's own 2022 finding](https://epoch.ai/publications/compute-trends).*
 
 Computing power sped up around 2010 and has grown at a similar rate since. So it helps explain why AI advances fast, but not why it sped up in 2024. METR is also "confident" that faster growth in computing power isn't behind Anthropic's recent speed-up.
 
