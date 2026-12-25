@@ -3,6 +3,8 @@ created: 2026-12-24
 updated: 2026-12-25
 tags: [moc, ai-progress, acceleration, evidence, data, charts, benchmarks, recursive-self-improvement, epoch-ai, metr]
 image: /assets/how-fast-is-ai-advancing-card.png
+featured: true
+newsletter: weekly
 ---
 
 # How fast is AI advancing?
