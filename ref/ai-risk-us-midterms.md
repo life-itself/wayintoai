@@ -24,7 +24,7 @@ By autumn 2026 AI risk had moved from tech circles to national politics. Insider
 - **The bills** (per NBC), none likely to pass before the election:
   - a **superintelligence ban** (Bernie Sanders and Greg Casar): no developing or deploying superintelligent AI that humans can't control
   - the **AI Kill Switch Act** (Ted Lieu, D, and Nathaniel Moran, R): developers must be able to "throttle, suspend or shut down" their most powerful systems
-  - the **Frontier Act** (Lori Trahan, D, and Jay Obernolte, R): safety and transparency rules for large AI companies
+  - the **Frontier Act** (Lori Trahan, D, and Jay Obernolte, R): safety and transparency rules for large AI companies, and a power for the Commerce Secretary to suspend a model that poses "an imminent catastrophic risk"
 - **The resistance.** Speaker Mike Johnson said AI is "not one that we can rush into". Asked whether he had concerns about extinction risk, President Trump said: "No, I don't have any."
 - **Prime time.** On 6 October Jon Stewart gave Coxon 26 minutes on The Daily Show. By 21 October it had 4.2M YouTube views.
 - **The labs respond.** On 21 October, per Fox News, Dario Amodei posted a long defence of Anthropic's safety record and of its refusal to sell to Chinese state-controlled companies.

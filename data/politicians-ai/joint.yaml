@@ -1,0 +1,23 @@
+# Statements signed by several people. Refer to one from an entries list as {joint: name}.
+call:
+  date: 2026-09-21
+  where: "A Call for Control of Frontier AI Models, joint statement (PDF)"
+  url: https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf
+  quote: Companies to develop transparent safety protocols, including mandatory pre-deployment testing and independent evaluation
+  asks: [rules, treaty]
+  read_asks: [treaty]
+  reading: 'The signatories also agree to "explore creating an international institution" to set standards and verify them. That could lead to a treaty but does not promise one.'
+ausletter:
+  date: 2026-12-14
+  where: "Open letter to the Prime Minister"
+  url: https://www.australiansforaisafety.com.au/letters/end-race-humans-control
+  quote: prohibiting unsafe recursive self-improvement in Australia, supported by oversight and regulation of any frontier training
+  asks: [rsi, rules, treaty]
+  note: The letter also asks for international rules through the G20.
+ukletter:
+  date: 2026-09-11
+  where: "Letter from more than 70 MPs and peers (PDF)"
+  url: https://images.controlai.com/final%20letter.pdf
+  quote: "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  asks: [ban, treaty]
+  note: "Some signed after the letter was sent. The government says it does not support the bill the letter backs."
