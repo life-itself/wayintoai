@@ -32,7 +32,7 @@ Once you decide AI can't be stopped, the only question left is who builds it, an
 
 By [2018](https://openai.com/charter/) that was in OpenAI's charter. To influence how AI affects the world, the company had to be at the cutting edge, because "policy and safety advocacy alone would be insufficient".[^charter]
 
-**2. You can't make it safe unless you build it.** Anthropic made this case in [2023](https://www.anthropic.com/news/core-views-on-ai-safety). Nobody yet knew how to make very powerful AI behave well, it said, and a major reason for the company to exist was to do safety research on frontier models. It admitted that this could speed things up. It also said that if the problem proved unsolvable, its job would be to raise the alarm.[^core]
+**2. You can't make it safe unless you build it.** Anthropic made this case in [2023](https://www.anthropic.com/news/core-views-on-ai-safety). Nobody yet knew how to make very powerful AI behave well, it said. It might prefer progress to be slower, but it had to plan for the future it expected, not the one it hoped for. So a major reason for the company to exist was that "we believe it's necessary to do safety research on 'frontier' AI systems". It admitted that this could speed things up.[^core]
 
 **3. Start sooner, go slower.** In [2023](https://openai.com/index/planning-for-agi-and-beyond/) OpenAI said many of its people thought the safest path was for powerful AI to arrive soon and then develop gradually. Labs would find it easier to coordinate, and there would be less spare computing power around to cause a sudden jump. The slowing down would come later, at the critical moments.[^planning]
 
@@ -103,7 +103,7 @@ This is a history of the best-known voices, not a survey of everyone. There were
 
 [^charter]: The charter also promises that if a safety-minded project gets close to building human-level AI first, OpenAI will stop competing and help it.
 
-[^core]: Anthropic also said it wanted to avoid safety research speeding up the release of dangerous technology.
+[^core]: From [Core Views on AI Safety](https://www.anthropic.com/news/core-views-on-ai-safety), March 2023, in the section on the role of frontier models. Anthropic called this a difficult trade-off. On one side, it had to make every effort to stop safety research from speeding up the release of dangerous technology. On the other, too much caution would leave the most safety-minded researchers working on systems far behind the frontier, and slow down research it saw as vital. It also said that if safety proved unsolvable, its job would be to raise the alarm.
 
 [^planning]: The same post says governments should have sight of very large training runs, and that it may become important for leading labs to agree limits on how fast computing power grows.
 
