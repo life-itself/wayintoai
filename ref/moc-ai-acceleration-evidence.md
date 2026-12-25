@@ -114,7 +114,7 @@ For single tests and release dates, see [[moc-frontier-model-releases]].
 
 ## 2. Is it passing human experts?
 
-An index can hide the moment AI overtakes people in a field. Maths is the clearest case:
+An index can hide the moment AI overtakes people in a field. Maths is the clearest case.
 
 From 2000 to 2025, people solved about four famous problems a year ([chart](#humans-cracked-about-4-famous-maths-problems-a-year-in-2026-it-was-23)). In 2026 the count was 23, and AI was used in 22 of them. Three are Millennium Prize problems: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer.
 
