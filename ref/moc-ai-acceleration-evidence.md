@@ -16,7 +16,7 @@ image: /assets/ai-task-length-metr-2026-12.svg
 
 ## The evidence in brief
 
-1. **Abilities are growing about twice as fast as before 2024.** In September 2024 the best model could do software tasks that take a person 20 minutes. By April 2026 it was about 16 hours. [Charts](#1-how-fast-are-its-abilities-growing)
+1. **Abilities are growing about twice as fast as before 2024.** In September 2024 the best model could do software tasks that take a person 20 minutes. By April 2026 it was about 16 hours, and on newer, harder tests about 40 by September. [Charts](#1-how-fast-are-its-abilities-growing)
 2. **AI is passing experts, starting with maths.** Several Millennium Prize problems have been claimed as solved since September 2026. Hacking is close behind; physics and history have their first cases. [More](#2-is-it-passing-human-experts)
 3. **AI is now speeding up its own development.** An outside audit found Anthropic progressing about twice as fast as before, and put most of the extra down to AI. [More](#3-is-ai-speeding-up-ai-research)
 4. **Much more is going in, but that isn't all of it.** The computing power used to train models doubles about every six months. That rate hasn't changed much since 2010. [Chart](#4-how-much-more-is-going-in)
@@ -30,7 +30,9 @@ image: /assets/ai-task-length-metr-2026-12.svg
 
 **How to read it.** Each step up the side is a multiple, not an amount. A straight line means steady doubling, which is already very fast: at one doubling every four months, tasks get eight times longer each year. When the line gets *steeper*, the doubling itself is speeding up. That is what happened around 2024.
 
-**Where it stops.** METR's data ends in April 2026. Its tests are too short to measure anything reliably above 16 hours, and it has stopped updating the page. For the rest of 2026 we have to use the indexes below.
+**Where it stops.** This chart ends in April 2026, because METR's original tests are too short to measure anything reliably above 16 hours. In November it [added 36 harder tasks](https://metr.org/blog/2026-11-20-q4-2026-capability-update/). On the new mix GPT-6 Astra (September) reaches about 40 hours, a working week, though the range starts at 13 hours and has no useful top.
+
+**The two sets can't be joined.** On the harder mix Claude Opus 4.6 gets 6 hours, not 12. But the pace is much the same: doubling every 3.6 months since 2024.
 
 ## The questions behind it
 
@@ -138,6 +140,7 @@ That AI is advancing fast: very. That it sped up again in 2026: not yet.
 - **The tests are running out.** Near 100%, a test can't tell a good model from a better one, so the newest scores are the least certain.
 - **You can choose your dates.** OpenAI drew [one straight line](/ref/openai-eci-over-time#is-the-speed-up-real) through its index two days before publishing the "accelerated" chart above.
 - **Some see no speed-up.** Paul Kedrosky finds [no significant change of pace](https://paulkedrosky.com/the-ai-re-acceleration-that-wasnt/) when every model on Epoch's index is counted, not only the record-setters. He also says relative gains have shrunk since a 2024 peak. That is the nearest we found to a case that AI is slowing (Sep 2026; full method paywalled).
+- **METR's own index sees no clear change.** Across all the public models it tested, up to September 2026, it found [no strong acceleration or deceleration](https://metr.org/blog/2026-11-20-q4-2026-capability-update/). It did see hints of a change at some companies, but isn't sure of them.
 - **It isn't everywhere.** Epoch found a speed-up on [three of four measures](https://epoch.ai/publications/have-ai-capabilities-accelerated) (Apr 2026), mostly in coding and maths, where answers are easy to check.
 - **Catching up isn't speeding up.** Anthropic trailed the leaders before late 2025, so part of its jump may be catch-up.
 - **The labs mark their own work.** They pick the tests, and they gain from looking fast.
