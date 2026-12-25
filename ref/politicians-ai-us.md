@@ -22,7 +22,7 @@ This is the US part of [[moc-politicians-ai-pause|Where politicians stand on lim
 
 ### For and against, seat by seat
 
-<iframe src="/ref/politicians-ai-congress.html" title="Interactive chart: every seat in the new US Congress, by position on limiting AI" width="100%" height="600" loading="lazy"></iframe>
+<iframe src="/ref/politicians-ai-congress.html" title="Interactive chart: every seat in the new US Congress, by position on limiting AI" width="100%" height="575" loading="lazy"></iframe>
 
 *One dot per seat: hover to see who it is, click or tap for quotes and sources. 27 of 100 senators and 64 of 435 House members back at least one limit. Four members who reject a pause but back another limit are in light blue. Grey means we found no clear position either way.*
 

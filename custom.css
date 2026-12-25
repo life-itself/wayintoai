@@ -238,5 +238,5 @@ body:has(#subscribe) #footer-subscribe { display: none; }
 
 /* Interactive chart of Congress, embedded in ref/politicians-ai-us. Heights fit
    the chart at each width, so the frame never scrolls. */
-iframe[src*="politicians-ai-congress"] { border: 1px solid var(--site-rule); display: block; height: 600px; width: 100%; }
+iframe[src*="politicians-ai-congress"] { border: 1px solid var(--site-rule); display: block; height: 575px; width: 100%; }
 @media (max-width: 800px) { iframe[src*="politicians-ai-congress"] { height: 960px; } }
