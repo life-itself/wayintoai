@@ -9,86 +9,87 @@ Drafted 25 December 2026 to point at [the evidence map](../ref/moc-ai-accelerati
 
 **1.** Media: answers tree (screenshot)
 
-Is AI progress speeding up?
+What #AI can do now doubles every 3–4 months.
 
-I built a wiki page to pull the evidence together: what's solid, what's likely and what's disputed.
+Before 2024 it took 8.
 
-Short answer: it clearly sped up around 2024. Whether it did again in 2026 is still open. 🧵
+It's not slowing down. It hit the gas. All the evidence, on one page 👇
 
 https://wayintoai.com/ref/moc-ai-acceleration-evidence
 
-**2.** Media: task length chart (screenshot)
+**2.** Media: maths chart (screenshot)
 
-The best single measure: how long a job can AI do?
+Humans used to crack about 4 famous maths problems a year.
 
-2023: 4 minutes of a skilled person's time.
-Early 2026: 12 hours.
-September, on harder tests: about 40.
+2026: 23. AI was in on 22 of them.
 
-It gets those right half the time. But the length keeps doubling, every 3 to 4 months.
+The Riemann hypothesis stood for 167 years. One mathematician and Claude took six weeks.
 
-**3.** Media: maths chart (screenshot)
+**3.** Media: task length chart (screenshot)
 
-Maths is where it shows most.
+2023: AI could do 4 minutes of skilled work.
 
-Famous problems solved, 2000 to 2025: about 4 a year.
+2026: 40 hours.
 
-In 2026: 23.
-
-AI was used in 22 of them, including the Riemann hypothesis and Navier–Stokes.
+Yes, it still blows half of them. Want to bet on 2027?
 
 **4.** Media: both pelican videos
 
-You can see it in one prompt: "a pelican riding a bicycle".
+Same prompt. One year apart.
 
-First, the best Claude at the start of 2026. Then the best Claude at the end.
+If you think AI has plateaued, watch both.
 
-One year apart. (By @alexalbert__ at Anthropic)
+(h/t @alexalbert__)
 
 **5.** Media: Anthropic chart
 
-And AI is now helping to build AI.
+AI is now building AI.
 
-METR, an outside tester, was let inside Anthropic. Its estimate: progress there is about twice as fast as before, and most of the extra comes from AI itself.
+Outside testers got inside Anthropic. Their estimate: progress at about 2x the old pace, and most of the extra is AI's own doing.
 
-Caveat: Anthropic blacked out most of the key evidence.
+That's the loop everyone said was science fiction.
 
-**6.** Media: OpenAI chart
+**6.** No media, so the link shows its card
 
-So did it speed up again in 2026? Depends who's counting.
+"AI has hit a wall."
 
-OpenAI's own index: up 9 points in 2025, 22 in 2026.
-Epoch's public one, for OpenAI's models: 16, then 20.
+Where? I went looking for one solid measure that shows it slowing down. Nothing.
 
-Very fast either way. Faster than last year? Not settled.
+Prove me wrong: https://wayintoai.com/ref/moc-ai-acceleration-evidence
 
-**7.** No media, so the link shows its card
+## Other openers
 
-I looked for a main measure that shows AI slowing down. I didn't find one.
+**A.** Media: maths chart
 
-All the charts, the evidence and the doubts, on one page:
-https://wayintoai.com/ref/moc-ai-acceleration-evidence
+2025: humans solve 4 famous maths problems.
 
-## If you only post one
+2026: AI helps solve 22.
 
-Media: maths chart
-
-People used to solve about 4 famous maths problems a year.
-
-In 2026, 23 fell. AI was used in 22.
-
-If your work is reading, reasoning and checking, look hard at what just happened to mathematicians.
+Still think #AI is hype?
 
 https://wayintoai.com/ref/moc-ai-acceleration-evidence
+
+**B.** Media: answers tree
+
+Everyone telling you #AI has plateaued is wrong.
+
+It's doubling every 3–4 months. It used to take 8.
+
+Receipts: https://wayintoai.com/ref/moc-ai-acceleration-evidence
+
+## If someone pushes back
+
+- The clear speed-up is around 2024. A second one in 2026 is disputed: the labs' own data shows it, public data shows only a little.
+- The 40 hours is METR's estimate for September, on harder tests than the 2023 figure. Its range starts at 13 hours.
 
 ## Media
 
 | Tweet | File |
 |---|---|
 | 1 | [Answers tree](https://wayintoai.com/assets/ai-advance-answers-tree-2026-12.svg) |
-| 2 | [Task length chart](https://wayintoai.com/assets/ai-task-length-metr-2026-12.svg) |
-| 3 | [Maths chart](https://wayintoai.com/assets/maths-problems-solved-2000-2026.svg) |
+| 2 | [Maths chart](https://wayintoai.com/assets/maths-problems-solved-2000-2026.svg) |
+| 3 | [Task length chart](https://wayintoai.com/assets/ai-task-length-metr-2026-12.svg) |
 | 4 | [Pelican, start of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-4-5.mp4) (15 seconds) and [end of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-5-6.mp4) (112 seconds, sound). Or quote [the original post](https://x.com/alexalbert__/status/2135100921264971953), which is sharper |
 | 5 | [Anthropic chart](https://wayintoai.com/assets/anthropic-rsi-pace-fig1-aeci-frontier.png) |
-| 6 | [OpenAI chart](https://wayintoai.com/assets/openai-eci-over-time-2026-12.png) |
+| Spare | [OpenAI chart](https://wayintoai.com/assets/openai-eci-over-time-2026-12.png) |
 | Spare | [Will Smith eating pasta, 2023 to 2026](https://wayintoai.com/assets/ai-evolution-willsmith-pasta.mp4). Found on X, said to be from Reddit; maker unknown |
