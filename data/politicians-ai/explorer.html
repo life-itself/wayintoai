@@ -112,7 +112,7 @@ input[type=search]{width:100%}.bar label:first-child{flex:1 1 100%}.bar label.se
 <script type="application/json" id="data">__DATA__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
-if(new URLSearchParams(location.search).has('embed'))document.documentElement.classList.add('embed');
+if(window.self!==window.top)document.documentElement.classList.add('embed');
 const POS={a:'Backs a pause or ban',l:'Backs another limit',c:'Against a pause or rules',g:'No clear position found'},ORD='alcg';
 const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
 const sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
