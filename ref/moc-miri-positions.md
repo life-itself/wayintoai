@@ -60,6 +60,7 @@ We read the 2001, 2008, 2010, 2020 and 2024 documents and Hibbard's critique dir
 
 ## Related
 
+- [How AI safety became a reason to go faster](/posts/2026-12-25-how-ai-safety-became-a-reason-to-go-faster): Rufus's essay, with MIRI as one example
 - [[if-anyone-builds-it-everyone-dies]]: Yudkowsky and Soares's 2025 book, the fullest statement of the current view
 - [[moc-ai-pause-movement]]: where MIRI sits among the groups calling for a pause or ban
 - [[moc-ai-risk-warnings]]: other warnings from inside the field

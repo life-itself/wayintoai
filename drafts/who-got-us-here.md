@@ -6,7 +6,7 @@ created: 2026-12-25
 
 # Who got us here? The people who saw AI risk first, and what they bet on
 
-Background research, started 25 December 2026 from Rufus's voice notes. Not published. The essay it led to is [[how-ai-safety-became-a-reason-to-go-faster]], which takes a different thesis from the three options below.
+Background research, started 25 December 2026 from Rufus's voice notes. Not published. The essay it led to is [How AI safety became a reason to go faster](/posts/2026-12-25-how-ai-safety-became-a-reason-to-go-faster), which takes a different thesis from the three options below.
 
 ## Possible theses
 
