@@ -77,4 +77,7 @@ Each Open Philanthropy grant on AI to the end of 2020 gets one code: TECHNICAL (
 
 ## Changes after counting began
 
-None yet.
+- 25 December 2026, before coding: text inside quote blocks is dropped before matching, so an item is matched on its own words only. Page fetching for both forums was corrected twice; no terms changed.
+- Styling code that comes with formulas on LessWrong is now removed before matching. A reader checking the sample spotted it. Removing it changed no counts.
+- LessWrong posts, LessWrong comments and EA Forum items were coded in separate batches, and checked separately.
+- The funding table has one extra code, LAB, for the 2017 grant to OpenAI. It is a grant to a company building AI, and none of the original codes fits it.
