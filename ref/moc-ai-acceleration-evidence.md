@@ -30,7 +30,7 @@ image: /assets/ai-task-length-metr-2026-12.svg
 
 **How to read it.** Each step up the side is a multiple, not an amount. A straight line means steady doubling, which is already very fast: at one doubling every four months, tasks get eight times longer each year. When the line gets *steeper*, the doubling itself is speeding up. That is what happened around 2024.
 
-**Where it stops.** This chart ends in April 2026, because METR's original tests are too short to measure anything reliably above 16 hours. In November it [added 36 harder tasks](https://metr.org/blog/2026-11-20-q4-2026-capability-update/). On the new mix GPT-6 Astra (September) reaches about 40 hours, a working week, though the range starts at 13 hours and has no useful top.
+**Where it stops.** This chart ends in April 2026, because METR's original tests are too short to measure anything reliably above 16 hours. In November it [[metr-capability-update-q4-2026|added 36 harder tasks]]. On the new mix GPT-6 Astra (September) reaches about 40 hours, a working week, though the range starts at 13 hours and has no useful top.
 
 **The two sets can't be joined.** On the harder mix Claude Opus 4.6 gets 6 hours, not 12. But the pace is much the same: doubling every 3.6 months since 2024.
 
@@ -144,7 +144,7 @@ That AI is advancing fast: very. That it sped up again in 2026: not yet.
 - **The tests are running out.** Near 100%, a test can't tell a good model from a better one, so the newest scores are the least certain.
 - **You can choose your dates.** OpenAI drew [one straight line](/ref/openai-eci-over-time#is-the-speed-up-real) through its index two days before publishing the "accelerated" chart above.
 - **Some see no speed-up.** Paul Kedrosky finds [no significant change of pace](https://paulkedrosky.com/the-ai-re-acceleration-that-wasnt/) when every model on Epoch's index is counted, not only the record-setters. He also says relative gains have shrunk since a 2024 peak. That is the nearest we found to a case that AI is slowing (Sep 2026; full method paywalled).
-- **METR's own index sees no clear change.** Across all the public models it tested, up to September 2026, it found [no strong acceleration or deceleration](https://metr.org/blog/2026-11-20-q4-2026-capability-update/). It did see hints of a change at some companies, but isn't sure of them.
+- **METR's own index sees no clear change.** Across all the public models it tested, up to September 2026, it found [[metr-capability-update-q4-2026|no strong acceleration or deceleration]]. It did see hints of a change at some companies, but isn't sure of them.
 - **It isn't everywhere.** Epoch found a speed-up on [three of four measures](https://epoch.ai/publications/have-ai-capabilities-accelerated) (Apr 2026), mostly in coding and maths, where answers are easy to check.
 - **Catching up isn't speeding up.** Anthropic trailed the leaders before late 2025, so part of its jump may be catch-up.
 - **The labs mark their own work.** They pick the tests, and they gain from looking fast.

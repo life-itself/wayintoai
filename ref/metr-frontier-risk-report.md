@@ -81,6 +81,7 @@ It also shows how fast this evidence ages. Two months after publication, the [[o
 ## Related
 
 - [[moc-metr]]: all of METR's 2026 reports
+- [[metr-capability-update-q4-2026]]: METR's November tests of public models
 - [[metr-openai-hugging-face-investigation]]: METR on the July attack
 - [[metr-anthropic-control-assessment]] and [[metr-anthropic-alignment-assessment]]: the December follow-ups at Anthropic
 - [[elizabeth-barnes-we-are-not-on-top-of-it]]

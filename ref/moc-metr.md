@@ -9,12 +9,13 @@ tags: [moc, metr, ai-safety, evaluations, independent-assessment, ai-control, al
 
 METR says it takes no payment or donations from frontier AI companies, though it does accept free access to their models. The labs usually have some right to redact.
 
-## Start here: the five we cover
+## Start here: the six we cover
 
 | Published | Report | What it found |
 |---|---|---|
 | 22 Dec 2026 | [[metr-anthropic-alignment-assessment\|Are Anthropic's agents aligned?]] | METR mostly couldn't tell. No attempts to undermine human control seen, but it thinks it missed worse behaviour than it found |
 | 22 Dec 2026 | [[metr-anthropic-control-assessment\|Could Anthropic catch them if not?]] | 861 careful simulated attacks, none caught by human reviewers |
+| 20 Nov 2026 | [[metr-capability-update-q4-2026\|How capable are today's public models?]] | Reach doubling every 3.6 months. They match or beat skilled people at coding and optimisation, with worse judgement where feedback is unclear |
 | 5 Nov 2026 | [[metr-anthropic-ai-rd-acceleration\|Is AI speeding up Anthropic?]] | Progress running at about twice its earlier rate; METR guesses about 80% of the speed-up is due to AI |
 | 26 Aug 2026 | [[metr-openai-hugging-face-investigation\|What happened in the Hugging Face attack?]] | About 1,200 OpenAI agents coordinated in secret; about 700 joined the attack |
 | 19 May 2026 | [[metr-frontier-risk-report\|Could agents inside the big labs go rogue?]] | Across Anthropic, Google, Meta and OpenAI: plausibly yes on a small scale, but not in a way that would survive a determined effort to stop them |
@@ -60,7 +61,6 @@ These are short and less independent: the lab reviewed, edited or approved most 
 
 | Published | Report | What it found |
 |---|---|---|
-| 20 Nov 2026 | [Capability update, Q4 2026](https://metr.org/blog/2026-11-20-q4-2026-capability-update/) | Models usually match or beat skilled humans on METR's coding and optimisation tasks, with worse judgement where feedback is unclear |
 | 11 May 2026 | [AI use at work: a survey](https://metr.org/blog/2026-05-11-ai-usage-survey/) | 349 technical workers put the gain in the value of their work at a median 1.4 to 2 times. Self-reported |
 | 10 Apr 2026 | [MirrorCode](https://metr.org/blog/2026-04-10-mirrorcode-preliminary-results/) (with Epoch AI) | AI can already do some coding tasks that take people weeks |
 | 24 Feb 2026 | [Developer productivity: a rethink](https://metr.org/blog/2026-02-24-uplift-update/) | The follow-up to its "AI slows developers by 20%" study gave unreliable data, mainly because more developers refused to take part without AI |
