@@ -99,9 +99,13 @@ In 2015 Sam Altman told Elon Musk that their new lab would strongly support regu
 
 SB 1047 wasn't a bill to stop AI or slow it down. It asked the developers of the very largest models to write safety plans, have them audited, and be able to switch a model off. The safety community campaigned for it: the Center for AI Safety was one of its sponsors.
 
-OpenAI, Meta and Google wrote to oppose it. Microsoft sought large changes. The investors Andreessen Horowitz and Y Combinator campaigned against it. Anthropic opposed the first draft, got it softened, and then gave it cautious support. More than a hundred current and former staff of the leading AI companies signed a letter in favour.
+Most of the industry lobbied directly against it. OpenAI, Meta and Google wrote to oppose it. Microsoft sought large changes. The investors Andreessen Horowitz and Y Combinator campaigned against it. More than a hundred current and former staff of the leading AI companies signed a letter in favour.
 
-It passed both houses, and Governor Newsom vetoed it. The [full account](/ref/sb-1047-california-ai-safety-bill) has who did what, with sources.
+**Why did Anthropic oppose the first draft?** It said it shared the aims, but didn't want the state stepping in before any harm was done. The science was too young for a new agency to set detailed rules, it argued. Companies should write their own safety plans, and be held responsible if a catastrophe followed. The bill was softened along those lines, and Anthropic gave it cautious support. But for the kind of catastrophe we're talking about, afterwards may be too late.
+
+**Why did the governor veto it?** It passed both houses, and then Gavin Newsom refused to sign. He said it looked at how big a model was, not how it was used, so it could give the public false confidence, and that it risked holding back a useful technology. He also said California shouldn't wait for a catastrophe. [Observers saw the lobbying as a key factor](https://cset.georgetown.edu/article/governor-newsom-vetoes-sweeping-ai-regulation-sb-1047/), along with opposition from leading Democrats in Congress.
+
+The [full account](/ref/sb-1047-california-ai-safety-bill) has who did what, with sources.
 
 [^cset]: A big example is the [Center for Security and Emerging Technology](https://www.georgetown.edu/news/largest-us-center-on-artificial-intelligence-and-policy-comes-to-georgetown) (CSET) at Georgetown University, launched in 2019 with $55 million from Open Philanthropy. It has produced research on AI, chips and China, translated Chinese policy documents, and given evidence to Congress. Its founding director, Jason Matheny, [left in 2021 for senior technology and security posts in the Biden White House](https://cset.georgetown.edu/article/jason-matheny-to-serve-biden-white-house-in-national-security-and-tech-roles/). Much of its work is about US national security and competition with China. That may be useful, but it isn't a campaign to control or stop AI.
 

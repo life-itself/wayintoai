@@ -47,19 +47,38 @@ It wasn't a bill to slow AI down or stop it. It would have required safety plans
 
 The bill's sponsors were the Center for AI Safety, Economic Security California and Encode. Geoffrey Hinton and Yoshua Bengio supported it. Yann LeCun, Fei-Fei Li and Andrew Ng opposed it, as did several Democrats in Congress, including Nancy Pelosi.
 
-## Was it sabotaged?
+## How did the companies fight it?
 
-**It was lobbied against, hard and in the open.** We found no evidence of anything hidden. Three things are worth noticing:
+They lobbied directly against it, hard and in the open: letters to lawmakers and the governor, a campaign website, and trade groups working on their behalf. Three of their arguments are worth noticing:
 
 - **"Not here, not like this."** OpenAI said the rules should be federal. Wiener replied that Congress hadn't acted and probably wouldn't. He also pointed out that OpenAI's letter didn't fault any specific part of the bill.
 - **Scare claims.** Y Combinator's letter said developers could be jailed for failing to foresee misuse. Wiener called that false. It rested on a clause about lying to the state under oath, which was later removed.
 - **Speaking for the little guy.** Much of the campaign was about startups, though the bill applied only to models costing over $100 million.
 
-**Anthropic's role is mixed.** It gave the bill its most useful support from a big lab. It also asked for the change that stopped the state suing over unsafe practices before a disaster.
+## Why did Anthropic oppose the first draft?
+
+Anthropic said it shared the bill's aims. Its objection was to the state stepping in *before* any harm was done:
+
+- **Too rigid, too early.** AI safety was still a young science, it argued, so a new state agency shouldn't be setting detailed rules for it.
+- **No penalties before harm.** The first draft let the state sue over weak safety plans even if nothing had gone wrong. Anthropic wanted companies to write their own plans, be honest about them, and be held responsible if a catastrophe followed.
+- **Other complaints.** These included customer checks for cloud providers, short deadlines for reporting incidents, and whistleblower protections it thought too broad.
+
+It got the new agency removed and the power to sue before harm cut back. That was enough for cautious support, though it still listed worries.
+
+The catch is that this approach relies mainly on punishing a company after a disaster. For the worst risks, that may be too late.
 
 ## Why did Newsom veto it?
 
-He said the bill looked only at the size and cost of a model, not at how it was used. Smaller models might be just as dangerous, so it could give the public false confidence. He agreed that California shouldn't wait for a catastrophe. We can't show how much the lobbying swayed him.
+**What he said.** His veto message gives these reasons:
+
+- **Wrong target.** The bill looked at how big and costly a model was, not how it was used. Smaller models might be just as dangerous, so it could give the public false confidence.
+- **Too blunt.** It put strict rules on even basic uses of a large model.
+- **Not enough evidence.** Rules should rest on a proper study of what AI systems can do.
+- **Innovation.** He didn't want to hold back a technology that could do a lot of good. The message opens by noting that California is home to 32 of the world's 50 leading AI companies.
+
+He also said California shouldn't wait for a catastrophe before acting. Twelve days earlier, on stage with the head of Salesforce at the company's Dreamforce conference, he had worried aloud that the bill could have a chilling effect, especially on open-source developers.
+
+**What others said.** Observers named the lobbying by tech and venture capital firms as a key factor, along with opposition from leading California Democrats in Congress, [according to Georgetown's CSET](https://cset.georgetown.edu/article/governor-newsom-vetoes-sweeping-ai-regulation-sb-1047/). That is a judgement, not proof. But several of his reasons echo the opponents' case.
 
 A lighter law, SB 53, followed in September 2025. It makes big developers publish their safety plans and report serious incidents. Anthropic supported it. [[moc-california-ai|California and AI: a map]] has what came next.
 
@@ -67,6 +86,8 @@ A lighter law, SB 53, followed in September 2025. It makes big developers publis
 
 - [Newsom's veto message](https://www.gov.ca.gov/wp-content/uploads/2024/09/SB-1047-Veto-Message.pdf) (PDF)
 - [Anthropic's letter to Newsom](https://the-decoder.com/wp-content/uploads/2024/08/anthropic-sb1047-letter.pdf), 21 August 2024 (PDF)
+- [Newsom on the bill at Dreamforce](https://techcrunch.com/2024/09/17/governor-newsom-on-california-ai-bill-sb-1047-i-cant-solve-for-everything), 17 September 2024 (TechCrunch)
+- [Anthropic's July letter, with a critique](https://www.lesswrong.com/posts/oa4AQ7K9vKHroc5Co/re-anthropic-s-suggested-sb-1047-amendments) (LessWrong)
 - [Trade groups' joint veto letter](https://netchoice.org/wp-content/uploads/2024/08/SB-1047-Joint-Veto-Letter-to-Newsom.pdf) (PDF)
 - [Why Silicon Valley wants to kill this AI bill](https://laist.com/news/politics/why-silicon-valley-wants-to-kill-this-ai-bill): CalMatters, on the letters from Meta, Microsoft and Google
 - [Tech companies are trying to kill California's AI regulation bill](https://www.transformernews.ai/p/a16z-y-combinator-big-tech-sb1047-lobbying): Transformer, on a16z, Y Combinator and the trade groups
