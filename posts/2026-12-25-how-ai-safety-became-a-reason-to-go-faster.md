@@ -20,7 +20,7 @@ Much of the early worry about AI came from two overlapping groups: the rationali
 
 On AI, that ran deep. MIRI, one of the first institutes to take the problem seriously, argued against relying on regulation from 2001 until 2023.[^miri] When the researcher Katja Grace made [the case for slowing AI down](https://aiimpacts.org/lets-think-about-slowing-down-ai/) in December 2022, she said that in her corner of the community the idea had mostly been dismissed.
 
-There was money for research and for policy advice. What hardly anyone did was campaign to slow the technology down. (The [appendix](#appendix-how-politics-got-sidelined) has the history.)
+There was money for research and for policy advice. What hardly anyone did was campaign to slow the technology down. ([Appendix 1](#appendix-1-how-politics-got-sidelined) has the history.)
 
 They had reasons. Politics is slow and regulators are clumsy. The best argument was that if a single reckless team could end the world, stopping almost everyone is not enough.[^defector] But alignment, the work of making AI reliably do what we want, was slow and uncertain too, and by their own account might allow only one try. And the two were never rivals. If you need time to solve alignment, slowing down is how you get it.
 
@@ -32,7 +32,7 @@ Once you decide AI can't be stopped, the only question left is who builds it, an
 
 By [2018](https://openai.com/charter/) that was in OpenAI's charter. To influence how AI affects the world, the company had to be at the cutting edge, because "policy and safety advocacy alone would be insufficient".[^charter]
 
-**2. You can't make it safe unless you build it.** Anthropic made this case in [2023](https://www.anthropic.com/news/core-views-on-ai-safety). Nobody yet knew how to make very powerful AI behave well, it said, and a major reason for the company to exist was to do safety research on frontier models. It admitted that this could speed things up. It also said that if the problem proved unsolvable, its job would be to raise the alarm.[^core]
+**2. You can't make it safe unless you build it.** Anthropic made this case in [2023](https://www.anthropic.com/news/core-views-on-ai-safety). Nobody yet knew how to make very powerful AI behave well, it said. It might prefer progress to be slower, but it had to plan for the future it expected, not the one it hoped for. So a major reason for the company to exist was that "we believe it's necessary to do safety research on 'frontier' AI systems". It admitted that this could speed things up.[^core]
 
 **3. Start sooner, go slower.** In [2023](https://openai.com/index/planning-for-agi-and-beyond/) OpenAI said many of its people thought the safest path was for powerful AI to arrive soon and then develop gradually. Labs would find it easier to coordinate, and there would be less spare computing power around to cause a sudden jump. The slowing down would come later, at the critical moments.[^planning]
 
@@ -70,7 +70,7 @@ Bostrom opens his book with sparrows who want an owl to help build their nests. 
 
 I'm not against owl-taming. We should do that work, and far more of it. But it was never a reason to fetch the egg. If nobody knows how to tame an owl, the sensible thing is to agree to leave the egg where it is. Getting the sparrows to agree is politics. It is slow and hard, and it's the part we left too late.
 
-## Appendix: how politics got sidelined
+## Appendix 1: how politics got sidelined
 
 The political option was on the table from the start. Bill Joy, a co-founder of Sun Microsystems, argued in 2000 for giving up the most dangerous new technologies. For the next twenty years, the best-known people thinking about AI risk mostly set that option aside, in three ways:
 
@@ -93,7 +93,21 @@ The political option was on the table from the start. Bill Joy, a co-founder of 
 
 This is a history of the best-known voices, not a survey of everyone. There were surely people who disagreed at the time, and I'd like to hear about them.
 
-[^cset]: A big example is the [Center for Security and Emerging Technology](https://www.georgetown.edu/news/largest-us-center-on-artificial-intelligence-and-policy-comes-to-georgetown) (CSET) at Georgetown University, launched in 2019 with $55 million from Open Philanthropy. Its founding director was Jason Matheny, who had run the US intelligence agencies' research arm. Its job was non-partisan analysis and advice on AI and national security. That may be useful work, but it isn't a campaign to control or stop AI.
+## Appendix 2: what the companies did when a real law came along
+
+In 2015 Sam Altman told Elon Musk that their new lab would strongly support regulation. In 2024 California put that to the test.
+
+SB 1047 wasn't a bill to stop AI or slow it down. It asked the developers of the very largest models to write safety plans, have them audited, and be able to switch a model off. The safety community campaigned for it: the Center for AI Safety was one of its sponsors.
+
+Most of the industry lobbied directly against it. OpenAI, Meta and Google wrote to oppose it. Microsoft sought large changes. The investors Andreessen Horowitz and Y Combinator campaigned against it. More than a hundred current and former staff of the leading AI companies signed a letter in favour.
+
+**Why did Anthropic oppose the first draft?** It said it shared the aims, but didn't want the state stepping in before any harm was done. The science was too young for a new agency to set detailed rules, it argued. Companies should write their own safety plans, and be held responsible if a catastrophe followed. The bill was softened along those lines, and Anthropic gave it cautious support. But for the kind of catastrophe we're talking about, afterwards may be too late.
+
+**Why did the governor veto it?** It passed both houses, and then Gavin Newsom refused to sign. He said it looked at how big a model was, not how it was used, so it could give the public false confidence, and that it risked holding back a useful technology. He also said California shouldn't wait for a catastrophe. [Observers saw the lobbying as a key factor](https://cset.georgetown.edu/article/governor-newsom-vetoes-sweeping-ai-regulation-sb-1047/), along with opposition from leading Democrats in Congress.
+
+The [full account](/ref/sb-1047-california-ai-safety-bill) has who did what, with sources.
+
+[^cset]: A big example is the [Center for Security and Emerging Technology](https://www.georgetown.edu/news/largest-us-center-on-artificial-intelligence-and-policy-comes-to-georgetown) (CSET) at Georgetown University, launched in 2019 with $55 million from Open Philanthropy. It has produced research on AI, chips and China, translated Chinese policy documents, and given evidence to Congress. Its founding director, Jason Matheny, [left in 2021 for senior technology and security posts in the Biden White House](https://cset.georgetown.edu/article/jason-matheny-to-serve-biden-white-house-in-national-security-and-tech-roles/). Much of its work is about US national security and competition with China. That may be useful, but it isn't a campaign to control or stop AI.
 
 [^miri]: MIRI is the Machine Intelligence Research Institute, founded in 2000 as the Singularity Institute. It softened its view in 2008 without reversing it. The [full history](/ref/moc-miri-positions) has the sources.
 
@@ -103,7 +117,7 @@ This is a history of the best-known voices, not a survey of everyone. There were
 
 [^charter]: The charter also promises that if a safety-minded project gets close to building human-level AI first, OpenAI will stop competing and help it.
 
-[^core]: Anthropic also said it wanted to avoid safety research speeding up the release of dangerous technology.
+[^core]: From [Core Views on AI Safety](https://www.anthropic.com/news/core-views-on-ai-safety), March 2023, in the section on the role of frontier models. Anthropic called this a difficult trade-off. On one side, it had to make every effort to stop safety research from speeding up the release of dangerous technology. On the other, too much caution would leave the most safety-minded researchers working on systems far behind the frontier, and slow down research it saw as vital. It also said that if safety proved unsolvable, its job would be to raise the alarm.
 
 [^planning]: The same post says governments should have sight of very large training runs, and that it may become important for leading labs to agree limits on how fast computing power grows.
 

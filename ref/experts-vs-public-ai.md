@@ -32,7 +32,7 @@ tags: [public-opinion, ai-experts, survey, pew, leap, forecasting-research-insti
 
 **Experts are keener on the technology.** People who choose to work on AI tend to believe in it. That may make them slower to see harm, or it may mean they know more. The surveys can't tell us which.
 
-**The public is easier to reach than many experts assumed.** Early AI safety thinkers often treated political action to control or stop AI as hopeless ([the history is here](/posts/2026-12-25-how-ai-safety-became-a-reason-to-go-faster#appendix-how-politics-got-sidelined)). Yet about two in three of the public now back a slowdown even if the US does it alone. Lars Doucet argues that a wider [public freak-out](https://fortressofdoors.substack.com/p/the-great-ai-freakout-is-coming) is on its way.
+**The public is easier to reach than many experts assumed.** Early AI safety thinkers often treated political action to control or stop AI as hopeless ([the history is here](/posts/2026-12-25-how-ai-safety-became-a-reason-to-go-faster#appendix-1-how-politics-got-sidelined)). Yet about two in three of the public now back a slowdown even if the US does it alone. Lars Doucet argues that a wider [public freak-out](https://fortressofdoors.substack.com/p/the-great-ai-freakout-is-coming) is on its way.
 
 ## What the surveys don't show
 

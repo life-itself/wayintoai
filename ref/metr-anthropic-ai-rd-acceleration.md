@@ -152,6 +152,7 @@ Other process details:
 ## Related
 
 - [[moc-metr]]: all of METR's 2026 reports
+- [[metr-capability-update-q4-2026]]: METR's wider test of public models, which sees no clear speed-up
 - [[ai-2027]]: the scenario built on exactly this loop
 - [[anthropic-recursive-self-improvement]]
 - [[claude-fable-5-2]]

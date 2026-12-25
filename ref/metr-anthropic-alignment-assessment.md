@@ -108,6 +108,7 @@ METR says its ability to assess worst-case misalignment has "greatly deteriorate
 ## Related
 
 - [[moc-metr]]: all of METR's 2026 reports
+- [[metr-frontier-risk-report]]: METR's May report on four labs, the baseline for this one
 - [[metr-anthropic-control-assessment]]: could Anthropic catch its agents going rogue?
 - [[metr-anthropic-ai-rd-acceleration]]: AI is roughly doubling the speed of progress at Anthropic
 - [[anthropic-risk-report-updates-dec-2026]]: Anthropic raises its own risk estimate

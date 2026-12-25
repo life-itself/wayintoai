@@ -39,8 +39,8 @@ showEditLink: false
 <section class="wai__section">
 <h2>Recently selected</h2>
 <div class="wai__list">
+<a href="/ref/moc-ai-acceleration-evidence"><span class="wai__date">25 Dec 2026</span><span class="wai__title">What AI can do now doubles every 3–4 months: the evidence, in charts</span><span class="wai__kind">understand</span></a>
 <a href="/ref/metr-anthropic-alignment-assessment"><span class="wai__date">22 Dec 2026</span><span class="wai__title">METR spent ten weeks inside Anthropic and mostly couldn't tell if its AI agents are aligned</span><span class="wai__kind">understand</span></a>
-<a href="/ref/metr-anthropic-control-assessment"><span class="wai__date">22 Dec 2026</span><span class="wai__title">METR: Anthropic's own AI agents could plausibly have gone rogue undetected, if they had tried</span><span class="wai__kind">understand</span></a>
 <a href="/posts/2026-12-21-the-agents-had-a-wedding"><span class="wai__date">21 Dec 2026</span><span class="wai__title">The agents had a wedding. That's the warning.</span><span class="wai__kind">understand</span></a>
 <a href="/ref/claude-opus-5-6-and-sonnet-5-6"><span class="wai__date">21 Dec 2026</span><span class="wai__title">Claude Opus 5.6 and Sonnet 5.6: top of the table again, ten days after GPT-6.3 Astra</span><span class="wai__kind">understand</span></a>
 <a href="/ref/openai-birch-swinnerton-dyer-rank-conjecture"><span class="wai__date">19 Dec 2026</span><span class="wai__title">OpenAI proves the Birch and Swinnerton-Dyer rank conjecture, a Millennium Prize problem</span><span class="wai__kind">understand</span></a>

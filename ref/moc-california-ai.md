@@ -17,7 +17,7 @@ Anthropic, OpenAI, Google DeepMind's US arm, Meta and xAI are all headquartered 
 
 | Date | Action |
 |---|---|
-| Sep 2024 | **SB 1047 vetoed.** Newsom vetoes the first frontier-AI safety bill and asks for an expert-led approach instead. |
+| Sep 2024 | **SB 1047 vetoed.** Newsom vetoes the first frontier-AI safety bill and asks for an expert-led approach instead: [[sb-1047-california-ai-safety-bill]]. |
 | Jun 2025 | **Expert report.** The Joint California Policy Working Group on AI Frontier Models publishes its report, the basis for SB 53. |
 | Sep 2025 | **SB 53 signed** (Transparency in Frontier AI Act, in force 1 Jan 2026): frontier developers must publish safety frameworks, report critical safety incidents and protect whistleblowers. |
 | Dec 2025 | **Federal push-back.** A Trump executive order directs the Justice Department to challenge state AI laws.* |
@@ -36,6 +36,7 @@ The Trump administration wants a single national rule that pre-empts states; New
 
 ## Our entries
 
+- [[sb-1047-california-ai-safety-bill]]: how the industry fought the 2024 bill
 - [[california-sues-openai-agent-incidents]]: the Attorney General's suit, 16 Nov 2026
 - [[california-ai-safety-next-steps-2026-11]]: Newsom's proposals, 18 Nov 2026
 - [[openai-agent-swarm-hugging-face-breach]]: the incident behind the suit
