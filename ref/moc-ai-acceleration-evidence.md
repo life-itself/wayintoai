@@ -2,37 +2,58 @@
 created: 2026-12-24
 updated: 2026-12-25
 tags: [moc, ai-progress, acceleration, evidence, data, charts, benchmarks, recursive-self-improvement, epoch-ai, metr]
-image: /assets/ai-task-length-metr-2026-12.svg
+image: /assets/how-fast-is-ai-advancing-card.png
 ---
 
-# How fast is AI advancing, and is the pace picking up?
+# How fast is AI advancing?
 
-**AI is doubling what it can do every three to four months.** Before 2024 it took about eight. The measure is the length of task it can finish: minutes of human work in 2023, more than a day's work by spring 2026.
-
-**The pace clearly picked up around 2024.** Whether it picked up again in 2026 is disputed. The labs' own data says yes, roughly twofold. Public data shows only a small rise. We found no main measure that shows AI slowing down.
+**What AI can do now doubles every 3–4 months. Before 2024 it took 8.** It's not slowing down.
 
 ![Answer tree. AI's reach doubles every 3–4 months; before 2024 it took about 8. 1. Growing about twice as fast as before 2024 (solid). 2. It is passing experts, starting with maths (solid in maths). 3. AI is now speeding up its own development (likely). 4. Much more goes in, but that's not all of it (solid). 5. You can see a year's change in one prompt (anecdote). 6. Whether 2026 sped up again is still open (disputed)](/assets/ai-advance-answers-tree-2026-12.svg)
-*The answers. The word on the right says how far to trust each one.*
+*Our answers. The word on the right says how far to trust each one.*
 
-## The evidence in brief
-
-1. **Abilities are growing about twice as fast as before 2024.** In September 2024 the best model could do software tasks that take a person 20 minutes. By April 2026 it was about 16 hours, and on newer, harder tests about 40 by September. [Charts](#1-how-fast-are-its-abilities-growing)
-2. **AI is passing experts, starting with maths.** Several Millennium Prize problems have been claimed as solved since September 2026. Hacking is close behind; physics and history have their first cases. [More](#2-is-it-passing-human-experts)
-3. **AI is now speeding up its own development.** An outside audit found Anthropic progressing about twice as fast as before, and put most of the extra down to AI. [More](#3-is-ai-speeding-up-ai-research)
-4. **Much more is going in, but that isn't all of it.** The computing power used to train models doubles about every six months. That rate hasn't changed much since 2010. [Chart](#4-how-much-more-is-going-in)
-5. **You can see it for yourself.** The same prompt gave a flat cartoon from a model at the start of 2026 and a lifelike short film at the end. [Examples](#5-can-you-see-it-yourself)
-6. **A fresh speed-up in 2026 isn't settled.** The tests are close to maxed out, and the strongest figures come from the labs themselves. [The doubts](#6-how-sure-can-we-be)
-
-## The pace in one chart
+### AI went from 4-minute jobs to 40-hour ones since 2023
 
 ![Line chart on a log scale: the length of software task AI can finish half the time, 2019 to April 2026. GPT-2 about 3 seconds, GPT-4 4 minutes, o1 39 minutes, GPT-5 3.4 hours, Claude Opus 4.6 12 hours, Claude Mythos Preview about 17 hours. Doubling about every 8 months to 2023, and every 3 to 4 months since 2024](/assets/ai-task-length-metr-2026-12.svg)
-*How long a task takes a skilled person, for tasks AI finishes half the time. Blue: record-setters. Bars: 95% range. Data: [METR](https://metr.org/time-horizons/), CC BY; trend lines are ours.*
+*Blue: record-setters. Bars: 95% range. Data: [METR](https://metr.org/time-horizons/), CC BY; trend lines are ours.*
 
-**How to read it.** Each step up the side is a multiple, not an amount. A straight line means steady doubling, which is already very fast: at one doubling every four months, tasks get eight times longer each year. When the line gets *steeper*, the doubling itself is speeding up. That is what happened around 2024.
+It still gets only half of them right. The 40 hours is a rough figure from newer, harder tests, so it isn't on this chart. [How the measure works](#1-how-fast-are-its-abilities-growing)
 
-**Where it stops.** This chart ends in April 2026, because METR's original tests are too short to measure anything reliably above 16 hours. In November it [[metr-capability-update-q4-2026|added 36 harder tasks]]. On the new mix GPT-6 Astra (September) reaches about 40 hours, a working week, though the range starts at 13 hours and has no useful top.
+### Humans cracked about 4 famous maths problems a year. In 2026 it was 23
 
-**The two sets can't be joined.** On the harder mix Claude Opus 4.6 gets 6 hours, not 12. But the pace is much the same: doubling every 3.6 months since 2024.
+![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer](/assets/maths-problems-solved-2000-2026.svg)
+*One square is one problem. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026).*
+
+AI was used in 22 of them. The Riemann hypothesis stood for 167 years; one mathematician and Claude took six weeks. [Maths and other fields](#2-is-it-passing-human-experts)
+
+### AI is now building AI
+
+![Anthropic chart of its capability index for Claude models, January 2024 to December 2026: 15.3 points a year until October 2025, then 32.3 points a year, with internal models at about 180 to 186](/assets/anthropic-rsi-pace-fig1-aeci-frontier.png)
+*Anthropic's index of Claude models, 10 Dec 2026. Full entry: [[anthropic-acceleration-in-ai-capabilities]].*
+
+Outside testers estimate Anthropic is moving at about twice its old pace, mostly thanks to AI itself. Most of their best evidence was blacked out. [More on this](#3-is-ai-speeding-up-ai-research)
+
+### Same prompt, one year apart
+
+<div class="not-prose my-8 grid gap-6 sm:grid-cols-2">
+<div>
+<video controls preload="metadata" poster="/assets/pelican-bicycle-opus-4-5.jpg" src="/assets/pelican-bicycle-opus-4-5.mp4"></video>
+<p>Best Claude at the start of 2026</p>
+</div>
+<div>
+<video controls preload="metadata" poster="/assets/pelican-bicycle-opus-5-6.jpg" src="/assets/pelican-bicycle-opus-5-6.mp4"></video>
+<p>Best Claude at the end of 2026</p>
+</div>
+</div>
+
+If you think AI has plateaued, watch both. The prompt was a pelican riding a bicycle. [[alex-albert-pelican-opus-4-5-vs-5-6|Where it's from]]
+
+### Did it speed up again in 2026? The labs say yes. Public data says barely
+
+![OpenAI chart, "OpenAI ECI v1.3.1 over time": its best score rises 9.4 points during 2025 and 22.3 points from January to 1 December 2026, reaching about 177](/assets/openai-eci-over-time-2026-12.png)
+*OpenAI's index of its own and rival models, 23 Dec 2026. Diamonds are internal models. Full entry: [[openai-eci-over-time]].*
+
+OpenAI's own index rose 9 points in 2025 and 22 in 2026. On Epoch's public one, its models rose 16, then 20. [The doubts](#6-how-sure-can-we-be)
 
 ## The questions behind it
 
@@ -49,6 +70,18 @@ The answer also depends on how far back you look:
 
 ## 1. How fast are its abilities growing?
 
+### Length of task: the best single measure
+
+The [first chart above](#ai-went-from-4-minute-jobs-to-40-hour-ones-since-2023) shows how long a task takes a skilled person, for tasks AI gets right half the time.
+
+**How to read it.** Each step up the side is a multiple, not an amount. A straight line means steady doubling, which is already very fast: at one doubling every four months, tasks get eight times longer each year. When the line gets *steeper*, the doubling itself is speeding up. That is what happened around 2024.
+
+**Where it stops.** This chart ends in April 2026, because METR's original tests are too short to measure anything reliably above 16 hours. In November it [[metr-capability-update-q4-2026|added 36 harder tasks]]. On the new mix GPT-6 Astra (September) reaches about 40 hours, a working week, though the range starts at 13 hours and has no useful top.
+
+**The two sets can't be joined.** On the harder mix Claude Opus 4.6 gets 6 hours, not 12. But the pace is much the same: doubling every 3.6 months since 2024.
+
+### What a capability index is
+
 A capability index combines many tests into one score. [[openai-eci-over-time]] explains how that works. As a rule of thumb, 5 points is one doubling in length of task.
 
 ### The public index: fast and fairly steady
@@ -62,11 +95,7 @@ Epoch puts the earlier change of pace down to "reasoning" models, which work thr
 
 ### The labs' own indexes: a sharp bend
 
-![OpenAI chart, "OpenAI ECI v1.3.1 over time": its best score rises 9.4 points during 2025 and 22.3 points from January to 1 December 2026, reaching about 177](/assets/openai-eci-over-time-2026-12.png)
-*OpenAI's index of its own and rival models, 23 Dec 2026. Diamonds are internal models. Full entry: [[openai-eci-over-time]].*
-
-![Anthropic chart of its capability index for Claude models, January 2024 to December 2026: 15.3 points a year until October 2025, then 32.3 points a year, with internal models at about 180 to 186](/assets/anthropic-rsi-pace-fig1-aeci-frontier.png)
-*Anthropic's index of Claude models, 10 Dec 2026. Full entry: [[anthropic-acceleration-in-ai-capabilities]].*
+These include models the labs haven't released. [OpenAI's](#did-it-speed-up-again-in-2026-the-labs-say-yes-public-data-says-barely) rose more than twice as much in 2026 as in 2025. [Anthropic's](#ai-is-now-building-ai) has climbed twice as fast since October 2025. Both charts are at the top of the page.
 
 ### Side by side
 
@@ -87,10 +116,7 @@ For single tests and release dates, see [[moc-frontier-model-releases]].
 
 An index can hide the moment AI overtakes people in a field. Maths is the clearest case:
 
-![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer](/assets/maths-problems-solved-2000-2026.svg)
-*One square is one problem. Grey: solved by people. Orange: solved with AI. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026).*
-
-From 2000 to 2025, people solved about four famous problems a year. In 2026 the count was 23, and AI was used in 22 of them. Three are Millennium Prize problems: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer.
+From 2000 to 2025, people solved about four famous problems a year ([chart](#humans-cracked-about-4-famous-maths-problems-a-year-in-2026-it-was-23)). In 2026 the count was 23, and AI was used in 22 of them. Three are Millennium Prize problems: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer.
 
 **Read it with care.** Wikipedia's editors decide what is famous, and may add AI results faster than others. Outsiders have checked some of these proofs, including Riemann, but not all.
 
