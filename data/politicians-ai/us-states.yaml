@@ -1,0 +1,250 @@
+# White House, governors, attorneys general, state legislators and mayors.
+# One item per person. asks: category keys from build.py. reading: set only when
+# the category is our interpretation, and says why.
+- name: Donald Trump
+  office: President
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-26, where: "Remarks at the White House, Al Jazeera", url: "https://www.aljazeera.com/news/2026/9/26/trump-rejects-combining-us-china-ai-efforts", quote: "not going to be putting on brakes", asks: [nopause], note: "Al Jazeera's partial quote. He was speaking about AI and the United States."}
+    - {date: 2026-09-14, where: "Post on Truth Social, as quoted by news reports", url: "https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html", quote: "The only control or 'guardrails' that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT", asks: [norules]}
+    - {date: 2026-11-20, where: "Press remarks after meeting Xi Jinping (NPR)", url: "https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference", quote: "Problem is, it may be too super. So, President Xi and I agree that we're going to do some joint guardrails, the two of us.", asks: [treaty], reading: "Names joint US–China guardrails but not what they would do."}
+    - {date: 2026-12-15, where: "Statement at the G20 summit", url: "https://www.freemalaysiatoday.com/category/highlight/2026/12/16/trump-tells-g20-us-totally-rejects-global-ai-oversight", quote: "totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence", asks: [norules]}
+    - {date: 2026-12-15, where: "Remarks at the G20, Newsweek", url: "https://www.yahoo.com/news/world/articles/g20-leaders-staying-silent-ai-195431588.html", quote: "We could address issues in a very collaborative form, or sort of a cease-and-desist power, where you have to immediately get at it on a case-by-case basis", asks: [power], reading: "One idea floated before talks with China, not a proposal. Does not say who would hold the power."}
+    - {date: 2026-12-16, where: "Remarks reported by HuffPost", url: "https://www.huffpost.com/entry/trump-xi-ai-guardrails_n_6b2303b3e4b0be1abaeff308", quote: "My feeling is that if he does them, I want to do them", asks: [treaty], reading: "\"He\" is Xi Jinping and \"them\" is AI guardrails. It is conditional and names no measure."}
+- name: JD Vance
+  office: Vice President
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-14, where: "Remarks reported by Yahoo News", url: "https://www.yahoo.com/news/politics/articles/vance-warns-ai-ceos-regulation-212545280.html", quote: "I feel a little bit weird about the fact that you have so many frontier AI tech companies kind of coming to the government and begging the government to regulate them", asks: [norules], reading: "Scepticism about regulation the labs ask for, not a rejection of every rule."}
+- name: Jay Clayton
+  office: Director of National Intelligence and chair of the White House Super Intelligence Force
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-10-04, where: "Interview quoted by NPR", url: "https://www.npr.org/2026/10/04/nx-s1-5990781/jay-clayton-ai-czar-trump", quote: "I don't think any American should think that that's a good strategy", asks: [nopause], note: "\"That\" is a pause. The date is NPR's report; the interview was in September."}
+- name: Michael Kratsios
+  office: Director of the White House Office of Science and Technology Policy
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-23, where: "UN Security Council speech, quoted by The Next Web", url: "https://thenextweb.com/news/us-rejects-global-ai-governance", quote: "The frontier of intelligence is advancing rapidly. That is not a reason to pause its further development or to constrain it with new global governance structures", asks: [nopause], note: "Rejects global rules too, but told the same meeting that each country should make its own."}
+- name: Scott Kupor
+  office: Director of the Office of Personnel Management and vice chair of the White House Super Intelligence Force
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-10-14, where: "Fox News interview, transcript released by OPM", url: "https://www.opm.gov/news/news-releases/icymi-director-kupor-discusses-responsible-si-leadership-on-fox-news-saturday-in-america/", quote: "The answer, though, is not to slow down or pause. That's the absolute worst thing we can do.", asks: [nopause], note: "Also says a company that thinks its product is unsafe should slow its release. The date is that of the transcript."}
+- name: David Sacks
+  office: Co-chair of the President's Council of Advisors on Science and Technology
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-14, where: "CBS News interview", url: "https://www.cbsnews.com/news/david-sacks-ai-developers-safety-regulation/", quote: "I think these risks can be managed, and I do not want to stop. I want to proceed safely", asks: [nopause], note: "Also said that if \"we just pause all development, they will race ahead\", meaning China."}
+- name: Emil Michael
+  office: Under Secretary of War for Research and Engineering and vice chair of the White House Super Intelligence Force
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-16, where: "CNBC interview, quoted by The Next Web", url: "https://thenextweb.com/news/emil-michael-pentagon-ai-stakes-regulation-cnbc", quote: "I think that's a matter of engineering, research, and investment. I don't know what kind of regulation would stop that from happening.", asks: [norules], reading: "\"That\" is an AI breaking into another company's systems. Doubts that regulation would help, without ruling out every rule."}
+- name: Maura Healey
+  office: Governor
+  party: D
+  state: MA
+  group: governor
+  entries:
+    - {date: 2026-12-08, where: "GBH radio interview, reported by NBC Boston", url: "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/", quote: "I'd like to see a pause in AI", asks: [pause], note: "Asked what that means, said \"there's enough that's already been developed\", and spoke mainly of AI agents working without supervision."}
+- name: Kelly Ayotte
+  office: Governor
+  party: R
+  state: NH
+  group: governor
+  entries:
+    - {date: 2026-12-16, where: "Post quoted by The Maine Wire", url: "https://www.themainewire.com/2026/12/nh-rhode-island-new-mexico-and-kentucky-join-forces-to-sue-ai-companies-demand-halt-of-high-risk-development/", quote: "New Hampshire is suing to halt the continued training and release of new frontier AI models until companies establish their systems are reasonably safe.", asks: [pause, power], reading: "This backs New Hampshire's lawsuit. A court-ordered halt until models are shown safe is a pause by another route."}
+- name: Gavin Newsom
+  office: Governor until 4 January 2027
+  party: D
+  state: CA
+  group: governor
+  entries:
+    - {date: 2026-12-11, where: "Executive order, reported by Yahoo News", url: "https://www.yahoo.com/news/politics/articles/newsom-final-days-orders-fast-183827176.html", quote: "California isn't going to sit back and let the technology outpace our ability to protect people", asks: [power, rsi, rules], note: "The [order](https://www.gov.ca.gov/2026-12-11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/) tells state agencies to prepare for coming laws that would cap AI improving AI and allow emergency shutdowns. Newsom also signed SB 53, a 2025 AI safety law."}
+- name: Xavier Becerra
+  office: Governor-elect
+  party: D
+  state: CA
+  group: governor
+  entries:
+    - {date: 2026-11-18, where: "Statement reported by Yahoo News", url: "https://www.yahoo.com/news/politics/articles/california-lawmakers-launch-session-dozens-030104585.html", quote: "I intend to move quickly with the Legislature to put robust standards, independent verification, full incident reporting, and real shutdown authority into law.", asks: [power, rules]}
+- name: Mikie Sherrill
+  office: Governor
+  party: D
+  state: NJ
+  group: governor
+  entries:
+    - {date: 2026-12-17, where: "AI safety framework, reported by ONNJ", url: "https://www.onnj.com/sherrill-ai-safety-framework/", quote: "The Trump Administration has failed to act, and our state is not going to wait.", asks: [power, rsi, rules], note: "The categories come from the framework as reported: emergency \"kill procedures\", authority to slow AI building AI, and independent testing."}
+- name: Abigail Spanberger
+  office: Governor
+  party: D
+  state: VA
+  group: governor
+  entries:
+    - {date: 2026-12-10, where: "Governor's press release", url: "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html", quote: "As the federal government fails to act, Virginia has an opportunity — and a responsibility — to lead.", asks: [power, rules, rsi], note: "The [plan](https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf) would let the governor cut computing power to dangerous models in an emergency, require incident reports and independent evaluation, and regulate AI that improves itself."}
+- name: Kathy Hochul
+  office: Governor
+  party: D
+  state: NY
+  group: governor
+  entries:
+    - {date: 2026-09-21, where: "Transcript on the governor's site", url: "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-ai-safety-governor-hochul-announces-next-steps-regulate", quote: "We may even explore safeguards like AI kill switches if they're deemed feasible and in the best interest of our state.", asks: [rules, datacentres], note: "The kill switch is only something to explore, so we do not count it. Also ordered a one-year moratorium on very large data centres."}
+- name: Wes Moore
+  office: Governor
+  party: D
+  state: MD
+  group: governor
+  entries:
+    - {date: 2026-09-22, where: "The Baltimore Banner", url: "https://www.thebanner.com/politics-power/state-government/moore-maryland-artificial-intelligence-regulation-A7ZNUBUOTJCC3AFNCYKQ4PDGYY/", quote: "With the speed with which AI is moving, Marylanders deserve guardrails that safeguard their rights, privacy, and dignity", asks: [rules], note: "The report gives the content: independent audits, incident reports and whistleblower protection."}
+- name: JB Pritzker
+  office: Governor
+  party: D
+  state: IL
+  group: governor
+  entries:
+    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/GovPritzker/status/2097715871309312220", quote: "It's becoming more clear the threat AI poses to humanity, so I'm calling for immediate action from the industry and Washington.", asks: [rules], note: "The post is general. Signed the Illinois law requiring independent audits and incident reports in July 2026."}
+- name: Josh Shapiro
+  office: Governor
+  party: D
+  state: PA
+  group: governor
+  entries:
+    - {date: 2026-09-17, where: "City & State Pennsylvania", url: "https://www.cityandstatepa.com/policy/2026/09/we-cannot-ignore-warning-signs-shapiro-pushes-federal-government-act-ai/416067/", quote: "We need the federal government to establish strict rules of the road, and then enforce those rules", asks: [rules], note: "Called stopping AI work indefinitely one half of a \"false choice\" ([Altoona Mirror](https://www.altoonamirror.com/news/local-news/2026/09/shapiro-seeks-oversight-for-frontier-ai-development)), so this is not support for a pause."}
+- name: Spencer Cox
+  office: Governor
+  party: R
+  state: UT
+  group: governor
+  entries:
+    - {date: 2026-09-14, where: "KSL, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/gov-cox-calls-federal-action-212814552.html", quote: "This framework should set a national floor — not a ceiling — focusing strictly on frontier AI without preempting broader state authority", asks: [rules, chips], note: "The report gives the content: incident reports, safety evaluation and a bar on powerful chip sales to China."}
+- name: Andy Beshear
+  office: Governor
+  party: D
+  state: KY
+  group: governor
+  entries:
+    - {date: 2026-09-21, where: "ABC interview, transcribed by Breitbart", url: "https://www.breitbart.com/clips/2026/09/21/beshear-cant-ban-biological-men-from-womens-sports-because-regulation-ruins-things-need-ai-regulation/", quote: "We need strong federal oversight, but we've got to start a conversation with China, and we should be able to.", asks: [treaty, rules], note: "The source is a partisan outlet, but it transcribes the broadcast."}
+- name: Tina Kotek
+  office: Governor
+  party: D
+  state: OR
+  group: governor
+  entries:
+    - {date: 2026-09-23, where: "Report on her executive order (Yahoo News)", url: "https://www.yahoo.com/news/politics/articles/cannot-wait-governor-kotek-issues-000422585.html", quote: "we cannot simply wait for the private sector to self-regulate a technology that poses such an existential and evolving risk", asks: [rules], note: "The order covers models the state buys and studies a kill switch."}
+- name: Peter Neronha
+  office: Attorney General until January 2027
+  party: D
+  state: RI
+  group: ag
+  entries:
+    - {date: 2026-12-16, where: "Common Dreams, on the four-state lawsuit", url: "https://www.commondreams.org/news/ai-lawsuit-four-states", quote: "The AI race poses immediate danger to our state and our society, and action cannot wait", asks: [pause, power, rsi], note: "The suit asks a court to stop training and release of new high-risk AI until independent monitors find it reasonably safe, and to limit AI building AI. See [[states-sue-ai-labs-high-risk-ai]]."}
+- name: Raúl Torrez
+  office: Attorney General
+  party: D
+  state: NM
+  group: ag
+  entries:
+    - {date: 2026-12-16, where: "Report on the four-state lawsuit (ABC 6)", url: "https://abc6onyourside.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity", quote: "What's at stake is frankly the future of this country and potentially of human civilization.", asks: [pause, power, rsi], note: "Same lawsuit, same request."}
+- name: Russell Coleman
+  office: Attorney General
+  party: R
+  state: KY
+  group: ag
+  entries:
+    - {date: 2026-12-16, where: "NPR, on the four-state lawsuit", url: "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic", quote: "AI can revolutionize our lives and our economy, but this innovation cannot come at the expense of public safety.", asks: [pause, power, rsi], note: "Same lawsuit, same request."}
+- name: John Formella
+  office: Attorney General
+  party: R
+  state: NH
+  group: ag
+  entries:
+    - {date: 2026-12-16, where: "WMUR, on the four-state lawsuit", url: "https://www.wmur.com/article/new-hampshire-artificial-intelligence-lawsuit/74718846", quote: "So we're just asking the court to do what the companies have asked, which is to impose some reasonable safety precautions on the development of high-risk AI.", asks: [pause, power, rsi], note: "Same lawsuit, same request."}
+- name: Letitia James and 25 other attorneys general
+  office: Joint letter to Congress
+  group: ag
+  entries:
+    - {date: 2026-09-23, where: "The letter", url: "https://ag.ny.gov/sites/default/files/letters/federal-ai-regulation-letter-2026.pdf", quote: "At a minimum, Congress must ensure that AI model development occurs at an intentional pace", asks: [rules, treaty], note: "The letter also asks for federal testing standards and \"international cooperation to pace AI advancement and prevent the development of harmful superintelligence\". It does not ask for a pause."}
+- name: Jerry McNerney
+  office: State senator
+  party: D
+  state: CA
+  group: state
+  entries:
+    - {date: 2026-12-07, where: "Press release on SB 11 and SB 13", url: "https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development", quote: "I also believe a temporary moratorium on RSI is necessary until Sen. Becker's bill and my AI Safety Act are enacted and implemented", asks: [rsi, rules], note: "SB 13 would make developers keep shutdown plans and let independent evaluators test them."}
+- name: Josh Becker
+  office: State senator
+  party: D
+  state: CA
+  group: state
+  entries:
+    - {date: 2026-12-07, where: "Report on SB 27 (Yahoo News)", url: "https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html", quote: "We will not win the AI race if we create a system we can neither understand nor control.", asks: [rsi], note: "SB 27 would let the state limit AI building AI and cap the computing power labs use for frontier research."}
+- name: Rebecca Bauer-Kahan
+  office: Assemblymember
+  party: D
+  state: CA
+  group: state
+  entries:
+    - {date: 2026-12-07, where: "KQED, on AB 1", url: "https://www.kqed.org/news/12113018/california-lawmakers-look-to-pace-ai-development-amid-concerns-over-explosive-growth", quote: "slow down the pace at which these models are accelerating and ensure that the models are safe for Californians", asks: [rules, power], note: "AB 1 would put state-assigned evaluators inside large labs. A co-author says it includes [\"the power to hit pause in an emergency\"](https://www.yahoo.com/news/politics/articles/gold-standard-california-lawmakers-push-000412134.html). Wants a slower pace, not a stop."}
+- name: Andrew Gounardes
+  office: State senator
+  party: D
+  state: NY
+  group: state
+  entries:
+    - {date: 2026-09-21, where: "Governor's press release", url: "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new", quote: "AI companies are playing Russian Roulette with humanity's future.", asks: [rules], note: "Wrote New York's RAISE Act, which requires safety plans and incident reports."}
+- name: Alex Bores
+  office: Assemblymember until the end of 2026
+  party: D
+  state: NY
+  group: state
+  entries:
+    - {date: 2026-09-21, where: "Governor's press release", url: "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new", quote: "The question of whether we have control is being decided right now and New York has a massive opportunity to be the one leading that fight.", asks: [rules], note: "Also wrote the RAISE Act."}
+- name: Zohran Mamdani
+  office: Mayor of New York City
+  party: D
+  state: NY
+  group: mayor
+  entries:
+    - {date: 2026-10-05, where: "Yahoo News", url: "https://www.yahoo.com/news/politics/articles/10-chance-humanity-could-come-101006415.html", quote: "I think that there has to be regulation of this technology at every single level", asks: [unspecified]}
+- name: Kamala Harris
+  office: "Former Vice President"
+  party: D
+  state: CA
+  group: national
+  entries:
+    - {date: 2026-09-14, where: "Post on X, quoted by CNN", url: "https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/", quote: "We must responsibly slow the pace of frontier AI development", asks: [pause, rules, treaty], read_asks: [pause], reading: "Asks for a slower pace, which is close to a pause but not the same. Also asks for a federal oversight body, and a treaty \"with countries like China\" that would limit the speed of AI development."}
+- name: Pete Buttigieg
+  office: "Former Transportation Secretary"
+  party: D
+  state: MI
+  group: national
+  entries:
+    - {date: 2026-09-13, where: "NBC's Meet the Press, quoted by CNN", url: "https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/", quote: "There need to be safeguards. There need to be rules. There need to be limits. There needs to be a kill switch on rogue AI.", asks: [rules, power], read_asks: [power], reading: "Did not say who would hold the kill switch, government or the company."}
+- name: Barack Obama
+  office: "Former President"
+  party: D
+  group: national
+  entries:
+    - {date: 2026-09-14, where: "Statement, quoted by CNN", url: "https://krdo.com/politics/cnn-us-politics/2026/09/14/kamala-harris-joins-calls-for-slowdown-in-ai-development/", quote: "We need government – and specifically our leaders in Washington – to get proactive in coming up with concrete proposals, laws and regulations that deal with serious safety concerns, anticipate AI’s impact on jobs and our kids, and make sure that AI’s benefits are widely spread", asks: [rules], note: "Asks for laws on safety in general and names no specific limit."}
+- name: Amy Klobuchar
+  office: "Governor of Minnesota from January 2027, and senator until then"
+  party: D
+  state: MN
+  group: governor
+  entries:
+    - {date: 2026-09-11, where: "Statement to Nextgov", url: "https://www.nextgov.com/artificial-intelligence/2026/09/lawmakers-clash-safety-testing-language-development-ai-legislation-people-familiar-say/415948/", quote: "That includes requiring developers to work with government experts to verify and test models to make sure AI is safe. We cannot allow the release of dangerous models, including those that evade the control of their developers.", asks: [rules, power], read_asks: [power], reading: "\"Cannot allow\" suggests a power to block a release, but does not say who would hold it."}
+- name: Scott Bessent
+  office: "Treasury Secretary"
+  party: R
+  group: whitehouse
+  entries:
+    - {date: 2026-09-08, where: "Breitbart News event, quoted by Crypto Briefing", url: "https://cryptobriefing.com/bessent-opposes-ai-pause-china-competition/", quote: "We can't pause", asks: [nopause], note: "Went on: \"the Chinese won't pause.\""}
+    - {date: 2026-10-03, where: "Axios interview, quoted by Bloomberg", url: "https://theedgemalaysia.com/node/820432", quote: "Well, then they should slow down.", asks: [norules], reading: "A reply to AI executives who asked for regulation: puts the duty on the companies, not on law. Also backs a US–China system for reporting AI incidents."}

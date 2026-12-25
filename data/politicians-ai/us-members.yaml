@@ -1,0 +1,539 @@
+# Every seat in the Congress that starts on 3 January 2027, for the interactive chart.
+# From Wikipedia's "120th United States Congress", read on 25 December 2026. Party
+# totals match the ones given there. People with a position are in us-congress.yaml
+# and us-bills.yaml; names here must match those files.
+- {name: Barry Moore, party: R, state: AL, group: senate}
+- {name: Katie Britt, party: R, state: AL, group: senate}
+- {name: Mary Peltola, party: D, state: AK, group: senate}
+- {name: Lisa Murkowski, party: R, state: AK, group: senate}
+- {name: Ruben Gallego, party: D, state: AZ, group: senate}
+- {name: Mark Kelly, party: D, state: AZ, group: senate}
+- {name: Tom Cotton, party: R, state: AR, group: senate}
+- {name: John Boozman, party: R, state: AR, group: senate}
+- {name: Adam Schiff, party: D, state: CA, group: senate}
+- {name: Alex Padilla, party: D, state: CA, group: senate}
+- {name: John Hickenlooper, party: D, state: CO, group: senate}
+- {name: Michael Bennet, party: D, state: CO, group: senate}
+- {name: Chris Murphy, party: D, state: CT, group: senate}
+- {name: Richard Blumenthal, party: D, state: CT, group: senate}
+- {name: Lisa Blunt Rochester, party: D, state: DE, group: senate}
+- {name: Chris Coons, party: D, state: DE, group: senate}
+- {name: Rick Scott, party: R, state: FL, group: senate}
+- {name: Ashley Moody, party: R, state: FL, group: senate}
+- {name: Jon Ossoff, party: D, state: GA, group: senate}
+- {name: Raphael Warnock, party: D, state: GA, group: senate}
+- {name: Mazie Hirono, party: D, state: HI, group: senate}
+- {name: Brian Schatz, party: D, state: HI, group: senate}
+- {name: Jim Risch, party: R, state: ID, group: senate}
+- {name: Mike Crapo, party: R, state: ID, group: senate}
+- {name: Juliana Stratton, party: D, state: IL, group: senate}
+- {name: Tammy Duckworth, party: D, state: IL, group: senate}
+- {name: Jim Banks, party: R, state: IN, group: senate}
+- {name: Todd Young, party: R, state: IN, group: senate}
+- {name: Josh Turek, party: D, state: IA, group: senate}
+- {name: Chuck Grassley, party: R, state: IA, group: senate}
+- {name: Adam Hamilton, party: D, state: KS, group: senate}
+- {name: Jerry Moran, party: R, state: KS, group: senate}
+- {name: Andy Barr, party: R, state: KY, group: senate}
+- {name: Rand Paul, party: R, state: KY, group: senate}
+- {name: Julia Letlow, party: R, state: LA, group: senate}
+- {name: John Kennedy, party: R, state: LA, group: senate}
+- {name: Angus King, party: I, state: ME, group: senate}
+- {name: Troy Jackson, party: D, state: ME, group: senate}
+- {name: Angela Alsobrooks, party: D, state: MD, group: senate}
+- {name: Chris Van Hollen, party: D, state: MD, group: senate}
+- {name: Elizabeth Warren, party: D, state: MA, group: senate}
+- {name: Ed Markey, party: D, state: MA, group: senate}
+- {name: Elissa Slotkin, party: D, state: MI, group: senate}
+- {name: Abdul El-Sayed, party: D, state: MI, group: senate}
+- {name: Amy Klobuchar, party: D, state: MN, group: senate}
+- {name: Peggy Flanagan, party: D, state: MN, group: senate}
+- {name: Roger Wicker, party: R, state: MS, group: senate}
+- {name: Scott Colom, party: D, state: MS, group: senate}
+- {name: Josh Hawley, party: R, state: MO, group: senate}
+- {name: Eric Schmitt, party: R, state: MO, group: senate}
+- {name: Tim Sheehy, party: R, state: MT, group: senate}
+- {name: Kurt Alme, party: R, state: MT, group: senate}
+- {name: Deb Fischer, party: R, state: NE, group: senate}
+- {name: Pete Ricketts, party: R, state: NE, group: senate}
+- {name: Jacky Rosen, party: D, state: NV, group: senate}
+- {name: Catherine Cortez Masto, party: D, state: NV, group: senate}
+- {name: Chris Pappas, party: D, state: NH, group: senate}
+- {name: Maggie Hassan, party: D, state: NH, group: senate}
+- {name: Andy Kim, party: D, state: NJ, group: senate}
+- {name: Cory Booker, party: D, state: NJ, group: senate}
+- {name: Martin Heinrich, party: D, state: NM, group: senate}
+- {name: Ben Ray Luján, party: D, state: NM, group: senate}
+- {name: Kirsten Gillibrand, party: D, state: NY, group: senate}
+- {name: Chuck Schumer, party: D, state: NY, group: senate}
+- {name: Roy Cooper, party: D, state: NC, group: senate}
+- {name: Ted Budd, party: R, state: NC, group: senate}
+- {name: Kevin Cramer, party: R, state: ND, group: senate}
+- {name: John Hoeven, party: R, state: ND, group: senate}
+- {name: Bernie Moreno, party: R, state: OH, group: senate}
+- {name: Sherrod Brown, party: D, state: OH, group: senate}
+- {name: Kevin Hern, party: R, state: OK, group: senate}
+- {name: James Lankford, party: R, state: OK, group: senate}
+- {name: Jeff Merkley, party: D, state: OR, group: senate}
+- {name: Ron Wyden, party: D, state: OR, group: senate}
+- {name: Dave McCormick, party: R, state: PA, group: senate}
+- {name: John Fetterman, party: D, state: PA, group: senate}
+- {name: Sheldon Whitehouse, party: D, state: RI, group: senate}
+- {name: Jack Reed, party: D, state: RI, group: senate}
+- {name: Annie Andrews, party: D, state: SC, group: senate}
+- {name: Tim Scott, party: R, state: SC, group: senate}
+- {name: Mike Rounds, party: R, state: SD, group: senate}
+- {name: John Thune, party: R, state: SD, group: senate}
+- {name: Seat of Marsha Blackburn, party: R, state: TN, group: senate, vacant: Blackburn is leaving to become governor. We have not found a named replacement.}
+- {name: Bill Hagerty, party: R, state: TN, group: senate}
+- {name: Ted Cruz, party: R, state: TX, group: senate}
+- {name: James Talarico, party: D, state: TX, group: senate}
+- {name: John Curtis, party: R, state: UT, group: senate}
+- {name: Mike Lee, party: R, state: UT, group: senate}
+- {name: Bernie Sanders, party: I, state: VT, group: senate}
+- {name: Peter Welch, party: D, state: VT, group: senate}
+- {name: Tim Kaine, party: D, state: VA, group: senate}
+- {name: Mark Warner, party: D, state: VA, group: senate}
+- {name: Maria Cantwell, party: D, state: WA, group: senate}
+- {name: Patty Murray, party: D, state: WA, group: senate}
+- {name: Jim Justice, party: R, state: WV, group: senate}
+- {name: Shelley Moore Capito, party: R, state: WV, group: senate}
+- {name: Tammy Baldwin, party: D, state: WI, group: senate}
+- {name: Ron Johnson, party: R, state: WI, group: senate}
+- {name: John Barrasso, party: R, state: WY, group: senate}
+- {name: Harriet Hageman, party: R, state: WY, group: senate}
+- {name: Jerry Carl, party: R, state: AL, group: house, district: 1}
+- {name: Shomari Figures, party: D, state: AL, group: house, district: 2}
+- {name: Mike Rogers, party: R, state: AL, group: house, district: 3}
+- {name: Robert Aderholt, party: R, state: AL, group: house, district: 4}
+- {name: Dale Strong, party: R, state: AL, group: house, district: 5}
+- {name: Gary Palmer, party: R, state: AL, group: house, district: 6}
+- {name: Terri Sewell, party: D, state: AL, group: house, district: 7}
+- {name: Nick Begich III, party: R, state: AK, group: house, district: AL}
+- {name: Amish Shah, party: D, state: AZ, group: house, district: 1}
+- {name: Eli Crane, party: R, state: AZ, group: house, district: 2}
+- {name: Yassamin Ansari, party: D, state: AZ, group: house, district: 3}
+- {name: Greg Stanton, party: D, state: AZ, group: house, district: 4}
+- {name: Mark Lamb, party: R, state: AZ, group: house, district: 5}
+- {name: JoAnna Mendoza, party: D, state: AZ, group: house, district: 6}
+- {name: Adelita Grijalva, party: D, state: AZ, group: house, district: 7}
+- {name: Abraham Hamadeh, party: R, state: AZ, group: house, district: 8}
+- {name: Paul Gosar, party: R, state: AZ, group: house, district: 9}
+- {name: Rick Crawford, party: R, state: AR, group: house, district: 1}
+- {name: French Hill, party: R, state: AR, group: house, district: 2}
+- {name: Steve Womack, party: R, state: AR, group: house, district: 3}
+- {name: Bruce Westerman, party: R, state: AR, group: house, district: 4}
+- {name: Mike McGuire, party: D, state: CA, group: house, district: 1}
+- {name: Jared Huffman, party: D, state: CA, group: house, district: 2}
+- {name: Ami Bera, party: D, state: CA, group: house, district: 3}
+- {name: Eric Jones, party: D, state: CA, group: house, district: 4}
+- {name: Tom McClintock, party: R, state: CA, group: house, district: 5}
+- {name: Richard Pan, party: D, state: CA, group: house, district: 6}
+- {name: Doris Matsui, party: D, state: CA, group: house, district: 7}
+- {name: John Garamendi, party: D, state: CA, group: house, district: 8}
+- {name: Josh Harder, party: D, state: CA, group: house, district: 9}
+- {name: Mark DeSaulnier, party: D, state: CA, group: house, district: 10}
+- {name: Scott Wiener, party: D, state: CA, group: house, district: 11}
+- {name: Lateefah Simon, party: D, state: CA, group: house, district: 12}
+- {name: Adam Gray, party: D, state: CA, group: house, district: 13}
+- {name: Aisha Wahab, party: D, state: CA, group: house, district: 14}
+- {name: Kevin Mullin, party: D, state: CA, group: house, district: 15}
+- {name: Sam Liccardo, party: D, state: CA, group: house, district: 16}
+- {name: Ro Khanna, party: D, state: CA, group: house, district: 17}
+- {name: Zoe Lofgren, party: D, state: CA, group: house, district: 18}
+- {name: Jimmy Panetta, party: D, state: CA, group: house, district: 19}
+- {name: Vince Fong, party: R, state: CA, group: house, district: 20}
+- {name: Jim Costa, party: D, state: CA, group: house, district: 21}
+- {name: Randy Villegas, party: D, state: CA, group: house, district: 22}
+- {name: Jay Obernolte, party: R, state: CA, group: house, district: 23}
+- {name: Salud Carbajal, party: D, state: CA, group: house, district: 24}
+- {name: Raul Ruiz, party: D, state: CA, group: house, district: 25}
+- {name: Jacqui Irwin, party: D, state: CA, group: house, district: 26}
+- {name: George Whitesides, party: D, state: CA, group: house, district: 27}
+- {name: Judy Chu, party: D, state: CA, group: house, district: 28}
+- {name: Luz Rivas, party: D, state: CA, group: house, district: 29}
+- {name: Laura Friedman, party: D, state: CA, group: house, district: 30}
+- {name: Gil Cisneros, party: D, state: CA, group: house, district: 31}
+- {name: Brad Sherman, party: D, state: CA, group: house, district: 32}
+- {name: Pete Aguilar, party: D, state: CA, group: house, district: 33}
+- {name: Angela Gonzales-Torres, party: D, state: CA, group: house, district: 34}
+- {name: Norma Torres, party: D, state: CA, group: house, district: 35}
+- {name: Ted Lieu, party: D, state: CA, group: house, district: 36}
+- {name: Sydney Kamlager-Dove, party: D, state: CA, group: house, district: 37}
+- {name: Hilda Solis, party: D, state: CA, group: house, district: 38}
+- {name: Mark Takano, party: D, state: CA, group: house, district: 39}
+- {name: Ken Calvert, party: R, state: CA, group: house, district: 40}
+- {name: Linda Sánchez, party: D, state: CA, group: house, district: 41}
+- {name: Robert Garcia, party: D, state: CA, group: house, district: 42}
+- {name: Maxine Waters, party: D, state: CA, group: house, district: 43}
+- {name: Nanette Barragán, party: D, state: CA, group: house, district: 44}
+- {name: Derek Tran, party: D, state: CA, group: house, district: 45}
+- {name: Lou Correa, party: D, state: CA, group: house, district: 46}
+- {name: Dave Min, party: D, state: CA, group: house, district: 47}
+- {name: Marni von Wilpert, party: D, state: CA, group: house, district: 48}
+- {name: Mike Levin, party: D, state: CA, group: house, district: 49}
+- {name: Scott Peters, party: D, state: CA, group: house, district: 50}
+- {name: Sara Jacobs, party: D, state: CA, group: house, district: 51}
+- {name: Juan Vargas, party: D, state: CA, group: house, district: 52}
+- {name: Melat Kiros, party: D, state: CO, group: house, district: 1}
+- {name: Joe Neguse, party: D, state: CO, group: house, district: 2}
+- {name: Jeff Hurd, party: R, state: CO, group: house, district: 3}
+- {name: Eileen Laubacher, party: D, state: CO, group: house, district: 4}
+- {name: Jessica Killin, party: D, state: CO, group: house, district: 5}
+- {name: Jason Crow, party: D, state: CO, group: house, district: 6}
+- {name: Brittany Pettersen, party: D, state: CO, group: house, district: 7}
+- {name: Manny Rutinel, party: D, state: CO, group: house, district: 8}
+- {name: Luke Bronin, party: D, state: CT, group: house, district: 1}
+- {name: Joe Courtney, party: D, state: CT, group: house, district: 2}
+- {name: Rosa DeLauro, party: D, state: CT, group: house, district: 3}
+- {name: Jim Himes, party: D, state: CT, group: house, district: 4}
+- {name: Jahana Hayes, party: D, state: CT, group: house, district: 5}
+- {name: Sarah McBride, party: D, state: DE, group: house, district: AL}
+- {name: Jimmy Patronis, party: R, state: FL, group: house, district: 1}
+- {name: Austin Rogers, party: R, state: FL, group: house, district: 2}
+- {name: Kat Cammack, party: R, state: FL, group: house, district: 3}
+- {name: Aaron Bean, party: R, state: FL, group: house, district: 4}
+- {name: John Rutherford, party: R, state: FL, group: house, district: 5}
+- {name: Randy Fine, party: R, state: FL, group: house, district: 6}
+- {name: Ryan Elijah, party: R, state: FL, group: house, district: 7}
+- {name: Mike Haridopolos, party: R, state: FL, group: house, district: 8}
+- {name: Darren Soto, party: D, state: FL, group: house, district: 9}
+- {name: Maxwell Frost, party: D, state: FL, group: house, district: 10}
+- {name: Joe Strada, party: R, state: FL, group: house, district: 11}
+- {name: Gus Bilirakis, party: R, state: FL, group: house, district: 12}
+- {name: Anna Paulina Luna, party: R, state: FL, group: house, district: 13}
+- {name: Kathy Castor, party: D, state: FL, group: house, district: 14}
+- {name: Laurel Lee, party: R, state: FL, group: house, district: 15}
+- {name: Sydney Gruters, party: R, state: FL, group: house, district: 16}
+- {name: Greg Steube, party: R, state: FL, group: house, district: 17}
+- {name: Scott Franklin, party: R, state: FL, group: house, district: 18}
+- {name: Jim Schwartzel, party: R, state: FL, group: house, district: 19}
+- {name: Debbie Wasserman Schultz, party: D, state: FL, group: house, district: 20}
+- {name: Brian Mast, party: R, state: FL, group: house, district: 21}
+- {name: Pia Dandiya, party: D, state: FL, group: house, district: 22}
+- {name: Lois Frankel, party: D, state: FL, group: house, district: 23}
+- {name: Oliver Gilbert, party: D, state: FL, group: house, district: 24}
+- {name: Jared Moskowitz, party: D, state: FL, group: house, district: 25}
+- {name: Mario Díaz-Balart, party: R, state: FL, group: house, district: 26}
+- {name: María Elvira Salazar, party: R, state: FL, group: house, district: 27}
+- {name: Carlos A. Gimenez, party: R, state: FL, group: house, district: 28}
+- {name: Jim Kingston, party: R, state: GA, group: house, district: 1}
+- {name: Sanford Bishop, party: D, state: GA, group: house, district: 2}
+- {name: Brian Jack, party: R, state: GA, group: house, district: 3}
+- {name: Hank Johnson, party: D, state: GA, group: house, district: 4}
+- {name: Nikema Williams, party: D, state: GA, group: house, district: 5}
+- {name: Lucy McBath, party: D, state: GA, group: house, district: 6}
+- {name: Rich McCormick, party: R, state: GA, group: house, district: 7}
+- {name: Austin Scott, party: R, state: GA, group: house, district: 8}
+- {name: Andrew Clyde, party: R, state: GA, group: house, district: 9}
+- {name: Houston Gaines, party: R, state: GA, group: house, district: 10}
+- {name: John Cowan, party: R, state: GA, group: house, district: 11}
+- {name: Rick Allen, party: R, state: GA, group: house, district: 12}
+- {name: Jasmine Clark, party: D, state: GA, group: house, district: 13}
+- {name: Clay Fuller, party: R, state: GA, group: house, district: 14}
+- {name: Ed Case, party: D, state: HI, group: house, district: 1}
+- {name: Jill Tokuda, party: D, state: HI, group: house, district: 2}
+- {name: Russ Fulcher, party: R, state: ID, group: house, district: 1}
+- {name: Mike Simpson, party: R, state: ID, group: house, district: 2}
+- {name: Jonathan Jackson, party: D, state: IL, group: house, district: 1}
+- {name: Donna Miller, party: D, state: IL, group: house, district: 2}
+- {name: Delia Ramirez, party: D, state: IL, group: house, district: 3}
+- {name: Patty García, party: D, state: IL, group: house, district: 4}
+- {name: Mike Quigley, party: D, state: IL, group: house, district: 5}
+- {name: Sean Casten, party: D, state: IL, group: house, district: 6}
+- {name: La Shawn Ford, party: D, state: IL, group: house, district: 7}
+- {name: Melissa Bean, party: D, state: IL, group: house, district: 8}
+- {name: Daniel Biss, party: D, state: IL, group: house, district: 9}
+- {name: Brad Schneider, party: D, state: IL, group: house, district: 10}
+- {name: Bill Foster, party: D, state: IL, group: house, district: 11}
+- {name: Mike Bost, party: R, state: IL, group: house, district: 12}
+- {name: Nikki Budzinski, party: D, state: IL, group: house, district: 13}
+- {name: Lauren Underwood, party: D, state: IL, group: house, district: 14}
+- {name: Mary Miller, party: R, state: IL, group: house, district: 15}
+- {name: Darin LaHood, party: R, state: IL, group: house, district: 16}
+- {name: Eric Sorensen, party: D, state: IL, group: house, district: 17}
+- {name: Frank J. Mrvan, party: D, state: IN, group: house, district: 1}
+- {name: Rudy Yakym, party: R, state: IN, group: house, district: 2}
+- {name: Marlin Stutzman, party: R, state: IN, group: house, district: 3}
+- {name: Jim Baird, party: R, state: IN, group: house, district: 4}
+- {name: J. D. Ford, party: D, state: IN, group: house, district: 5}
+- {name: Jefferson Shreve, party: R, state: IN, group: house, district: 6}
+- {name: André Carson, party: D, state: IN, group: house, district: 7}
+- {name: Mark Messmer, party: R, state: IN, group: house, district: 8}
+- {name: Erin Houchin, party: R, state: IN, group: house, district: 9}
+- {name: Christina Bohannan, party: D, state: IA, group: house, district: 1}
+- {name: Lindsay James, party: D, state: IA, group: house, district: 2}
+- {name: Sarah Trone Garriott, party: D, state: IA, group: house, district: 3}
+- {name: Chris McGowan, party: R, state: IA, group: house, district: 4}
+- {name: Tracey Mann, party: R, state: KS, group: house, district: 1}
+- {name: Derek Schmidt, party: R, state: KS, group: house, district: 2}
+- {name: Sharice Davids, party: D, state: KS, group: house, district: 3}
+- {name: Ron Estes, party: R, state: KS, group: house, district: 4}
+- {name: James Comer, party: R, state: KY, group: house, district: 1}
+- {name: Brett Guthrie, party: R, state: KY, group: house, district: 2}
+- {name: Morgan McGarvey, party: D, state: KY, group: house, district: 3}
+- {name: Ed Gallrein, party: R, state: KY, group: house, district: 4}
+- {name: Hal Rogers, party: R, state: KY, group: house, district: 5}
+- {name: Zach Dembo, party: D, state: KY, group: house, district: 6}
+- {name: Steve Scalise, party: R, state: LA, group: house, district: 1}
+- {name: Troy Carter, party: D, state: LA, group: house, district: 2}
+- {name: Clay Higgins, party: R, state: LA, group: house, district: 3}
+- {name: Mike Johnson, party: R, state: LA, group: house, district: 4}
+- {name: Gabe Firment, party: R, state: LA, group: house, district: 5}
+- {name: Blake Miguez, party: R, state: LA, group: house, district: 6}
+- {name: Chellie Pingree, party: D, state: ME, group: house, district: 1}
+- {name: Paul LePage, party: R, state: ME, group: house, district: 2}
+- {name: Andy Harris, party: R, state: MD, group: house, district: 1}
+- {name: Johnny Olszewski, party: D, state: MD, group: house, district: 2}
+- {name: Sarah Elfreth, party: D, state: MD, group: house, district: 3}
+- {name: Glenn Ivey, party: D, state: MD, group: house, district: 4}
+- {name: Adrian Boafo, party: D, state: MD, group: house, district: 5}
+- {name: April McClain Delaney, party: D, state: MD, group: house, district: 6}
+- {name: Kweisi Mfume, party: D, state: MD, group: house, district: 7}
+- {name: Jamie Raskin, party: D, state: MD, group: house, district: 8}
+- {name: Richard Neal, party: D, state: MA, group: house, district: 1}
+- {name: Jim McGovern, party: D, state: MA, group: house, district: 2}
+- {name: Lori Trahan, party: D, state: MA, group: house, district: 3}
+- {name: Jake Auchincloss, party: D, state: MA, group: house, district: 4}
+- {name: Katherine Clark, party: D, state: MA, group: house, district: 5}
+- {name: Dan Koh, party: D, state: MA, group: house, district: 6}
+- {name: Ayanna Pressley, party: D, state: MA, group: house, district: 7}
+- {name: Stephen Lynch, party: D, state: MA, group: house, district: 8}
+- {name: Bill Keating, party: D, state: MA, group: house, district: 9}
+- {name: Jack Bergman, party: R, state: MI, group: house, district: 1}
+- {name: John Moolenaar, party: R, state: MI, group: house, district: 2}
+- {name: Hillary Scholten, party: D, state: MI, group: house, district: 3}
+- {name: Sean McCann, party: D, state: MI, group: house, district: 4}
+- {name: Tim Walberg, party: R, state: MI, group: house, district: 5}
+- {name: Debbie Dingell, party: D, state: MI, group: house, district: 6}
+- {name: William Lawrence, party: D, state: MI, group: house, district: 7}
+- {name: Kristen McDonald Rivet, party: D, state: MI, group: house, district: 8}
+- {name: Lisa McClain, party: R, state: MI, group: house, district: 9}
+- {name: Christina Hines, party: D, state: MI, group: house, district: 10}
+- {name: Jeremy Moss, party: D, state: MI, group: house, district: 11}
+- {name: Rashida Tlaib, party: D, state: MI, group: house, district: 12}
+- {name: Donavan McKinney, party: D, state: MI, group: house, district: 13}
+- {name: Jake Johnson, party: D, state: MN, group: house, district: 1}
+- {name: Matt Little, party: D, state: MN, group: house, district: 2}
+- {name: Kelly Morrison, party: D, state: MN, group: house, district: 3}
+- {name: Betty McCollum, party: D, state: MN, group: house, district: 4}
+- {name: Ilhan Omar, party: D, state: MN, group: house, district: 5}
+- {name: Tom Emmer, party: R, state: MN, group: house, district: 6}
+- {name: Michelle Fischbach, party: R, state: MN, group: house, district: 7}
+- {name: Pete Stauber, party: R, state: MN, group: house, district: 8}
+- {name: Trent Kelly, party: R, state: MS, group: house, district: 1}
+- {name: Bennie Thompson, party: D, state: MS, group: house, district: 2}
+- {name: Michael Guest, party: R, state: MS, group: house, district: 3}
+- {name: Mike Ezell, party: R, state: MS, group: house, district: 4}
+- {name: Wesley Bell, party: D, state: MO, group: house, district: 1}
+- {name: Fred Wellman, party: D, state: MO, group: house, district: 2}
+- {name: Bob Onder, party: R, state: MO, group: house, district: 3}
+- {name: Mark Alford, party: R, state: MO, group: house, district: 4}
+- {name: Emanuel Cleaver, party: D, state: MO, group: house, district: 5}
+- {name: Chris Stigall, party: R, state: MO, group: house, district: 6}
+- {name: Eric Burlison, party: R, state: MO, group: house, district: 7}
+- {name: Jason Smith, party: R, state: MO, group: house, district: 8}
+- {name: Sam Forstag, party: D, state: MT, group: house, district: 1}
+- {name: Troy Downing, party: R, state: MT, group: house, district: 2}
+- {name: Mike Flood, party: R, state: NE, group: house, district: 1}
+- {name: Denise Powell, party: D, state: NE, group: house, district: 2}
+- {name: Adrian Smith, party: R, state: NE, group: house, district: 3}
+- {name: Dina Titus, party: D, state: NV, group: house, district: 1}
+- {name: Teresa Benitez-Thompson, party: D, state: NV, group: house, district: 2}
+- {name: Susie Lee, party: D, state: NV, group: house, district: 3}
+- {name: Steven Horsford, party: D, state: NV, group: house, district: 4}
+- {name: Stefany Shaheen, party: D, state: NH, group: house, district: 1}
+- {name: Maggie Goodlander, party: D, state: NH, group: house, district: 2}
+- {name: Donald Norcross, party: D, state: NJ, group: house, district: 1}
+- {name: Zack Mullock, party: D, state: NJ, group: house, district: 2}
+- {name: Herb Conaway, party: D, state: NJ, group: house, district: 3}
+- {name: Chris Smith, party: R, state: NJ, group: house, district: 4}
+- {name: Josh Gottheimer, party: D, state: NJ, group: house, district: 5}
+- {name: Frank Pallone, party: D, state: NJ, group: house, district: 6}
+- {name: Rebecca Bennett, party: D, state: NJ, group: house, district: 7}
+- {name: Rob Menendez, party: D, state: NJ, group: house, district: 8}
+- {name: Nellie Pou, party: D, state: NJ, group: house, district: 9}
+- {name: LaMonica McIver, party: D, state: NJ, group: house, district: 10}
+- {name: Analilia Mejia, party: D, state: NJ, group: house, district: 11}
+- {name: Adam Hamawy, party: D, state: NJ, group: house, district: 12}
+- {name: Melanie Stansbury, party: D, state: NM, group: house, district: 1}
+- {name: Gabe Vasquez, party: D, state: NM, group: house, district: 2}
+- {name: Teresa Leger Fernández, party: D, state: NM, group: house, district: 3}
+- {name: Nick LaLota, party: R, state: NY, group: house, district: 1}
+- {name: Andrew Garbarino, party: R, state: NY, group: house, district: 2}
+- {name: Tom Suozzi, party: D, state: NY, group: house, district: 3}
+- {name: Laura Gillen, party: D, state: NY, group: house, district: 4}
+- {name: Gregory Meeks, party: D, state: NY, group: house, district: 5}
+- {name: Grace Meng, party: D, state: NY, group: house, district: 6}
+- {name: Claire Valdez, party: D, state: NY, group: house, district: 7}
+- {name: Hakeem Jeffries, party: D, state: NY, group: house, district: 8}
+- {name: Yvette Clarke, party: D, state: NY, group: house, district: 9}
+- {name: Brad Lander, party: D, state: NY, group: house, district: 10}
+- {name: Nicole Malliotakis, party: R, state: NY, group: house, district: 11}
+- {name: Micah Lasher, party: D, state: NY, group: house, district: 12}
+- {name: Darializa Avila Chevalier, party: D, state: NY, group: house, district: 13}
+- {name: Alexandria Ocasio-Cortez, party: D, state: NY, group: house, district: 14}
+- {name: Ritchie Torres, party: D, state: NY, group: house, district: 15}
+- {name: George Latimer, party: D, state: NY, group: house, district: 16}
+- {name: Cait Conley, party: D, state: NY, group: house, district: 17}
+- {name: Pat Ryan, party: D, state: NY, group: house, district: 18}
+- {name: Josh Riley, party: D, state: NY, group: house, district: 19}
+- {name: Paul Tonko, party: D, state: NY, group: house, district: 20}
+- {name: Anthony Constantino, party: R, state: NY, group: house, district: 21}
+- {name: John Mannion, party: D, state: NY, group: house, district: 22}
+- {name: Nick Langworthy, party: R, state: NY, group: house, district: 23}
+- {name: Claudia Tenney, party: R, state: NY, group: house, district: 24}
+- {name: Joseph Morelle, party: D, state: NY, group: house, district: 25}
+- {name: Tim Kennedy, party: D, state: NY, group: house, district: 26}
+- {name: Don Davis, party: D, state: NC, group: house, district: 1}
+- {name: Deborah Ross, party: D, state: NC, group: house, district: 2}
+- {name: Raymond Smith Jr., party: D, state: NC, group: house, district: 3}
+- {name: Valerie Foushee, party: D, state: NC, group: house, district: 4}
+- {name: Chuck Hubbard, party: D, state: NC, group: house, district: 5}
+- {name: Cyril Jefferson, party: D, state: NC, group: house, district: 6}
+- {name: David Rouzer, party: R, state: NC, group: house, district: 7}
+- {name: Mark Harris, party: R, state: NC, group: house, district: 8}
+- {name: Richard Ojeda, party: D, state: NC, group: house, district: 9}
+- {name: Pat Harrigan, party: R, state: NC, group: house, district: 10}
+- {name: Jamie Ager, party: D, state: NC, group: house, district: 11}
+- {name: Alma Adams, party: D, state: NC, group: house, district: 12}
+- {name: Paul Barringer, party: D, state: NC, group: house, district: 13}
+- {name: LaKesha Womack, party: D, state: NC, group: house, district: 14}
+- {name: Julie Fedorchak, party: R, state: ND, group: house, district: AL}
+- {name: Greg Landsman, party: D, state: OH, group: house, district: 1}
+- {name: David Taylor, party: R, state: OH, group: house, district: 2}
+- {name: Joyce Beatty, party: D, state: OH, group: house, district: 3}
+- {name: Jim Jordan, party: R, state: OH, group: house, district: 4}
+- {name: Bob Latta, party: R, state: OH, group: house, district: 5}
+- {name: Michael Rulli, party: R, state: OH, group: house, district: 6}
+- {name: Brian Poindexter, party: D, state: OH, group: house, district: 7}
+- {name: Warren Davidson, party: R, state: OH, group: house, district: 8}
+- {name: Marcy Kaptur, party: D, state: OH, group: house, district: 9}
+- {name: Kristina Knickerbocker, party: D, state: OH, group: house, district: 10}
+- {name: Shontel Brown, party: D, state: OH, group: house, district: 11}
+- {name: Troy Balderson, party: R, state: OH, group: house, district: 12}
+- {name: Emilia Sykes, party: D, state: OH, group: house, district: 13}
+- {name: David Joyce, party: R, state: OH, group: house, district: 14}
+- {name: Don Leonard, party: D, state: OH, group: house, district: 15}
+- {name: Mark Tedford, party: R, state: OK, group: house, district: 1}
+- {name: Josh Brecheen, party: R, state: OK, group: house, district: 2}
+- {name: Frank Lucas, party: R, state: OK, group: house, district: 3}
+- {name: Tom Cole, party: R, state: OK, group: house, district: 4}
+- {name: Stephanie Bice, party: R, state: OK, group: house, district: 5}
+- {name: Suzanne Bonamici, party: D, state: OR, group: house, district: 1}
+- {name: Cliff Bentz, party: R, state: OR, group: house, district: 2}
+- {name: Maxine Dexter, party: D, state: OR, group: house, district: 3}
+- {name: Val Hoyle, party: D, state: OR, group: house, district: 4}
+- {name: Janelle Bynum, party: D, state: OR, group: house, district: 5}
+- {name: Andrea Salinas, party: D, state: OR, group: house, district: 6}
+- {name: Bob Harvie, party: D, state: PA, group: house, district: 1}
+- {name: Brendan Boyle, party: D, state: PA, group: house, district: 2}
+- {name: Chris Rabb, party: D, state: PA, group: house, district: 3}
+- {name: Madeleine Dean, party: D, state: PA, group: house, district: 4}
+- {name: Mary Gay Scanlon, party: D, state: PA, group: house, district: 5}
+- {name: Chrissy Houlahan, party: D, state: PA, group: house, district: 6}
+- {name: Bob Brooks, party: D, state: PA, group: house, district: 7}
+- {name: Paige Cognetti, party: D, state: PA, group: house, district: 8}
+- {name: Dan Meuser, party: R, state: PA, group: house, district: 9}
+- {name: Janelle Stelson, party: D, state: PA, group: house, district: 10}
+- {name: Lloyd Smucker, party: R, state: PA, group: house, district: 11}
+- {name: Summer Lee, party: D, state: PA, group: house, district: 12}
+- {name: John Joyce, party: R, state: PA, group: house, district: 13}
+- {name: Guy Reschenthaler, party: R, state: PA, group: house, district: 14}
+- {name: Glenn Thompson, party: R, state: PA, group: house, district: 15}
+- {name: Mike Kelly, party: R, state: PA, group: house, district: 16}
+- {name: Chris Deluzio, party: D, state: PA, group: house, district: 17}
+- {name: Gabe Amo, party: D, state: RI, group: house, district: 1}
+- {name: Seth Magaziner, party: D, state: RI, group: house, district: 2}
+- {name: Nancy Lacore, party: D, state: SC, group: house, district: 1}
+- {name: Joe Wilson, party: R, state: SC, group: house, district: 2}
+- {name: Sheri Biggs, party: R, state: SC, group: house, district: 3}
+- {name: William Timmons, party: R, state: SC, group: house, district: 4}
+- {name: Wes Climer, party: R, state: SC, group: house, district: 5}
+- {name: Jim Clyburn, party: D, state: SC, group: house, district: 6}
+- {name: Russell Fry, party: R, state: SC, group: house, district: 7}
+- {name: Marty Jackley, party: R, state: SD, group: house, district: AL}
+- {name: Diana Harshbarger, party: R, state: TN, group: house, district: 1}
+- {name: Tim Burchett, party: R, state: TN, group: house, district: 2}
+- {name: Chuck Fleischmann, party: R, state: TN, group: house, district: 3}
+- {name: Victoria Broderick, party: D, state: TN, group: house, district: 4}
+- {name: Charlie Hatcher, party: R, state: TN, group: house, district: 5}
+- {name: Johnny Garrett, party: R, state: TN, group: house, district: 6}
+- {name: Matt Van Epps, party: R, state: TN, group: house, district: 7}
+- {name: David Kustoff, party: R, state: TN, group: house, district: 8}
+- {name: Brent Taylor, party: R, state: TN, group: house, district: 9}
+- {name: Nathaniel Moran, party: R, state: TX, group: house, district: 1}
+- {name: Steve Toth, party: R, state: TX, group: house, district: 2}
+- {name: Keith Self, party: R, state: TX, group: house, district: 3}
+- {name: Pat Fallon, party: R, state: TX, group: house, district: 4}
+- {name: Lance Gooden, party: R, state: TX, group: house, district: 5}
+- {name: Jake Ellzey, party: R, state: TX, group: house, district: 6}
+- {name: Lizzie Fletcher, party: D, state: TX, group: house, district: 7}
+- {name: Jessica Hart Steinmann, party: R, state: TX, group: house, district: 8}
+- {name: Leticia Gutierrez, party: D, state: TX, group: house, district: 9}
+- {name: Chris Gober, party: R, state: TX, group: house, district: 10}
+- {name: August Pfluger, party: R, state: TX, group: house, district: 11}
+- {name: Craig Goldman, party: R, state: TX, group: house, district: 12}
+- {name: Ronny Jackson, party: R, state: TX, group: house, district: 13}
+- {name: Randy Weber, party: R, state: TX, group: house, district: 14}
+- {name: Bobby Pulido, party: D, state: TX, group: house, district: 15}
+- {name: Veronica Escobar, party: D, state: TX, group: house, district: 16}
+- {name: Pete Sessions, party: R, state: TX, group: house, district: 17}
+- {name: Christian Menefee, party: D, state: TX, group: house, district: 18}
+- {name: Tom Sell, party: R, state: TX, group: house, district: 19}
+- {name: Joaquin Castro, party: D, state: TX, group: house, district: 20}
+- {name: Mark Teixeira, party: R, state: TX, group: house, district: 21}
+- {name: Trever Nehls, party: R, state: TX, group: house, district: 22}
+- {name: Katy Padilla Stout, party: D, state: TX, group: house, district: 23}
+- {name: Beth Van Duyne, party: R, state: TX, group: house, district: 24}
+- {name: Roger Williams, party: R, state: TX, group: house, district: 25}
+- {name: Brandon Gill, party: R, state: TX, group: house, district: 26}
+- {name: Michael Cloud, party: R, state: TX, group: house, district: 27}
+- {name: Henry Cuellar, party: D, state: TX, group: house, district: 28}
+- {name: Sylvia Garcia, party: D, state: TX, group: house, district: 29}
+- {name: Frederick Haynes III, party: D, state: TX, group: house, district: 30}
+- {name: John Carter, party: R, state: TX, group: house, district: 31}
+- {name: Jace Yarbrough, party: R, state: TX, group: house, district: 32}
+- {name: Colin Allred, party: D, state: TX, group: house, district: 33}
+- {name: Vicente Gonzalez, party: D, state: TX, group: house, district: 34}
+- {name: Johnny Garcia, party: D, state: TX, group: house, district: 35}
+- {name: Brian Babin, party: R, state: TX, group: house, district: 36}
+- {name: Greg Casar, party: D, state: TX, group: house, district: 37}
+- {name: Jon Bonck, party: R, state: TX, group: house, district: 38}
+- {name: Ben McAdams, party: D, state: UT, group: house, district: 1}
+- {name: Blake Moore, party: R, state: UT, group: house, district: 2}
+- {name: Celeste Maloy, party: R, state: UT, group: house, district: 3}
+- {name: Mike Kennedy, party: R, state: UT, group: house, district: 4}
+- {name: Becca Balint, party: D, state: VT, group: house, district: AL}
+- {name: Shannon Taylor, party: D, state: VA, group: house, district: 1}
+- {name: Elaine Luria, party: D, state: VA, group: house, district: 2}
+- {name: Bobby Scott, party: D, state: VA, group: house, district: 3}
+- {name: Jennifer McClellan, party: D, state: VA, group: house, district: 4}
+- {name: John McGuire, party: R, state: VA, group: house, district: 5}
+- {name: Ben Cline, party: R, state: VA, group: house, district: 6}
+- {name: Eugene Vindman, party: D, state: VA, group: house, district: 7}
+- {name: Don Beyer, party: D, state: VA, group: house, district: 8}
+- {name: Morgan Griffith, party: R, state: VA, group: house, district: 9}
+- {name: Suhas Subramanyam, party: D, state: VA, group: house, district: 10}
+- {name: James Walkinshaw, party: D, state: VA, group: house, district: 11}
+- {name: Suzan DelBene, party: D, state: WA, group: house, district: 1}
+- {name: Rick Larsen, party: D, state: WA, group: house, district: 2}
+- {name: Marie Gluesenkamp Perez, party: D, state: WA, group: house, district: 3}
+- {name: Amanda McKinney, party: R, state: WA, group: house, district: 4}
+- {name: Michael Baumgartner, party: R, state: WA, group: house, district: 5}
+- {name: Emily Randall, party: D, state: WA, group: house, district: 6}
+- {name: Pramila Jayapal, party: D, state: WA, group: house, district: 7}
+- {name: Kim Schrier, party: D, state: WA, group: house, district: 8}
+- {name: Adam Smith, party: D, state: WA, group: house, district: 9}
+- {name: Marilyn Strickland, party: D, state: WA, group: house, district: 10}
+- {name: Carol Miller, party: R, state: WV, group: house, district: 1}
+- {name: Riley Moore, party: R, state: WV, group: house, district: 2}
+- {name: Mitchell Berman, party: D, state: WI, group: house, district: 1}
+- {name: Mark Pocan, party: D, state: WI, group: house, district: 2}
+- {name: Rebecca Cooke, party: D, state: WI, group: house, district: 3}
+- {name: Gwen Moore, party: D, state: WI, group: house, district: 4}
+- {name: Scott Fitzgerald, party: R, state: WI, group: house, district: 5}
+- {name: Glenn Grothman, party: R, state: WI, group: house, district: 6}
+- {name: Michael Alfonso, party: R, state: WI, group: house, district: 7}
+- {name: Tony Wied, party: R, state: WI, group: house, district: 8}
+- {name: Chuck Gray, party: R, state: WY, group: house, district: AL}

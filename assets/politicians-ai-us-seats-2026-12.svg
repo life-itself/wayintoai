@@ -1,0 +1,558 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img">
+<title>Seats in the incoming US Congress by position on limits to frontier AI</title>
+<desc>Senate: 4 back a pause or ban, 23 more back another limit, 8 are openly against, 65 no clear position found; House: 14 back a pause or ban, 50 more back another limit, 7 are openly against, 364 no clear position found</desc>
+<style>.bg{fill:#fbfbf9}.t{fill:#1b1b1d}.tm{fill:#5f5f66}.g{fill:#dcdcd7}.l{fill:#a9b6ea}.c{fill:#c8611a}.k{fill:none;stroke:#1b1b1d;stroke-width:1.8}.a{fill:#2140c4}.w{fill:#fbfbf9}.o{fill:#fbfbf9;stroke:#2140c4;stroke-width:2}.r{stroke:#e2e2de;fill:none}.e{stroke:#fbfbf9;stroke-width:.7}.f{font:13px 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}.s{font-weight:600}.x{font-size:11px}.big{font-size:17px}.n{font-size:17px}.m{fill:#8a8a90}@media (prefers-color-scheme:dark){.bg{fill:#0e0e10}.t{fill:#e9e9e6}.tm{fill:#a5a5ad}.g{fill:#34343a}.l{fill:#4a5a9e}.c{fill:#e8894a}.k{stroke:#e9e9e6}.a{fill:#93a6ff}.w{fill:#0e0e10}.o{fill:#0e0e10;stroke:#93a6ff}.r{stroke:#2c2c31}.e{stroke:#0e0e10}}</style>
+<rect class="bg" width="720" height="400"/>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-bernie-sanders-i-vt" target="_top"><title>Sen. Bernie Sanders (I-VT): backs a pause or ban. Next chair of the HELP Committee</title><circle class="a" cx="23.0" cy="232.0" r="5.6"/><circle class="k" cx="23.0" cy="232.0" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-elizabeth-warren-d-ma" target="_top"><title>Sen. Elizabeth Warren (D-MA): backs a pause or ban. Next chair of the Banking Committee</title><circle class="a" cx="41.5" cy="232.0" r="5.6"/><circle class="k" cx="41.5" cy="232.0" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#senator-elect-abdul-el-sayed-d-mi" target="_top"><title>Senator-elect Abdul El-Sayed (D-MI): backs a pause or ban</title><circle class="a" cx="60.0" cy="232.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-elissa-slotkin-d-mi" target="_top"><title>Sen. Elissa Slotkin (D-MI): backs a pause or ban</title><circle class="a" cx="78.5" cy="232.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-maria-cantwell-d-wa" target="_top"><title>Sen. Maria Cantwell (D-WA): backs another limit. Next chair of the Commerce Committee</title><circle class="l" cx="97.0" cy="232.0" r="5.6"/><circle class="k" cx="97.0" cy="232.0" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-brian-schatz-d-hi" target="_top"><title>Sen. Brian Schatz (D-HI): backs another limit. Next majority whip</title><circle class="l" cx="23.8" cy="218.3" r="5.6"/><circle class="k" cx="23.8" cy="218.3" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-mark-warner-d-va" target="_top"><title>Sen. Mark Warner (D-VA): backs another limit. Next chair of the Intelligence Committee</title><circle class="l" cx="42.5" cy="217.9" r="5.6"/><circle class="k" cx="42.5" cy="217.9" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-jim-banks-r-in" target="_top"><title>Sen. Jim Banks (R-IN): backs another limit</title><circle class="l" cx="61.2" cy="218.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-michael-bennet-d-co" target="_top"><title>Sen. Michael Bennet (D-CO): backs another limit</title><circle class="l" cx="80.0" cy="218.2" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-richard-blumenthal-d-ct" target="_top"><title>Sen. Richard Blumenthal (D-CT): backs another limit</title><circle class="l" cx="26.1" cy="204.9" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-cory-booker-d-nj" target="_top"><title>Sen. Cory Booker (D-NJ): backs another limit</title><circle class="l" cx="45.3" cy="204.1" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-john-fetterman-d-pa" target="_top"><title>Sen. John Fetterman (D-PA): backs another limit</title><circle class="l" cx="99.3" cy="217.2" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-ruben-gallego-d-az" target="_top"><title>Sen. Ruben Gallego (D-AZ): backs another limit</title><circle class="l" cx="64.6" cy="204.4" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-josh-hawley-r-mo" target="_top"><title>Sen. Josh Hawley (R-MO): backs another limit</title><circle class="l" cx="29.8" cy="191.7" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-john-hickenlooper-d-co" target="_top"><title>Sen. John Hickenlooper (D-CO): backs another limit</title><circle class="l" cx="50.1" cy="190.8" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-chris-van-hollen-d-md" target="_top"><title>Sen. Chris Van Hollen (D-MD): backs another limit</title><circle class="l" cx="84.2" cy="205.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-mark-kelly-d-az" target="_top"><title>Sen. Mark Kelly (D-AZ): backs another limit</title><circle class="l" cx="35.1" cy="179.1" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-john-kennedy-r-la" target="_top"><title>Sen. John Kennedy (R-LA): backs another limit</title><circle class="l" cx="70.2" cy="191.5" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-andy-kim-d-nj" target="_top"><title>Sen. Andy Kim (D-NJ): backs another limit</title><circle class="l" cx="56.6" cy="178.2" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-angus-king-i-me" target="_top"><title>Sen. Angus King (I-ME): backs another limit</title><circle class="l" cx="41.7" cy="167.1" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-ed-markey-d-ma" target="_top"><title>Sen. Ed Markey (D-MA): backs another limit</title><circle class="l" cx="91.2" cy="192.9" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-dave-mccormick-r-pa" target="_top"><title>Sen. Dave McCormick (R-PA): backs another limit</title><circle class="l" cx="106.2" cy="203.8" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-chris-murphy-d-ct" target="_top"><title>Sen. Chris Murphy (D-CT): backs another limit</title><circle class="l" cx="77.9" cy="179.8" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-jon-ossoff-d-ga" target="_top"><title>Sen. Jon Ossoff (D-GA): backs another limit</title><circle class="l" cx="49.6" cy="155.9" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#senator-elect-chris-pappas-d-nh" target="_top"><title>Senator-elect Chris Pappas (D-NH): backs another limit</title><circle class="l" cx="64.7" cy="166.7" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-adam-schiff-d-ca" target="_top"><title>Sen. Adam Schiff (D-CA): backs another limit</title><circle class="l" cx="58.7" cy="145.7" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-peter-welch-d-vt" target="_top"><title>Sen. Peter Welch (D-VT): backs another limit</title><circle class="l" cx="74.4" cy="156.4" r="5.6"/></a>
+<circle class="g" cx="87.4" cy="169.5" r="5.6"/>
+<circle class="g" cx="100.5" cy="182.6" r="5.6"/>
+<circle class="g" cx="68.9" cy="136.6" r="5.6"/>
+<circle class="g" cx="116.8" cy="193.2" r="5.6"/>
+<circle class="g" cx="85.3" cy="147.4" r="5.6"/>
+<circle class="g" cx="98.5" cy="160.8" r="5.6"/>
+<circle class="g" cx="80.1" cy="128.7" r="5.6"/>
+<circle class="g" cx="111.7" cy="174.4" r="5.6"/>
+<circle class="g" cx="97.4" cy="140.1" r="5.6"/>
+<circle class="g" cx="92.1" cy="122.1" r="5.6"/>
+<circle class="g" cx="110.9" cy="154.2" r="5.6"/>
+<circle class="g" cx="110.3" cy="134.5" r="5.6"/>
+<circle class="g" cx="104.7" cy="116.8" r="5.6"/>
+<circle class="g" cx="124.5" cy="168.8" r="5.6"/>
+<circle class="g" cx="130.2" cy="186.3" r="5.6"/>
+<circle class="g" cx="124.1" cy="149.6" r="5.6"/>
+<circle class="g" cx="117.9" cy="113.1" r="5.6"/>
+<circle class="g" cx="123.9" cy="130.7" r="5.6"/>
+<circle class="g" cx="131.3" cy="110.8" r="5.6"/>
+<circle class="g" cx="138.0" cy="165.9" r="5.6"/>
+<circle class="g" cx="138.0" cy="147.3" r="5.6"/>
+<circle class="g" cx="137.9" cy="128.7" r="5.6"/>
+<circle class="g" cx="145.0" cy="184.0" r="5.6"/>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. John Barrasso (R-WY): no clear position found. Next minority whip</title><circle class="g" cx="145.0" cy="110.0" r="5.6"/><circle class="k" cx="145.0" cy="110.0" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-chris-coons-d-de" target="_top"><title>Sen. Chris Coons (D-DE): no clear position found. Next chair of the Foreign Relations Committee</title><circle class="g" cx="152.1" cy="128.7" r="5.6"/><circle class="k" cx="152.1" cy="128.7" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Tom Cotton (R-AR): no clear position found. Next Republican conference chair, expected top Republican on the Intelligence Committee</title><circle class="g" cx="152.0" cy="147.3" r="5.6"/><circle class="k" cx="152.0" cy="147.3" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Maggie Hassan (D-NH): no clear position found. Next chair of the Homeland Security Committee</title><circle class="g" cx="152.0" cy="165.9" r="5.6"/><circle class="k" cx="152.0" cy="165.9" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. James Lankford (R-OK): no clear position found. Expected top Republican on the Homeland Security Committee</title><circle class="g" cx="158.7" cy="110.8" r="5.6"/><circle class="k" cx="158.7" cy="110.8" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Mike Lee (R-UT): no clear position found. Expected top Republican on the Judiciary Committee</title><circle class="g" cx="166.1" cy="130.7" r="5.6"/><circle class="k" cx="166.1" cy="130.7" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Jack Reed (D-RI): no clear position found. Next chair of the Armed Services Committee</title><circle class="g" cx="172.1" cy="113.1" r="5.6"/><circle class="k" cx="172.1" cy="113.1" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Jim Risch (R-ID): no clear position found. Expected top Republican on the Foreign Relations Committee</title><circle class="g" cx="165.9" cy="149.6" r="5.6"/><circle class="k" cx="165.9" cy="149.6" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-chuck-schumer-d-ny" target="_top"><title>Sen. Chuck Schumer (D-NY): no clear position found. Next majority leader</title><circle class="g" cx="159.8" cy="186.3" r="5.6"/><circle class="k" cx="159.8" cy="186.3" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Tim Scott (R-SC): no clear position found. Expected top Republican on the Banking Committee</title><circle class="g" cx="165.5" cy="168.8" r="5.6"/><circle class="k" cx="165.5" cy="168.8" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-john-thune-r-sd" target="_top"><title>Sen. John Thune (R-SD): no clear position found. Next minority leader</title><circle class="g" cx="185.3" cy="116.8" r="5.6"/><circle class="k" cx="185.3" cy="116.8" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Sheldon Whitehouse (D-RI): no clear position found. Next chair of the Judiciary Committee</title><circle class="g" cx="179.7" cy="134.5" r="5.6"/><circle class="k" cx="179.7" cy="134.5" r="6.199999999999999"/></a>
+<a href="https://foundrypublicaffairs.com/resources/120th-congress/" target="_top"><title>Sen. Roger Wicker (R-MS): no clear position found. Expected top Republican on the Armed Services Committee</title><circle class="g" cx="179.1" cy="154.2" r="5.6"/><circle class="k" cx="179.1" cy="154.2" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-john-curtis-r-ut" target="_top"><title>Sen. John Curtis (R-UT): no clear position found</title><circle class="g" cx="197.9" cy="122.1" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-patty-murray-d-wa" target="_top"><title>Sen. Patty Murray (D-WA): no clear position found</title><circle class="g" cx="192.6" cy="140.1" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-lisa-blunt-rochester-d-de" target="_top"><title>Sen. Lisa Blunt Rochester (D-DE): no clear position found</title><circle class="g" cx="178.2" cy="174.4" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-jacky-rosen-d-nv" target="_top"><title>Sen. Jacky Rosen (D-NV): no clear position found</title><circle class="g" cx="209.9" cy="128.7" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-rick-scott-r-fl" target="_top"><title>Sen. Rick Scott (R-FL): no clear position found</title><circle class="g" cx="191.5" cy="160.8" r="5.6"/></a>
+<circle class="g" cx="204.7" cy="147.4" r="5.6"/>
+<circle class="g" cx="173.2" cy="193.2" r="5.6"/>
+<circle class="g" cx="221.1" cy="136.6" r="5.6"/>
+<circle class="g" cx="189.5" cy="182.6" r="5.6"/>
+<circle class="g" cx="202.6" cy="169.5" r="5.6"/>
+<circle class="g" cx="215.6" cy="156.4" r="5.6"/>
+<circle class="g" cx="231.3" cy="145.7" r="5.6"/>
+<circle class="g" cx="225.3" cy="166.7" r="5.6"/>
+<circle class="g" cx="240.4" cy="155.9" r="5.6"/>
+<circle class="g" cx="212.1" cy="179.8" r="5.6"/>
+<circle class="g" cx="183.8" cy="203.8" r="5.6"/>
+<circle class="g" cx="198.8" cy="192.9" r="5.6"/>
+<circle class="g" cx="248.3" cy="167.1" r="5.6"/>
+<circle class="g" cx="233.4" cy="178.2" r="5.6"/>
+<circle class="g" cx="219.8" cy="191.5" r="5.6"/>
+<circle class="g" cx="254.9" cy="179.1" r="5.6"/>
+<circle class="g" cx="205.8" cy="205.0" r="5.6"/>
+<circle class="g" cx="239.9" cy="190.8" r="5.6"/>
+<circle class="g" cx="260.2" cy="191.7" r="5.6"/>
+<circle class="g" cx="225.4" cy="204.4" r="5.6"/>
+<circle class="g" cx="190.7" cy="217.2" r="5.6"/>
+<circle class="g" cx="244.7" cy="204.1" r="5.6"/>
+<circle class="g" cx="263.9" cy="204.9" r="5.6"/>
+<circle class="g" cx="210.0" cy="218.2" r="5.6"/>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-tim-sheehy-r-mt" target="_top"><title>Sen. Tim Sheehy (R-MT): against a pause or binding rules</title><circle class="c" cx="228.8" cy="218.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-mike-rounds-r-sd" target="_top"><title>Sen. Mike Rounds (R-SD): against a pause or binding rules</title><circle class="c" cx="247.5" cy="217.9" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-bernie-moreno-r-oh" target="_top"><title>Sen. Bernie Moreno (R-OH): against a pause or binding rules</title><circle class="c" cx="266.2" cy="218.3" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-ron-johnson-r-wi" target="_top"><title>Sen. Ron Johnson (R-WI): against a pause or binding rules</title><circle class="c" cx="193.0" cy="232.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-bill-hagerty-r-tn" target="_top"><title>Sen. Bill Hagerty (R-TN): against a pause or binding rules</title><circle class="c" cx="211.5" cy="232.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-ted-budd-r-nc" target="_top"><title>Sen. Ted Budd (R-NC): against a pause or binding rules</title><circle class="c" cx="230.0" cy="232.0" r="5.6"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-rand-paul-r-ky" target="_top"><title>Sen. Rand Paul (R-KY): against a pause or binding rules. Expected top Republican on the HELP Committee</title><circle class="c" cx="248.5" cy="232.0" r="5.6"/><circle class="k" cx="248.5" cy="232.0" r="6.199999999999999"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#sen-ted-cruz-r-tx" target="_top"><title>Sen. Ted Cruz (R-TX): against a pause or binding rules. Expected top Republican on the Commerce Committee</title><circle class="c" cx="267.0" cy="232.0" r="5.6"/><circle class="k" cx="267.0" cy="232.0" r="6.199999999999999"/></a>
+<text class="t f s" x="145.0" y="262.0" text-anchor="middle">Senate</text>
+<text class="t f" x="145.0" y="281.0" text-anchor="middle">27 for limits</text>
+<text class="t f" x="145.0" y="298.0" text-anchor="middle">8 against</text>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-yassamin-ansari-d-az" target="_top"><title>Rep. Yassamin Ansari (D-AZ): backs a pause or ban</title><circle class="a" cx="286.0" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-greg-casar-d-tx" target="_top"><title>Rep. Greg Casar (D-TX): backs a pause or ban</title><circle class="a" cx="300.2" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-chris-deluzio-d-pa" target="_top"><title>Rep. Chris Deluzio (D-PA): backs a pause or ban</title><circle class="a" cx="314.4" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-adelita-grijalva-d-az" target="_top"><title>Rep. Adelita Grijalva (D-AZ): backs a pause or ban</title><circle class="a" cx="328.7" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-val-hoyle-d-or" target="_top"><title>Rep. Val Hoyle (D-OR): backs a pause or ban</title><circle class="a" cx="342.9" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-ro-khanna-d-ca" target="_top"><title>Rep. Ro Khanna (D-CA): backs a pause or ban</title><circle class="a" cx="357.1" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#representative-elect-william-lawrence-d-mi" target="_top"><title>Representative-elect William Lawrence (D-MI): backs a pause or ban</title><circle class="a" cx="371.3" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-stephen-lynch-d-ma" target="_top"><title>Rep. Stephen Lynch (D-MA): backs a pause or ban</title><circle class="a" cx="385.6" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-analilia-mejia-d-nj" target="_top"><title>Rep. Analilia Mejia (D-NJ): backs a pause or ban</title><circle class="a" cx="399.8" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-alexandria-ocasio-cortez-d-ny" target="_top"><title>Rep. Alexandria Ocasio-Cortez (D-NY): backs a pause or ban</title><circle class="a" cx="414.0" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-emily-randall-d-wa" target="_top"><title>Rep. Emily Randall (D-WA): backs a pause or ban</title><circle class="a" cx="286.3" cy="221.6" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-pat-ryan-d-ny" target="_top"><title>Rep. Pat Ryan (D-NY): backs a pause or ban</title><circle class="a" cx="300.5" cy="221.6" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-paul-tonko-d-ny" target="_top"><title>Rep. Paul Tonko (D-NY): backs a pause or ban</title><circle class="a" cx="314.8" cy="221.5" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-george-whitesides-d-ca" target="_top"><title>Rep. George Whitesides (D-CA): backs a pause or ban</title><circle class="a" cx="329.0" cy="221.5" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-hakeem-jeffries-d-ny" target="_top"><title>Rep. Hakeem Jeffries (D-NY): backs another limit. Next speaker</title><circle class="l" cx="343.3" cy="221.6" r="4.9"/><circle class="k" cx="343.3" cy="221.6" r="5.5"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-ted-lieu-d-ca" target="_top"><title>Rep. Ted Lieu (D-CA): backs another limit. Next Democratic caucus chair</title><circle class="l" cx="357.5" cy="221.4" r="4.9"/><circle class="k" cx="357.5" cy="221.4" r="5.5"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-zoe-lofgren-d-ca" target="_top"><title>Rep. Zoe Lofgren (D-CA): backs another limit. Next chair of the Science, Space and Technology Committee</title><circle class="l" cx="371.8" cy="221.5" r="4.9"/><circle class="k" cx="371.8" cy="221.5" r="5.5"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-frank-pallone-d-nj" target="_top"><title>Rep. Frank Pallone (D-NJ): backs another limit. Next chair of the Energy and Commerce Committee</title><circle class="l" cx="386.1" cy="221.6" r="4.9"/><circle class="k" cx="386.1" cy="221.6" r="5.5"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-maxine-waters-d-ca" target="_top"><title>Rep. Maxine Waters (D-CA): backs another limit. Next chair of the Financial Services Committee</title><circle class="l" cx="287.1" cy="211.2" r="4.9"/><circle class="k" cx="287.1" cy="211.2" r="5.5"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-becca-balint-d-vt" target="_top"><title>Rep. Becca Balint (D-VT): backs another limit</title><circle class="l" cx="301.3" cy="211.3" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-ami-bera-d-ca" target="_top"><title>Rep. Ami Bera (D-CA): backs another limit</title><circle class="l" cx="400.4" cy="221.3" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-don-beyer-d-va" target="_top"><title>Rep. Don Beyer (D-VA): backs another limit</title><circle class="l" cx="315.7" cy="211.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-andré-carson-d-in" target="_top"><title>Rep. André Carson (D-IN): backs another limit</title><circle class="l" cx="330.0" cy="211.1" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-gil-cisneros-d-ca" target="_top"><title>Rep. Gil Cisneros (D-CA): backs another limit</title><circle class="l" cx="414.7" cy="221.4" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-lou-correa-d-ca" target="_top"><title>Rep. Lou Correa (D-CA): backs another limit</title><circle class="l" cx="344.3" cy="211.2" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-joe-courtney-d-ct" target="_top"><title>Rep. Joe Courtney (D-CT): backs another limit</title><circle class="l" cx="288.4" cy="200.8" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-mark-desaulnier-d-ca" target="_top"><title>Rep. Mark DeSaulnier (D-CA): backs another limit</title><circle class="l" cx="358.8" cy="210.9" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-veronica-escobar-d-tx" target="_top"><title>Rep. Veronica Escobar (D-TX): backs another limit</title><circle class="l" cx="302.7" cy="201.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-shomari-figures-d-al" target="_top"><title>Rep. Shomari Figures (D-AL): backs another limit</title><circle class="l" cx="373.2" cy="211.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-bill-foster-d-il" target="_top"><title>Rep. Bill Foster (D-IL): backs another limit</title><circle class="l" cx="317.2" cy="200.6" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-valerie-foushee-d-nc" target="_top"><title>Rep. Valerie Foushee (D-NC): backs another limit</title><circle class="l" cx="331.7" cy="200.8" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-scott-franklin-r-fl" target="_top"><title>Rep. Scott Franklin (R-FL): backs another limit</title><circle class="l" cx="387.6" cy="211.2" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-maxwell-frost-d-fl" target="_top"><title>Rep. Maxwell Frost (D-FL): backs another limit</title><circle class="l" cx="290.2" cy="190.5" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-josh-gottheimer-d-nj" target="_top"><title>Rep. Josh Gottheimer (D-NJ): backs another limit</title><circle class="l" cx="346.1" cy="201.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-erin-houchin-r-in" target="_top"><title>Rep. Erin Houchin (R-IN): backs another limit</title><circle class="l" cx="304.7" cy="190.8" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-jared-huffman-d-ca" target="_top"><title>Rep. Jared Huffman (D-CA): backs another limit</title><circle class="l" cx="402.3" cy="210.7" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-sara-jacobs-d-ca" target="_top"><title>Rep. Sara Jacobs (D-CA): backs another limit</title><circle class="l" cx="360.8" cy="200.5" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-pramila-jayapal-d-wa" target="_top"><title>Rep. Pramila Jayapal (D-WA): backs another limit</title><circle class="l" cx="319.4" cy="190.3" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-tim-kennedy-d-ny" target="_top"><title>Rep. Tim Kennedy (D-NY): backs another limit</title><circle class="l" cx="292.6" cy="180.4" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-greg-landsman-d-oh" target="_top"><title>Rep. Greg Landsman (D-OH): backs another limit</title><circle class="l" cx="334.0" cy="190.6" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-summer-lee-d-pa" target="_top"><title>Rep. Summer Lee (D-PA): backs another limit</title><circle class="l" cx="375.4" cy="200.8" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-sam-liccardo-d-ca" target="_top"><title>Rep. Sam Liccardo (D-CA): backs another limit</title><circle class="l" cx="307.2" cy="180.7" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-anna-paulina-luna-r-fl" target="_top"><title>Rep. Anna Paulina Luna (R-FL): backs another limit</title><circle class="l" cx="416.9" cy="211.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-nicole-malliotakis-r-ny" target="_top"><title>Rep. Nicole Malliotakis (R-NY): backs another limit</title><circle class="l" cx="348.7" cy="190.9" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-celeste-maloy-r-ut" target="_top"><title>Rep. Celeste Maloy (R-UT): backs another limit</title><circle class="l" cx="390.1" cy="201.1" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-jim-mcgovern-d-ma" target="_top"><title>Rep. Jim McGovern (D-MA): backs another limit</title><circle class="l" cx="322.2" cy="180.1" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-lamonica-mciver-d-nj" target="_top"><title>Rep. LaMonica McIver (D-NJ): backs another limit</title><circle class="l" cx="295.4" cy="170.3" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-rob-menendez-d-nj" target="_top"><title>Rep. Rob Menendez (D-NJ): backs another limit</title><circle class="l" cx="363.7" cy="190.3" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-dan-meuser-r-pa" target="_top"><title>Rep. Dan Meuser (R-PA): backs another limit</title><circle class="l" cx="337.0" cy="180.5" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-kweisi-mfume-d-md" target="_top"><title>Rep. Kweisi Mfume (D-MD): backs another limit</title><circle class="l" cx="310.3" cy="170.8" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-nathaniel-moran-r-tx" target="_top"><title>Rep. Nathaniel Moran (R-TX): backs another limit</title><circle class="l" cx="351.9" cy="181.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-jay-obernolte-r-ca" target="_top"><title>Rep. Jay Obernolte (R-CA): backs another limit</title><circle class="l" cx="378.6" cy="190.7" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-scott-peters-d-ca" target="_top"><title>Rep. Scott Peters (D-CA): backs another limit</title><circle class="l" cx="405.3" cy="200.5" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-chellie-pingree-d-me" target="_top"><title>Rep. Chellie Pingree (D-ME): backs another limit</title><circle class="l" cx="298.8" cy="160.5" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-mike-quigley-d-il" target="_top"><title>Rep. Mike Quigley (D-IL): backs another limit</title><circle class="l" cx="325.6" cy="170.2" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#representative-elect-manny-rutinel-d-co" target="_top"><title>Representative-elect Manny Rutinel (D-CO): backs another limit</title><circle class="l" cx="313.8" cy="161.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-terri-sewell-d-al" target="_top"><title>Rep. Terri Sewell (D-AL): backs another limit</title><circle class="l" cx="340.6" cy="170.7" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-brad-sherman-d-ca" target="_top"><title>Rep. Brad Sherman (D-CA): backs another limit</title><circle class="l" cx="367.4" cy="180.4" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-suhas-subramanyam-d-va" target="_top"><title>Rep. Suhas Subramanyam (D-VA): backs another limit</title><circle class="l" cx="393.7" cy="191.3" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-rashida-tlaib-d-mi" target="_top"><title>Rep. Rashida Tlaib (D-MI): backs another limit</title><circle class="l" cx="302.7" cy="150.8" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-lori-trahan-d-ma" target="_top"><title>Rep. Lori Trahan (D-MA): backs another limit</title><circle class="l" cx="420.5" cy="200.9" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-gabe-vasquez-d-nm" target="_top"><title>Rep. Gabe Vasquez (D-NM): backs another limit</title><circle class="l" cx="329.5" cy="160.4" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#representative-elect-scott-wiener-d-ca" target="_top"><title>Representative-elect Scott Wiener (D-CA): backs another limit</title><circle class="l" cx="355.8" cy="171.4" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-joe-wilson-r-sc" target="_top"><title>Rep. Joe Wilson (R-SC): backs another limit</title><circle class="l" cx="317.9" cy="151.5" r="4.9"/></a>
+<circle class="g" cx="382.6" cy="181.0" r="4.9"/>
+<circle class="g" cx="344.8" cy="161.1" r="4.9"/>
+<circle class="g" cx="307.1" cy="141.3" r="4.9"/>
+<circle class="g" cx="409.6" cy="190.6" r="4.9"/>
+<circle class="g" cx="371.8" cy="170.8" r="4.9"/>
+<circle class="g" cx="334.0" cy="150.9" r="4.9"/>
+<circle class="g" cx="322.6" cy="142.2" r="4.9"/>
+<circle class="g" cx="360.3" cy="162.0" r="4.9"/>
+<circle class="g" cx="398.1" cy="181.8" r="4.9"/>
+<circle class="g" cx="311.9" cy="132.0" r="4.9"/>
+<circle class="g" cx="349.7" cy="151.8" r="4.9"/>
+<circle class="g" cx="387.5" cy="171.7" r="4.9"/>
+<circle class="g" cx="339.1" cy="141.7" r="4.9"/>
+<circle class="g" cx="327.7" cy="133.1" r="4.9"/>
+<circle class="g" cx="425.4" cy="191.5" r="4.9"/>
+<circle class="g" cx="377.0" cy="161.5" r="4.9"/>
+<circle class="g" cx="317.2" cy="123.0" r="4.9"/>
+<circle class="g" cx="365.5" cy="153.0" r="4.9"/>
+<circle class="g" cx="355.1" cy="142.9" r="4.9"/>
+<circle class="g" cx="414.9" cy="181.3" r="4.9"/>
+<circle class="g" cx="403.5" cy="172.9" r="4.9"/>
+<circle class="g" cx="344.7" cy="132.8" r="4.9"/>
+<circle class="g" cx="333.3" cy="124.4" r="4.9"/>
+<circle class="g" cx="322.9" cy="114.3" r="4.9"/>
+<circle class="g" cx="393.2" cy="162.8" r="4.9"/>
+<circle class="g" cx="371.4" cy="144.4" r="4.9"/>
+<circle class="g" cx="382.9" cy="152.7" r="4.9"/>
+<circle class="g" cx="361.1" cy="134.3" r="4.9"/>
+<circle class="g" cx="339.3" cy="115.9" r="4.9"/>
+<circle class="g" cx="350.9" cy="124.3" r="4.9"/>
+<circle class="g" cx="329.1" cy="105.9" r="4.9"/>
+<circle class="g" cx="431.5" cy="182.8" r="4.9"/>
+<circle class="g" cx="409.7" cy="164.5" r="4.9"/>
+<circle class="g" cx="377.8" cy="136.2" r="4.9"/>
+<circle class="g" cx="399.6" cy="154.4" r="4.9"/>
+<circle class="g" cx="421.4" cy="172.7" r="4.9"/>
+<circle class="g" cx="345.8" cy="107.8" r="4.9"/>
+<circle class="g" cx="367.6" cy="126.1" r="4.9"/>
+<circle class="g" cx="389.4" cy="144.4" r="4.9"/>
+<circle class="g" cx="335.7" cy="97.8" r="4.9"/>
+<circle class="g" cx="357.5" cy="116.1" r="4.9"/>
+<circle class="g" cx="352.8" cy="100.1" r="4.9"/>
+<circle class="g" cx="342.7" cy="90.1" r="4.9"/>
+<circle class="g" cx="384.7" cy="128.4" r="4.9"/>
+<circle class="g" cx="374.7" cy="118.4" r="4.9"/>
+<circle class="g" cx="364.6" cy="108.3" r="4.9"/>
+<circle class="g" cx="396.6" cy="136.6" r="4.9"/>
+<circle class="g" cx="406.7" cy="146.7" r="4.9"/>
+<circle class="g" cx="416.7" cy="156.7" r="4.9"/>
+<circle class="g" cx="350.1" cy="82.7" r="4.9"/>
+<circle class="g" cx="360.1" cy="92.8" r="4.9"/>
+<circle class="g" cx="428.7" cy="164.9" r="4.9"/>
+<circle class="g" cx="438.8" cy="175.0" r="4.9"/>
+<circle class="g" cx="372.2" cy="101.0" r="4.9"/>
+<circle class="g" cx="382.2" cy="111.1" r="4.9"/>
+<circle class="g" cx="392.2" cy="121.2" r="4.9"/>
+<circle class="g" cx="357.8" cy="75.7" r="4.9"/>
+<circle class="g" cx="404.4" cy="129.4" r="4.9"/>
+<circle class="g" cx="367.8" cy="85.8" r="4.9"/>
+<circle class="g" cx="414.4" cy="139.6" r="4.9"/>
+<circle class="g" cx="424.5" cy="149.7" r="4.9"/>
+<circle class="g" cx="380.1" cy="94.1" r="4.9"/>
+<circle class="g" cx="390.2" cy="104.3" r="4.9"/>
+<circle class="g" cx="400.2" cy="114.5" r="4.9"/>
+<circle class="g" cx="365.9" cy="69.1" r="4.9"/>
+<circle class="g" cx="375.9" cy="79.3" r="4.9"/>
+<circle class="g" cx="436.9" cy="158.0" r="4.9"/>
+<circle class="g" cx="412.7" cy="122.9" r="4.9"/>
+<circle class="g" cx="388.5" cy="87.7" r="4.9"/>
+<circle class="g" cx="447.0" cy="168.3" r="4.9"/>
+<circle class="g" cx="422.8" cy="133.2" r="4.9"/>
+<circle class="g" cx="398.6" cy="98.0" r="4.9"/>
+<circle class="g" cx="374.3" cy="62.9" r="4.9"/>
+<circle class="g" cx="384.4" cy="73.3" r="4.9"/>
+<circle class="g" cx="408.6" cy="108.4" r="4.9"/>
+<circle class="g" cx="432.9" cy="143.5" r="4.9"/>
+<circle class="g" cx="397.2" cy="81.9" r="4.9"/>
+<circle class="g" cx="383.0" cy="57.2" r="4.9"/>
+<circle class="g" cx="421.5" cy="117.0" r="4.9"/>
+<circle class="g" cx="407.3" cy="92.3" r="4.9"/>
+<circle class="g" cx="393.1" cy="67.7" r="4.9"/>
+<circle class="g" cx="417.4" cy="102.9" r="4.9"/>
+<circle class="g" cx="431.7" cy="127.5" r="4.9"/>
+<circle class="g" cx="445.9" cy="152.1" r="4.9"/>
+<circle class="g" cx="392.0" cy="51.9" r="4.9"/>
+<circle class="g" cx="406.3" cy="76.5" r="4.9"/>
+<circle class="g" cx="441.8" cy="138.1" r="4.9"/>
+<circle class="g" cx="402.2" cy="62.6" r="4.9"/>
+<circle class="g" cx="416.5" cy="87.2" r="4.9"/>
+<circle class="g" cx="456.1" cy="162.7" r="4.9"/>
+<circle class="g" cx="430.8" cy="111.8" r="4.9"/>
+<circle class="g" cx="401.3" cy="47.1" r="4.9"/>
+<circle class="g" cx="426.6" cy="98.0" r="4.9"/>
+<circle class="g" cx="415.6" cy="71.7" r="4.9"/>
+<circle class="g" cx="441.0" cy="122.6" r="4.9"/>
+<circle class="g" cx="411.5" cy="57.9" r="4.9"/>
+<circle class="g" cx="425.9" cy="82.6" r="4.9"/>
+<circle class="g" cx="455.5" cy="147.3" r="4.9"/>
+<circle class="g" cx="410.8" cy="42.7" r="4.9"/>
+<circle class="g" cx="440.4" cy="107.4" r="4.9"/>
+<circle class="g" cx="451.3" cy="133.7" r="4.9"/>
+<circle class="g" cx="425.3" cy="67.5" r="4.9"/>
+<circle class="g" cx="436.1" cy="93.7" r="4.9"/>
+<circle class="g" cx="421.0" cy="53.8" r="4.9"/>
+<circle class="g" cx="420.5" cy="38.8" r="4.9"/>
+<circle class="g" cx="435.6" cy="78.7" r="4.9"/>
+<circle class="g" cx="450.7" cy="118.6" r="4.9"/>
+<circle class="g" cx="465.9" cy="158.5" r="4.9"/>
+<circle class="g" cx="435.1" cy="63.8" r="4.9"/>
+<circle class="g" cx="430.8" cy="50.3" r="4.9"/>
+<circle class="g" cx="445.9" cy="90.2" r="4.9"/>
+<circle class="g" cx="450.3" cy="103.7" r="4.9"/>
+<circle class="g" cx="430.3" cy="35.4" r="4.9"/>
+<circle class="g" cx="461.1" cy="130.1" r="4.9"/>
+<circle class="g" cx="465.6" cy="143.7" r="4.9"/>
+<circle class="g" cx="445.5" cy="75.4" r="4.9"/>
+<circle class="g" cx="440.7" cy="47.2" r="4.9"/>
+<circle class="g" cx="445.2" cy="60.7" r="4.9"/>
+<circle class="g" cx="460.8" cy="115.4" r="4.9"/>
+<circle class="g" cx="440.4" cy="32.6" r="4.9"/>
+<circle class="g" cx="455.9" cy="87.3" r="4.9"/>
+<circle class="g" cx="460.5" cy="100.8" r="4.9"/>
+<circle class="g" cx="455.7" cy="72.8" r="4.9"/>
+<circle class="g" cx="450.8" cy="44.7" r="4.9"/>
+<circle class="g" cx="455.4" cy="58.3" r="4.9"/>
+<circle class="g" cx="476.1" cy="155.6" r="4.9"/>
+<circle class="g" cx="450.5" cy="30.2" r="4.9"/>
+<circle class="g" cx="471.2" cy="127.6" r="4.9"/>
+<circle class="g" cx="466.1" cy="85.2" r="4.9"/>
+<circle class="g" cx="471.0" cy="113.2" r="4.9"/>
+<circle class="g" cx="476.0" cy="141.2" r="4.9"/>
+<circle class="g" cx="461.0" cy="42.7" r="4.9"/>
+<circle class="g" cx="465.9" cy="70.8" r="4.9"/>
+<circle class="g" cx="470.9" cy="98.8" r="4.9"/>
+<circle class="g" cx="460.8" cy="28.4" r="4.9"/>
+<circle class="g" cx="465.8" cy="56.4" r="4.9"/>
+<circle class="g" cx="471.3" cy="41.3" r="4.9"/>
+<circle class="g" cx="476.4" cy="83.7" r="4.9"/>
+<circle class="g" cx="471.2" cy="27.1" r="4.9"/>
+<circle class="g" cx="481.6" cy="126.1" r="4.9"/>
+<circle class="g" cx="476.3" cy="69.4" r="4.9"/>
+<circle class="g" cx="476.2" cy="55.1" r="4.9"/>
+<circle class="g" cx="481.5" cy="111.8" r="4.9"/>
+<circle class="g" cx="481.4" cy="97.5" r="4.9"/>
+<circle class="g" cx="486.7" cy="154.2" r="4.9"/>
+<circle class="g" cx="486.6" cy="139.9" r="4.9"/>
+<circle class="g" cx="481.6" cy="40.5" r="4.9"/>
+<circle class="g" cx="481.6" cy="26.3" r="4.9"/>
+<circle class="g" cx="486.8" cy="83.0" r="4.9"/>
+<circle class="g" cx="486.8" cy="68.8" r="4.9"/>
+<circle class="g" cx="486.7" cy="54.5" r="4.9"/>
+<circle class="g" cx="492.0" cy="125.6" r="4.9"/>
+<circle class="g" cx="492.0" cy="111.3" r="4.9"/>
+<circle class="g" cx="492.0" cy="97.1" r="4.9"/>
+<circle class="g" cx="492.0" cy="40.2" r="4.9"/>
+<circle class="g" cx="492.0" cy="26.0" r="4.9"/>
+<circle class="g" cx="497.3" cy="54.5" r="4.9"/>
+<circle class="g" cx="497.2" cy="68.8" r="4.9"/>
+<circle class="g" cx="497.2" cy="83.0" r="4.9"/>
+<circle class="g" cx="502.4" cy="26.3" r="4.9"/>
+<circle class="g" cx="502.4" cy="40.5" r="4.9"/>
+<circle class="g" cx="497.4" cy="139.9" r="4.9"/>
+<circle class="g" cx="497.3" cy="154.2" r="4.9"/>
+<circle class="g" cx="502.6" cy="97.5" r="4.9"/>
+<circle class="g" cx="502.5" cy="111.8" r="4.9"/>
+<circle class="g" cx="507.8" cy="55.1" r="4.9"/>
+<circle class="g" cx="507.7" cy="69.4" r="4.9"/>
+<circle class="g" cx="502.4" cy="126.1" r="4.9"/>
+<circle class="g" cx="512.8" cy="27.1" r="4.9"/>
+<circle class="g" cx="507.6" cy="83.7" r="4.9"/>
+<circle class="g" cx="512.7" cy="41.3" r="4.9"/>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Pete Aguilar (D-CA): no clear position found. Next majority whip</title><circle class="g" cx="518.2" cy="56.4" r="4.9"/><circle class="k" cx="518.2" cy="56.4" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Katherine Clark (D-MA): no clear position found. Next majority leader</title><circle class="g" cx="523.2" cy="28.4" r="4.9"/><circle class="k" cx="523.2" cy="28.4" r="5.5"/></a>
+<a href="https://www.rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts" target="_top"><title>Rep. Rick Crawford (R-AR): no clear position found. Next top Republican on the Intelligence Committee</title><circle class="g" cx="513.1" cy="98.8" r="4.9"/><circle class="k" cx="513.1" cy="98.8" r="5.5"/></a>
+<a href="https://rollcall.com/2026/11/10/new-minority-leader-for-house-gop-120th/" target="_top"><title>Rep. Tom Emmer (R-MN): no clear position found. Next minority whip</title><circle class="g" cx="518.1" cy="70.8" r="4.9"/><circle class="k" cx="518.1" cy="70.8" r="5.5"/></a>
+<a href="https://www.rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts" target="_top"><title>Rep. Andrew Garbarino (R-NY): no clear position found. Next top Republican on the Homeland Security Committee</title><circle class="g" cx="523.0" cy="42.7" r="4.9"/><circle class="k" cx="523.0" cy="42.7" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Robert Garcia (D-CA): no clear position found. Next chair of the Oversight Committee</title><circle class="g" cx="508.0" cy="141.2" r="4.9"/><circle class="k" cx="508.0" cy="141.2" r="5.5"/></a>
+<a href="https://www.rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts" target="_top"><title>Rep. Brandon Gill (R-TX): no clear position found. Next top Republican on the Oversight Committee</title><circle class="g" cx="513.0" cy="113.2" r="4.9"/><circle class="k" cx="513.0" cy="113.2" r="5.5"/></a>
+<a href="https://www.rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts" target="_top"><title>Rep. French Hill (R-AR): no clear position found. Next top Republican on the Financial Services Committee</title><circle class="g" cx="517.9" cy="85.2" r="4.9"/><circle class="k" cx="517.9" cy="85.2" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Jim Himes (D-CT): no clear position found. Likely next chair of the Intelligence Committee</title><circle class="g" cx="512.8" cy="127.6" r="4.9"/><circle class="k" cx="512.8" cy="127.6" r="5.5"/></a>
+<a href="https://rollcall.com/2026/11/10/new-minority-leader-for-house-gop-120th/" target="_top"><title>Rep. Jim Jordan (R-OH): no clear position found. Next minority leader</title><circle class="g" cx="533.5" cy="30.2" r="4.9"/><circle class="k" cx="533.5" cy="30.2" r="5.5"/></a>
+<a href="https://www.rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts" target="_top"><title>Rep. Trent Kelly (R-MS): no clear position found. Next top Republican on the Armed Services Committee</title><circle class="g" cx="507.9" cy="155.6" r="4.9"/><circle class="k" cx="507.9" cy="155.6" r="5.5"/></a>
+<a href="https://www.rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts" target="_top"><title>Rep. Laurel Lee (R-FL): no clear position found. Next top Republican on the Judiciary Committee</title><circle class="g" cx="528.6" cy="58.3" r="4.9"/><circle class="k" cx="528.6" cy="58.3" r="5.5"/></a>
+<a href="https://www.rollcall.com/2026/12/16/jim-jordan-rounds-out-top-gop-committee-posts" target="_top"><title>Rep. Brian Mast (R-FL): no clear position found. Next top Republican on the Foreign Affairs Committee</title><circle class="g" cx="533.2" cy="44.7" r="4.9"/><circle class="k" cx="533.2" cy="44.7" r="5.5"/></a>
+<a href="https://rollcall.com/2026/11/10/new-minority-leader-for-house-gop-120th/" target="_top"><title>Rep. Lisa McClain (R-MI): no clear position found. Next Republican conference chair</title><circle class="g" cx="528.3" cy="72.8" r="4.9"/><circle class="k" cx="528.3" cy="72.8" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Gregory Meeks (D-NY): no clear position found. Next chair of the Foreign Affairs Committee</title><circle class="g" cx="523.5" cy="100.8" r="4.9"/><circle class="k" cx="523.5" cy="100.8" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Joe Neguse (D-CO): no clear position found. Next assistant speaker</title><circle class="g" cx="528.1" cy="87.3" r="4.9"/><circle class="k" cx="528.1" cy="87.3" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Jamie Raskin (D-MD): no clear position found. Next chair of the Judiciary Committee</title><circle class="g" cx="543.6" cy="32.6" r="4.9"/><circle class="k" cx="543.6" cy="32.6" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Adam Smith (D-WA): no clear position found. Next chair of the Armed Services Committee</title><circle class="g" cx="523.2" cy="115.4" r="4.9"/><circle class="k" cx="523.2" cy="115.4" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Bennie Thompson (D-MS): no clear position found. Next chair of the Homeland Security Committee</title><circle class="g" cx="538.8" cy="60.7" r="4.9"/><circle class="k" cx="538.8" cy="60.7" r="5.5"/></a>
+<a href="https://www.demlist.com/demdaily-the-peoples-house-leaders-of-the-120th-congress/" target="_top"><title>Rep. Lauren Underwood (D-IL): no clear position found. Next Democratic caucus vice chair</title><circle class="g" cx="543.3" cy="47.2" r="4.9"/><circle class="k" cx="543.3" cy="47.2" r="5.5"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-kelly-morrison-d-mn" target="_top"><title>Rep. Kelly Morrison (D-MN): no clear position found</title><circle class="g" cx="538.5" cy="75.4" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-jill-tokuda-d-hi" target="_top"><title>Rep. Jill Tokuda (D-HI): no clear position found</title><circle class="g" cx="518.4" cy="143.7" r="4.9"/></a>
+<circle class="g" cx="522.9" cy="130.1" r="4.9"/>
+<circle class="g" cx="553.7" cy="35.4" r="4.9"/>
+<circle class="g" cx="533.7" cy="103.7" r="4.9"/>
+<circle class="g" cx="538.1" cy="90.2" r="4.9"/>
+<circle class="g" cx="553.2" cy="50.3" r="4.9"/>
+<circle class="g" cx="548.9" cy="63.8" r="4.9"/>
+<circle class="g" cx="518.1" cy="158.5" r="4.9"/>
+<circle class="g" cx="533.3" cy="118.6" r="4.9"/>
+<circle class="g" cx="548.4" cy="78.7" r="4.9"/>
+<circle class="g" cx="563.5" cy="38.8" r="4.9"/>
+<circle class="g" cx="563.0" cy="53.8" r="4.9"/>
+<circle class="g" cx="547.9" cy="93.7" r="4.9"/>
+<circle class="g" cx="558.7" cy="67.5" r="4.9"/>
+<circle class="g" cx="532.7" cy="133.7" r="4.9"/>
+<circle class="g" cx="543.6" cy="107.4" r="4.9"/>
+<circle class="g" cx="573.2" cy="42.7" r="4.9"/>
+<circle class="g" cx="528.5" cy="147.3" r="4.9"/>
+<circle class="g" cx="558.1" cy="82.6" r="4.9"/>
+<circle class="g" cx="572.5" cy="57.9" r="4.9"/>
+<circle class="g" cx="543.0" cy="122.6" r="4.9"/>
+<circle class="g" cx="568.4" cy="71.7" r="4.9"/>
+<circle class="g" cx="557.4" cy="98.0" r="4.9"/>
+<circle class="g" cx="582.7" cy="47.1" r="4.9"/>
+<circle class="g" cx="553.2" cy="111.8" r="4.9"/>
+<circle class="g" cx="527.9" cy="162.7" r="4.9"/>
+<circle class="g" cx="567.5" cy="87.2" r="4.9"/>
+<circle class="g" cx="581.8" cy="62.6" r="4.9"/>
+<circle class="g" cx="542.2" cy="138.1" r="4.9"/>
+<circle class="g" cx="577.7" cy="76.5" r="4.9"/>
+<circle class="g" cx="592.0" cy="51.9" r="4.9"/>
+<circle class="g" cx="538.1" cy="152.1" r="4.9"/>
+<circle class="g" cx="552.3" cy="127.5" r="4.9"/>
+<circle class="g" cx="566.6" cy="102.9" r="4.9"/>
+<circle class="g" cx="590.9" cy="67.7" r="4.9"/>
+<circle class="g" cx="576.7" cy="92.3" r="4.9"/>
+<circle class="g" cx="562.5" cy="117.0" r="4.9"/>
+<circle class="g" cx="601.0" cy="57.2" r="4.9"/>
+<circle class="g" cx="586.8" cy="81.9" r="4.9"/>
+<circle class="g" cx="551.1" cy="143.5" r="4.9"/>
+<circle class="g" cx="575.4" cy="108.4" r="4.9"/>
+<circle class="g" cx="599.6" cy="73.3" r="4.9"/>
+<circle class="g" cx="609.7" cy="62.9" r="4.9"/>
+<circle class="g" cx="585.4" cy="98.0" r="4.9"/>
+<circle class="g" cx="561.2" cy="133.2" r="4.9"/>
+<circle class="g" cx="537.0" cy="168.3" r="4.9"/>
+<circle class="g" cx="595.5" cy="87.7" r="4.9"/>
+<circle class="g" cx="571.3" cy="122.9" r="4.9"/>
+<circle class="g" cx="547.1" cy="158.0" r="4.9"/>
+<circle class="g" cx="608.1" cy="79.3" r="4.9"/>
+<circle class="g" cx="618.1" cy="69.1" r="4.9"/>
+<circle class="g" cx="583.8" cy="114.5" r="4.9"/>
+<circle class="g" cx="593.8" cy="104.3" r="4.9"/>
+<circle class="g" cx="603.9" cy="94.1" r="4.9"/>
+<circle class="g" cx="559.5" cy="149.7" r="4.9"/>
+<circle class="g" cx="569.6" cy="139.6" r="4.9"/>
+<circle class="g" cx="616.2" cy="85.8" r="4.9"/>
+<circle class="g" cx="579.6" cy="129.4" r="4.9"/>
+<circle class="g" cx="626.2" cy="75.7" r="4.9"/>
+<circle class="g" cx="591.8" cy="121.2" r="4.9"/>
+<circle class="g" cx="601.8" cy="111.1" r="4.9"/>
+<circle class="g" cx="611.8" cy="101.0" r="4.9"/>
+<circle class="g" cx="545.2" cy="175.0" r="4.9"/>
+<circle class="g" cx="555.3" cy="164.9" r="4.9"/>
+<circle class="g" cx="623.9" cy="92.8" r="4.9"/>
+<circle class="g" cx="633.9" cy="82.7" r="4.9"/>
+<circle class="g" cx="567.3" cy="156.7" r="4.9"/>
+<circle class="g" cx="577.3" cy="146.7" r="4.9"/>
+<circle class="g" cx="587.4" cy="136.6" r="4.9"/>
+<circle class="g" cx="619.4" cy="108.3" r="4.9"/>
+<circle class="g" cx="609.3" cy="118.4" r="4.9"/>
+<circle class="g" cx="599.3" cy="128.4" r="4.9"/>
+<circle class="g" cx="641.3" cy="90.1" r="4.9"/>
+<circle class="g" cx="631.2" cy="100.1" r="4.9"/>
+<circle class="g" cx="626.5" cy="116.1" r="4.9"/>
+<circle class="g" cx="648.3" cy="97.8" r="4.9"/>
+<circle class="g" cx="594.6" cy="144.4" r="4.9"/>
+<circle class="g" cx="616.4" cy="126.1" r="4.9"/>
+<circle class="g" cx="638.2" cy="107.8" r="4.9"/>
+<circle class="g" cx="562.6" cy="172.7" r="4.9"/>
+<circle class="g" cx="584.4" cy="154.4" r="4.9"/>
+<circle class="g" cx="606.2" cy="136.2" r="4.9"/>
+<circle class="g" cx="574.3" cy="164.5" r="4.9"/>
+<circle class="g" cx="552.5" cy="182.8" r="4.9"/>
+<circle class="g" cx="654.9" cy="105.9" r="4.9"/>
+<circle class="g" cx="633.1" cy="124.3" r="4.9"/>
+<circle class="g" cx="644.7" cy="115.9" r="4.9"/>
+<circle class="g" cx="622.9" cy="134.3" r="4.9"/>
+<circle class="g" cx="601.1" cy="152.7" r="4.9"/>
+<circle class="g" cx="612.6" cy="144.4" r="4.9"/>
+<circle class="g" cx="590.8" cy="162.8" r="4.9"/>
+<circle class="g" cx="661.1" cy="114.3" r="4.9"/>
+<circle class="g" cx="650.7" cy="124.4" r="4.9"/>
+<circle class="g" cx="639.3" cy="132.8" r="4.9"/>
+<circle class="g" cx="580.5" cy="172.9" r="4.9"/>
+<circle class="g" cx="569.1" cy="181.3" r="4.9"/>
+<circle class="g" cx="628.9" cy="142.9" r="4.9"/>
+<circle class="g" cx="618.5" cy="153.0" r="4.9"/>
+<circle class="g" cx="666.8" cy="123.0" r="4.9"/>
+<circle class="g" cx="607.0" cy="161.5" r="4.9"/>
+<circle class="g" cx="558.6" cy="191.5" r="4.9"/>
+<circle class="g" cx="656.3" cy="133.1" r="4.9"/>
+<circle class="g" cx="644.9" cy="141.7" r="4.9"/>
+<circle class="g" cx="596.5" cy="171.7" r="4.9"/>
+<circle class="g" cx="634.3" cy="151.8" r="4.9"/>
+<circle class="g" cx="672.1" cy="132.0" r="4.9"/>
+<circle class="g" cx="585.9" cy="181.8" r="4.9"/>
+<circle class="g" cx="623.7" cy="162.0" r="4.9"/>
+<circle class="g" cx="661.4" cy="142.2" r="4.9"/>
+<circle class="g" cx="650.0" cy="150.9" r="4.9"/>
+<circle class="g" cx="612.2" cy="170.8" r="4.9"/>
+<circle class="g" cx="574.4" cy="190.6" r="4.9"/>
+<circle class="g" cx="676.9" cy="141.3" r="4.9"/>
+<circle class="g" cx="639.2" cy="161.1" r="4.9"/>
+<circle class="g" cx="601.4" cy="181.0" r="4.9"/>
+<circle class="g" cx="666.1" cy="151.5" r="4.9"/>
+<circle class="g" cx="628.2" cy="171.4" r="4.9"/>
+<circle class="g" cx="654.5" cy="160.4" r="4.9"/>
+<circle class="g" cx="563.5" cy="200.9" r="4.9"/>
+<circle class="g" cx="681.3" cy="150.8" r="4.9"/>
+<circle class="g" cx="590.3" cy="191.3" r="4.9"/>
+<circle class="g" cx="616.6" cy="180.4" r="4.9"/>
+<circle class="g" cx="643.4" cy="170.7" r="4.9"/>
+<circle class="g" cx="670.2" cy="161.0" r="4.9"/>
+<circle class="g" cx="658.4" cy="170.2" r="4.9"/>
+<circle class="g" cx="685.2" cy="160.5" r="4.9"/>
+<circle class="g" cx="578.7" cy="200.5" r="4.9"/>
+<circle class="g" cx="605.4" cy="190.7" r="4.9"/>
+<circle class="g" cx="632.1" cy="181.0" r="4.9"/>
+<circle class="g" cx="673.7" cy="170.8" r="4.9"/>
+<circle class="g" cx="647.0" cy="180.5" r="4.9"/>
+<circle class="g" cx="620.3" cy="190.3" r="4.9"/>
+<circle class="g" cx="688.6" cy="170.3" r="4.9"/>
+<circle class="g" cx="661.8" cy="180.1" r="4.9"/>
+<circle class="g" cx="593.9" cy="201.1" r="4.9"/>
+<circle class="g" cx="635.3" cy="190.9" r="4.9"/>
+<circle class="g" cx="567.1" cy="211.0" r="4.9"/>
+<circle class="g" cx="676.8" cy="180.7" r="4.9"/>
+<circle class="g" cx="608.6" cy="200.8" r="4.9"/>
+<circle class="g" cx="650.0" cy="190.6" r="4.9"/>
+<circle class="g" cx="691.4" cy="180.4" r="4.9"/>
+<circle class="g" cx="664.6" cy="190.3" r="4.9"/>
+<circle class="g" cx="623.2" cy="200.5" r="4.9"/>
+<circle class="g" cx="581.7" cy="210.7" r="4.9"/>
+<circle class="g" cx="679.3" cy="190.8" r="4.9"/>
+<circle class="g" cx="637.9" cy="201.0" r="4.9"/>
+<circle class="g" cx="693.8" cy="190.5" r="4.9"/>
+<circle class="g" cx="596.4" cy="211.2" r="4.9"/>
+<circle class="g" cx="652.3" cy="200.8" r="4.9"/>
+<circle class="g" cx="666.8" cy="200.6" r="4.9"/>
+<circle class="g" cx="610.8" cy="211.0" r="4.9"/>
+<circle class="g" cx="681.3" cy="201.0" r="4.9"/>
+<circle class="g" cx="625.2" cy="210.9" r="4.9"/>
+<circle class="g" cx="695.6" cy="200.8" r="4.9"/>
+<circle class="g" cx="639.7" cy="211.2" r="4.9"/>
+<circle class="g" cx="569.3" cy="221.4" r="4.9"/>
+<circle class="g" cx="654.0" cy="211.1" r="4.9"/>
+<circle class="g" cx="668.3" cy="211.0" r="4.9"/>
+<circle class="g" cx="583.6" cy="221.3" r="4.9"/>
+<circle class="g" cx="682.7" cy="211.3" r="4.9"/>
+<circle class="g" cx="696.9" cy="211.2" r="4.9"/>
+<circle class="g" cx="597.9" cy="221.6" r="4.9"/>
+<circle class="g" cx="612.2" cy="221.5" r="4.9"/>
+<circle class="g" cx="626.5" cy="221.4" r="4.9"/>
+<circle class="g" cx="640.7" cy="221.6" r="4.9"/>
+<circle class="g" cx="655.0" cy="221.5" r="4.9"/>
+<circle class="g" cx="669.2" cy="221.5" r="4.9"/>
+<circle class="g" cx="683.5" cy="221.6" r="4.9"/>
+<circle class="g" cx="697.7" cy="221.6" r="4.9"/>
+<circle class="g" cx="570.0" cy="232.0" r="4.9"/>
+<circle class="g" cx="584.2" cy="232.0" r="4.9"/>
+<circle class="g" cx="598.4" cy="232.0" r="4.9"/>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-steve-scalise-r-la" target="_top"><title>Rep. Steve Scalise (R-LA): against a pause or binding rules</title><circle class="c" cx="612.7" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-rich-mccormick-r-ga" target="_top"><title>Rep. Rich McCormick (R-GA): against a pause or binding rules</title><circle class="c" cx="626.9" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-mike-johnson-r-la" target="_top"><title>Rep. Mike Johnson (R-LA): against a pause or binding rules</title><circle class="c" cx="641.1" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-scott-fitzgerald-r-wi" target="_top"><title>Rep. Scott Fitzgerald (R-WI): against a pause or binding rules</title><circle class="c" cx="655.3" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-michael-baumgartner-r-wa" target="_top"><title>Rep. Michael Baumgartner (R-WA): against a pause or binding rules</title><circle class="c" cx="669.6" cy="232.0" r="4.9"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-brett-guthrie-r-ky" target="_top"><title>Rep. Brett Guthrie (R-KY): against a pause or binding rules. Next top Republican on the Energy and Commerce Committee</title><circle class="c" cx="683.8" cy="232.0" r="4.9"/><circle class="k" cx="683.8" cy="232.0" r="5.5"/></a>
+<a href="https://wayintoai.com/ref/politicians-ai-us-evidence#rep-brian-babin-r-tx" target="_top"><title>Rep. Brian Babin (R-TX): against a pause or binding rules. Next top Republican on the Science, Space and Technology Committee</title><circle class="c" cx="698.0" cy="232.0" r="4.9"/><circle class="k" cx="698.0" cy="232.0" r="5.5"/></a>
+<text class="t f s" x="492.0" y="262.0" text-anchor="middle">House</text>
+<text class="t f" x="492.0" y="281.0" text-anchor="middle">64 for limits</text>
+<text class="t f" x="492.0" y="298.0" text-anchor="middle">7 against</text>
+<circle class="a" cx="26" cy="325" r="6"/>
+<text class="t f" x="40.0" y="330.0" text-anchor="start">Backs a pause or ban</text>
+<circle class="l" cx="256" cy="325" r="6"/>
+<text class="t f" x="270.0" y="330.0" text-anchor="start">Backs another limit</text>
+<circle class="c" cx="26" cy="349" r="6"/>
+<text class="t f" x="40.0" y="354.0" text-anchor="start">Against a pause or rules</text>
+<circle class="g" cx="256" cy="349" r="6"/>
+<text class="t f" x="270.0" y="354.0" text-anchor="start">No clear position found</text>
+<circle class="g" cx="496" cy="325" r="5"/><circle class="k" cx="496" cy="325" r="6"/>
+<text class="t f" x="510.0" y="330.0" text-anchor="start">Party or committee leader</text>
+<g id="wayintoai" transform="translate(20 372)"><svg width="18" height="18" viewBox="0 0 512 512"><rect width="512" height="512" fill="#2140c4"/><path fill="#fbfbf9" fill-rule="evenodd" d="M125,183H167L210,339H178L168,300H122L112,339H81Z M145,212L163,275H128Z M204,265H292L278,251L292,238L324,270V286L292,318L278,304L292,290H204Z M335,169H405V370H335V349H381V190H335Z"/></svg><path class="tm" d="M25.34 6.97H26.16L26.84 12.1H26.94L27.96 6.97H28.97L29.98 12.1H30.08L30.76 6.97H31.55L30.65 12.9H29.45L28.51 7.93H28.42L27.45 12.9H26.25ZM37.59 12.9Q37.05 12.9 36.82 12.62Q36.59 12.35 36.53 11.93H36.48Q36.28 12.45 35.85 12.74Q35.42 13.04 34.69 13.04Q33.76 13.04 33.21 12.55Q32.66 12.07 32.66 11.23Q32.66 10.4 33.26 9.96Q33.87 9.51 35.21 9.51H36.48V8.92Q36.48 8.27 36.11 7.94Q35.74 7.61 35.06 7.61Q34.46 7.61 34.09 7.85Q33.71 8.08 33.48 8.48L32.85 8.02Q32.97 7.79 33.16 7.58Q33.36 7.36 33.65 7.19Q33.94 7.02 34.3 6.93Q34.67 6.83 35.12 6.83Q36.17 6.83 36.78 7.36Q37.4 7.89 37.4 8.83V12.1H38.23V12.9ZM34.86 12.27Q35.21 12.27 35.51 12.18Q35.8 12.1 36.02 11.95Q36.24 11.81 36.36 11.61Q36.48 11.41 36.48 11.18V10.2H35.21Q34.38 10.2 34 10.43Q33.62 10.66 33.62 11.09V11.34Q33.62 11.8 33.95 12.03Q34.28 12.27 34.86 12.27ZM44.17 6.97H45.09L42.15 14.2Q42.04 14.45 41.92 14.64Q41.79 14.83 41.62 14.95Q41.45 15.07 41.2 15.14Q40.96 15.2 40.63 15.2H39.75V14.42H41.13L41.8 12.79L39.41 6.97H40.35L41.35 9.45L42.24 11.7H42.28L43.17 9.45ZM49.52 5.66Q49.12 5.66 48.95 5.49Q48.79 5.32 48.79 5.07V4.88Q48.79 4.63 48.95 4.46Q49.12 4.3 49.52 4.3Q49.92 4.3 50.08 4.46Q50.24 4.63 50.24 4.88V5.07Q50.24 5.32 50.08 5.49Q49.92 5.66 49.52 5.66ZM46.92 12.12H49.06V7.75H46.92V6.97H49.98V12.12H51.98V12.9H46.92ZM53.73 12.9V6.97H54.65V7.93H54.69Q54.78 7.71 54.92 7.51Q55.06 7.31 55.26 7.16Q55.46 7.01 55.74 6.92Q56.02 6.83 56.38 6.83Q57.31 6.83 57.88 7.42Q58.44 8.01 58.44 9.09V12.9H57.52V9.25Q57.52 8.44 57.17 8.04Q56.81 7.64 56.12 7.64Q55.84 7.64 55.58 7.71Q55.31 7.78 55.11 7.92Q54.9 8.06 54.77 8.28Q54.65 8.5 54.65 8.78V12.9ZM63.24 12.9Q62.56 12.9 62.24 12.52Q61.93 12.14 61.93 11.54V7.75H59.95V6.97H61.42Q61.72 6.97 61.84 6.85Q61.96 6.72 61.96 6.43V4.87H62.85V6.97H65.55V7.75H62.85V12.12H65.55V12.9ZM69.85 13.04Q69.23 13.04 68.73 12.82Q68.23 12.6 67.88 12.19Q67.53 11.78 67.34 11.22Q67.16 10.65 67.16 9.93Q67.16 9.23 67.34 8.66Q67.53 8.08 67.88 7.67Q68.23 7.27 68.73 7.05Q69.23 6.83 69.85 6.83Q70.47 6.83 70.97 7.05Q71.47 7.27 71.82 7.67Q72.17 8.08 72.36 8.66Q72.54 9.23 72.54 9.93Q72.54 10.65 72.36 11.22Q72.17 11.78 71.82 12.19Q71.47 12.6 70.97 12.82Q70.47 13.04 69.85 13.04ZM69.85 12.24Q70.62 12.24 71.09 11.78Q71.56 11.32 71.56 10.36V9.51Q71.56 8.54 71.09 8.08Q70.62 7.62 69.85 7.62Q69.08 7.62 68.61 8.08Q68.14 8.54 68.14 9.51V10.36Q68.14 11.32 68.61 11.78Q69.08 12.24 69.85 12.24ZM78.99 12.9Q78.45 12.9 78.22 12.62Q77.99 12.35 77.93 11.93H77.88Q77.68 12.45 77.25 12.74Q76.82 13.04 76.09 13.04Q75.16 13.04 74.61 12.55Q74.06 12.07 74.06 11.23Q74.06 10.4 74.66 9.96Q75.27 9.51 76.61 9.51H77.88V8.92Q77.88 8.27 77.51 7.94Q77.14 7.61 76.46 7.61Q75.86 7.61 75.48 7.85Q75.11 8.08 74.88 8.48L74.25 8.02Q74.37 7.79 74.56 7.58Q74.76 7.36 75.05 7.19Q75.34 7.02 75.7 6.93Q76.07 6.83 76.52 6.83Q77.57 6.83 78.18 7.36Q78.8 7.89 78.8 8.83V12.1H79.62V12.9ZM76.26 12.27Q76.61 12.27 76.91 12.18Q77.2 12.1 77.42 11.95Q77.64 11.81 77.76 11.61Q77.88 11.41 77.88 11.18V10.2H76.61Q75.78 10.2 75.4 10.43Q75.02 10.66 75.02 11.09V11.34Q75.02 11.8 75.35 12.03Q75.68 12.27 76.26 12.27ZM84.02 5.66Q83.62 5.66 83.45 5.49Q83.29 5.32 83.29 5.07V4.88Q83.29 4.63 83.45 4.46Q83.62 4.3 84.02 4.3Q84.42 4.3 84.58 4.46Q84.74 4.63 84.74 4.88V5.07Q84.74 5.32 84.58 5.49Q84.42 5.66 84.02 5.66ZM81.42 12.12H83.56V7.75H81.42V6.97H84.48V12.12H86.48V12.9H81.42ZM90.55 13Q90.08 13 89.89 12.81Q89.7 12.61 89.7 12.31V12.11Q89.7 11.81 89.89 11.61Q90.08 11.42 90.55 11.42Q91.02 11.42 91.21 11.61Q91.4 11.81 91.4 12.11V12.31Q91.4 12.61 91.21 12.81Q91.02 13 90.55 13ZM97.66 13.04Q97.01 13.04 96.51 12.81Q96.01 12.59 95.67 12.19Q95.32 11.78 95.14 11.21Q94.97 10.63 94.97 9.93Q94.97 9.23 95.15 8.66Q95.33 8.08 95.68 7.67Q96.02 7.27 96.52 7.05Q97.01 6.83 97.65 6.83Q98.51 6.83 99.05 7.21Q99.59 7.59 99.84 8.2L99.11 8.59Q98.95 8.13 98.57 7.87Q98.2 7.62 97.65 7.62Q97.24 7.62 96.93 7.75Q96.61 7.89 96.39 8.13Q96.17 8.37 96.06 8.7Q95.96 9.04 95.96 9.43V10.44Q95.96 10.83 96.06 11.16Q96.17 11.5 96.39 11.74Q96.61 11.98 96.93 12.11Q97.25 12.24 97.67 12.24Q98.27 12.24 98.66 11.97Q99.05 11.69 99.28 11.21L99.93 11.66Q99.67 12.26 99.11 12.65Q98.55 13.04 97.66 13.04ZM104.35 13.04Q103.73 13.04 103.23 12.82Q102.73 12.6 102.38 12.19Q102.03 11.78 101.84 11.22Q101.66 10.65 101.66 9.93Q101.66 9.23 101.84 8.66Q102.03 8.08 102.38 7.67Q102.73 7.27 103.23 7.05Q103.73 6.83 104.35 6.83Q104.97 6.83 105.47 7.05Q105.97 7.27 106.32 7.67Q106.67 8.08 106.86 8.66Q107.04 9.23 107.04 9.93Q107.04 10.65 106.86 11.22Q106.67 11.78 106.32 12.19Q105.97 12.6 105.47 12.82Q104.97 13.04 104.35 13.04ZM104.35 12.24Q105.12 12.24 105.59 11.78Q106.06 11.32 106.06 10.36V9.51Q106.06 8.54 105.59 8.08Q105.12 7.62 104.35 7.62Q103.58 7.62 103.11 8.08Q102.64 8.54 102.64 9.51V10.36Q102.64 11.32 103.11 11.78Q103.58 12.24 104.35 12.24ZM108.42 12.9V6.97H109.27V7.66H109.32Q109.46 7.31 109.71 7.07Q109.96 6.83 110.46 6.83Q110.97 6.83 111.23 7.09Q111.48 7.35 111.54 7.76H111.57Q111.73 7.36 112.03 7.09Q112.33 6.83 112.86 6.83Q113.58 6.83 113.83 7.33Q114.08 7.84 114.08 8.78V12.9H113.23V8.93Q113.23 8.17 113.07 7.88Q112.92 7.59 112.5 7.59Q112.14 7.59 111.91 7.82Q111.68 8.06 111.68 8.54V12.9H110.82V8.93Q110.82 8.17 110.67 7.88Q110.51 7.59 110.11 7.59Q109.74 7.59 109.51 7.82Q109.27 8.06 109.27 8.54V12.9Z"/></g>
+</svg>

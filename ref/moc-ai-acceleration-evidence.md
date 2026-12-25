@@ -109,5 +109,6 @@ Weak as proof, but the quickest way to feel it.
 ## Related
 
 - [[recursive-self-improvement]]: AI building better AI, in full
+- [[moc-metr]]: everything METR, the main outside tester, published in 2026
 - [[stanford-ai-index-2026]]: the yearly statistical overview
 - [[ai-graduates-employment]]: effects on jobs, which this page leaves out

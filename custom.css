@@ -235,3 +235,8 @@ body:has(#subscribe) #footer-subscribe { display: none; }
 .kw-logo { display: block; height: 2.25rem; margin-bottom: 0.9rem; width: 2.25rem; }
 .rendered-mdx .kw-choice .kw-name { font-family: var(--wai-serif); font-size: 1.4rem; line-height: 1.2; margin: 0 !important; }
 .kw-choice p { font-size: 0.95rem; margin: 0.4rem 0 !important; }
+
+/* Interactive chart of Congress, embedded in ref/politicians-ai-us. Heights fit
+   the chart at each width, so the frame never scrolls. */
+iframe[src*="politicians-ai-congress"] { border: 1px solid var(--site-rule); display: block; height: 575px; width: 100%; }
+@media (max-width: 800px) { iframe[src*="politicians-ai-congress"] { height: 960px; } }

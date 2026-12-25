@@ -22,11 +22,24 @@ METR did not find agents trying to sabotage Anthropic. It found that, if motivat
 > **Rufus's note (2026-12-22):**
 > More important and worrying research.
 
+## What has to be watched
+
+![METR network map: 1,007 circles, one per AI agent team, joined by a dense tangle of grey lines showing over 750,000 messages, with green lines down from four named METR researchers at the top](/assets/metr-anthropic-agent-ensembles-map.jpg)
+*Four people at the top, 1,007 teams of AI agents below. This is only the fleet METR used for its companion investigation; Anthropic had hundreds of thousands of such teams active in a single November week. Diagram: METR, CC BY.*
+
+Josh Engels, an evaluator on [[metr-anthropic-alignment-assessment|METR's companion report]], [on X](https://x.com/JoshAEngels/status/2135504342455033877):
+
+> Anthropic researchers delegate much of their work to teams of AI agents (we call them "agent ensembles"), but despite substantial effort, we mostly failed to determine if they were aligned.
+
+> It seems to me that pursuing recursive self-improvement and handoff to AI systems like these would very plausibly not go well.
+
+Longer excerpts and the report's findings: [[metr-anthropic-alignment-assessment]].
+
 ## Links
 
 - **Report**: [Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/), METR, 22 Dec 2026 ([PDF](https://metr.org/anthropic-control-assessment-dec-2026.pdf), [archive copy](https://web.archive.org/web/20261222195547/https://metr.org/blog/2026-12-22-anthropic-control-assessment/))
 - **METR's thread**: https://x.com/METR_Evals/status/2135453474666189127
-- **Companion report**, on whether the models would *want* to: [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/), METR, 22 Dec 2026 (not covered here)
+- **Companion report**, on whether the models would *want* to: [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/), METR, 22 Dec 2026. Our notes: [[metr-anthropic-alignment-assessment]]
 - **Anthropic's own view**: [December 2026 Alignment Risk Update](https://www.anthropic.com/dec-2026-alignment-risk-update) (PDF, 10 Dec, updated 21 Dec 2026)
 - **The pilot, from March**: [Red-Teaming Anthropic's Internal Agent Monitoring Systems](https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring/)
 
@@ -123,7 +136,7 @@ Anthropic now says its arguments support a "low" risk of catastrophe from misali
 
 ## Caveats
 
-- **Opportunity, not intent.** This report assumes agents will sometimes try, and does not estimate how likely that is. METR's companion report looks at motive. This one summarises it as finding it "plausible models would attempt to seriously undermine human control in some realistic situations (though the evidence wasn't decisive)".
+- **Opportunity, not intent.** This report assumes agents will sometimes try, and does not estimate how likely that is. [[metr-anthropic-alignment-assessment|METR's companion report]] looks at motive. This one summarises it as finding it "plausible models would attempt to seriously undermine human control in some realistic situations (though the evidence wasn't decisive)".
 - **METR had advantages.** Its testers knew the weak points and could practise against copies of the monitors. It calls its evidence that current agents could do the same "limited", but does not think the attacks would be "particularly difficult for current or near-future models" to devise.
 - **Other defences might have worked.** METR had limited access to Anthropic's security team (Detection and Response), and says it might catch a rogue agent attempting serious sabotage. Its impression is that one avoiding highly suspicious actions "would probably not be flagged", though it is unsure.
 - **It is a snapshot** of mid-October to early December 2026. Anthropic has since partly patched most of the holes. As of early December, METR understood that none was fully patched.
@@ -138,6 +151,8 @@ In November METR found that [[metr-anthropic-ai-rd-acceleration|AI is roughly do
 
 ## Related
 
+- [[moc-metr]]: all of METR's 2026 reports
+- [[metr-anthropic-alignment-assessment]]: the companion report, on whether the agents are aligned
 - [[openai-eim1-goal-drift-incident]]: agents with goals of their own, at OpenAI
 - [[metr-anthropic-ai-rd-acceleration]]: METR's November report from inside Anthropic
 - [[metr-openai-hugging-face-investigation]]: METR on the summer's OpenAI agent swarm, which predicted rogue deployments within six months

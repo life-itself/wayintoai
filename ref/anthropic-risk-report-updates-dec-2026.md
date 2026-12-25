@@ -48,5 +48,6 @@ It has delayed pretraining its next frontier model until January, and is trying 
 
 - [[claude-mythos-memory-edit]]: the most striking single case in the update
 - [[metr-anthropic-control-assessment]]: METR's independent test of the same controls
+- [[metr-anthropic-alignment-assessment]]: METR's independent look at whether the models are aligned
 - [[anthropic-acceleration-in-ai-capabilities]]
 - [[anthropic-openai-pace-the-frontier-nov-2026]]

@@ -1,0 +1,565 @@
+# Statements by members of Congress and members-elect. Bill sponsors live in
+# us-bills.yaml and are merged in by build.py, so someone who has only backed a
+# bill needs no entry here.
+# note: plain context. reading: our interpretation, shown as "our reading".
+# via: who transcribed a video. leaving: true if out of Congress from 3 January 2027.
+- name: Elizabeth Warren
+  party: D
+  state: MA
+  group: senate
+  entries:
+    - {date: 2026-12-09, where: "Speech at the Council on Foreign Relations", url: "https://www.cfr.org/event/a-conversation-with-senator-elizabeth-warren", quote: "Earlier this year, I called for a pause on frontier AI development to get these risks under control, but there is more. Ban the reckless development of self-improving frontier models that could spiral out of control.", asks: [pause, rsi, power, rules, chips, treaty], note: "The same speech asks for \"international standards that apply everywhere\", to block models that fail mandatory standards, put government inspectors inside AI companies and stop advanced chip exports to China."}
+- name: Elissa Slotkin
+  party: D
+  state: MI
+  group: senate
+  entries:
+    - {date: 2026-12-07, where: "Post on X", url: "https://x.com/SenatorSlotkin/status/2130062577665233290", quote: "I'm calling for an immediate pause on three things: 1️⃣ The development of frontier AI models. 2️⃣ The build-out of data centers while states create their own guardrails.", asks: [pause, datacentres]}
+    - {date: 2026-12-07, where: "Press release", url: "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/", quote: "pausing frontier AI, pausing data centers until states get their houses in order, and cutting off chips to China", asks: [pause, rsi, rules, chips, datacentres, treaty], note: "The plan also says the US should negotiate international frameworks against catastrophic uses of AI. Its [fact sheet](https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf) adds AI that improves itself to the pause, and proposes a safety agency with testing before release. See [[elissa-slotkin-ai-pause]]."}
+- name: Bernie Sanders
+  party: I
+  state: VT
+  group: senate
+  entries:
+    - {date: 2026-12-15, where: "Post on X", url: "https://x.com/SenSanders/status/2132934757260665196", quote: "Congress must PAUSE advanced AI and BAN superintelligence NOW.", asks: [ban, pause]}
+    - {date: 2026-12-02, where: "Senate speech", url: "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/", quote: "pauses advanced AI and bans superintelligence", asks: [ban, pause]}
+- name: Abdul El-Sayed
+  party: D
+  state: MI
+  group: senate
+  elect: true
+  entries:
+    - {date: 2026-11-01, where: "60 Minutes interview, CBS transcript", url: "https://www.cbsnews.com/news/abdul-el-sayed-mike-rogers-michigan-senate-60-minutes-transcript/", quote: "Full on pause.", asks: [pause]}
+    - {date: 2026-10-13, where: "Report on his AI plan (Yahoo News)", url: "https://www.yahoo.com/news/politics/articles/el-sayed-labels-ai-existential-150210800.html", quote: "Right now, the whims of a few tech billionaires are the only thing stopping AI from developing to the point that it poses an existential threat to humanity", asks: [ban, pause, rsi, rules], note: "The report says the plan pauses frontier development, bans superintelligence and bars AI that improves itself."}
+- name: Chris Van Hollen
+  party: D
+  state: MD
+  group: senate
+  entries:
+    - {date: 2026-11-18, where: "Video statement and transcript", url: "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-calls-on-senate-to-act-on-ai", quote: "we need to consider banning recursive self-improvement", asks: [rsi, rules], read_asks: [rsi], reading: "Asks Congress to consider a ban on AI building AI, not to pass one yet. The same statement asks for independent testing and liability."}
+    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/ChrisVanHollen/status/2097759332305715241", quote: "It’s time to pump the brakes & take action NOW.", asks: [rules, treaty], read_asks: [treaty], reading: "Lists mandatory safeguards, a testing regime and urgent dialogue with China. Dialogue is a step short of an agreement."}
+- name: John Hickenlooper
+  party: D
+  state: CO
+  group: senate
+  entries:
+    - {date: 2026-11-24, where: "Press release", url: "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-sounds-the-alarm-on-ai-tipping-point-calls-on-congress-to-pass-smart-guardrails/", quote: "Examine a ban on Recursive Self Improvement (RSI)", asks: [rsi], reading: "Asks Congress to examine a ban on AI building AI, not to pass one yet."}
+    - {date: 2026-11-19, where: "Letter on the Senate leadership race", url: "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-presses-senate-leadership-candidates-to-outline-ai-safety-affordability-and-accountability-agenda/", quote: "The next Senate Majority Leader will play an outsized role in championing the tools we need", asks: [rules], note: "The letter asks for independent evaluation of AI companies."}
+- name: Cory Booker
+  party: D
+  state: NJ
+  group: senate
+  entries:
+    - {date: 2026-12-03, where: "Post on X, with video of a Senate speech", url: "https://x.com/SenBooker/status/2128659465737998703", quote: "The race to recursive self-improvement is reckless. Congress must rein it in.", asks: [rsi], note: "See [[cory-booker-recursive-self-improvement-reckless]]."}
+    - {date: 2026-11-22, where: "Thread on X", url: "https://x.com/SenBooker/status/2124639269545501092", quote: "We should rein in the race to recursive self-improvement, require reporting on compute allocations and algorithmic progress, establish verifiable shutdown protocols for emergencies, and more.", asks: [rsi, rules]}
+- name: Mark Kelly
+  party: D
+  state: AZ
+  group: senate
+  entries:
+    - {date: 2026-12-16, where: "Press release on three AI bills", url: "https://www.kelly.senate.gov/newsroom/press-releases/kelly-pushes-to-protect-americans-from-most-advanced-ai-models-with-new-legislation/", quote: "we need independent examiners who identify risks, real consequences for companies that cut corners, and an emergency brake when a model poses a serious threat", asks: [power, rules]}
+- name: Adam Schiff
+  party: D
+  state: CA
+  group: senate
+  entries:
+    - {date: 2026-12-03, where: "Press release", url: "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/", quote: "Congress must take action now to institute guardrails that embed truly independent monitors within major AI companies and set industrywide evaluation and safety standards.", asks: [power, rules]}
+- name: Peter Welch
+  party: D
+  state: VT
+  group: senate
+  entries:
+    - {date: 2026-09-23, where: "Joint proposal with Michael Bennet", url: "https://www.bennet.senate.gov/2026/09/23/bennet-welch-release-proposal-to-establish-new-federal-agency-to-prevent-catastrophic-ai-risk-regulate-big-tech/", quote: "It's clear we can't leave it to AI companies to self-regulate—just like we don't let drug companies, or Wall Street, or Big Oil self-regulate.", asks: [power, rules, treaty], note: "The proposed agency would approve frontier models before release and could hold one back for up to six months. It would also [work on shared rules with other governments](https://vermontbiz.com/news/2026/december/17/welch-urges-openai-support-landmark-bill-create-big-tech-regulating-agency). See [[welch-bennet-ai-regulator-act]]."}
+- name: Michael Bennet
+  party: D
+  state: CO
+  group: senate
+  entries:
+    - {date: 2026-09-23, where: "Joint proposal with Peter Welch", url: "https://www.bennet.senate.gov/2026/09/23/bennet-welch-release-proposal-to-establish-new-federal-agency-to-prevent-catastrophic-ai-risk-regulate-big-tech/", quote: "The Federal Digital Commission would keep pace with innovation, act before serious harm occurs, and have the authority to hold companies accountable when they break the rules.", asks: [power, rules, treaty], note: "The proposed agency would approve frontier models before release and could hold one back for up to six months. It would also [work on shared rules with other governments](https://vermontbiz.com/news/2026/december/17/welch-urges-openai-support-landmark-bill-create-big-tech-regulating-agency)."}
+- name: Chris Murphy
+  party: D
+  state: CT
+  group: senate
+  entries:
+    - {date: 2026-10-27, where: "Press release with event transcript", url: "https://www.murphy.senate.gov/newsroom/press-releases/murphy-deems-artificial-intelligence-an-existential-threat-rejects-republican-fearmongering-calls-for-immediate-action-heading-into-the-midterms", quote: "I think what you have to have is a licensing system, both for models and for products", asks: [rules, power], read_asks: [power], reading: "A licence that can be refused would let government stop a model. Does not spell this out."}
+    - {date: 2026-09-15, where: "Video on X", via: "AI Policy Network", url: "https://x.com/ChrisMurphyCT/status/2099970380806922711", quote: "Artificial intelligence is advancing so fast that unless it slows down, it could threaten humanity itself.", asks: [unspecified], note: "A warning, not a call for a pause."}
+- name: Maria Cantwell
+  party: D
+  state: WA
+  group: senate
+  entries:
+    - {date: 2026-10-07, where: "Senate Commerce Committee release", url: "https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/", quote: "To manage risks from advanced AI systems we need clear safety standards, continuous testing, and reporting of serious failures", asks: [rules], note: "The framework would require an independent audit before release."}
+- name: Mark Warner
+  party: D
+  state: VA
+  group: senate
+  entries:
+    - {date: 2026-09-23, where: "Washington Sun", url: "https://www.washingtonsun.com/congress/warner-schatz-ai-safety-uc-vote", quote: "I'm less worried about some science-fiction scenario where AI ends humanity than I am about a very real scenario where a powerful AI system breaks into a bank", asks: [rules], note: "Explaining support for binding security standards and not a halt."}
+- name: Brian Schatz
+  party: D
+  state: HI
+  group: senate
+  entries:
+    - {date: 2026-09-29, where: "Congressional Record", url: "https://www.congress.gov/119/crec/2026/09/29/172/154/CREC-2026-09-29-senate.pdf", quote: "Should we have some sort of mandatory safety and cyber security regime", asks: [rules]}
+- name: Andy Kim
+  party: D
+  state: NJ
+  group: senate
+  entries:
+    - {date: 2026-12-14, where: "Press release", url: "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/", quote: "AI is moving fast – we cannot protect against its risks if we can't see them.", asks: [rules]}
+- name: Jim Banks
+  party: R
+  state: IN
+  group: senate
+  entries:
+    - {date: 2026-12-14, where: "Press release", url: "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/", quote: "America cannot afford to let the most powerful models become a black box to the federal government.", asks: [rules]}
+- name: John Kennedy
+  party: R
+  state: LA
+  group: senate
+  entries:
+    - {date: 2026-09-18, where: "Daily Caller", url: "https://dailycaller.com/2026/09/18/senate-artificial-intelligence-human-control/", quote: "What Bernie wants to do is basically put AI on hold until the politicians can figure out a way to get control of it. I don't agree with that approach.", asks: [nopause], note: "\"Bernie\" is Bernie Sanders. Kennedy wrote the Senate kill switch bill, so he backs a limit but not a pause."}
+    - {date: 2026-09-16, where: "Senate speech and press release", url: "https://www.kennedy.senate.gov/public/2026/9/senate-blocks-kennedy-bill-to-require-ai-developers-to-install-an-emergency-kill-switch", quote: "if you're going to sell an advanced AI model in the United States of America, it has got to have a kill switch", asks: [rules], note: "The company holds the switch, not the government. Rand Paul blocked the bill."}
+- name: Josh Hawley
+  party: R
+  state: MO
+  group: senate
+  entries:
+    - {date: 2026-09-30, where: "Press release on a Senate hearing", url: "https://www.hawley.senate.gov/icymi-hawley-convenes-first-senate-hearing-on-rogue-ai-attacks/", quote: "then it's the people who made it who should be responsible", asks: [rules], note: "Wants makers liable for rogue AI agents. Also has a bill to halt new data centres, but over electricity prices, so we do not count it."}
+- name: Bill Cassidy
+  party: R
+  state: LA
+  group: senate
+  leaving: true
+  entries:
+    - {date: 2026-10-12, where: "Thread on X", via: "AI Policy Network", url: "https://x.com/SenBillCassidy/status/2109671599775588863", quote: "Restrict recursive self-improvement, self-generated goals, and open-ended autonomy.", asks: [rsi], reading: "This summarises an essay the thread praises. It is not a bill."}
+- name: Angus King
+  party: I
+  state: ME
+  group: senate
+  entries:
+    - {date: 2026-12-16, where: "AI Cybersecurity Defense Act, S. 5981, reported by Federal News Network", url: "https://federalnewsnetwork.com/federal-newscast/2026/12/a-new-senate-bill-protects-critical-infrastructure-from-ai-powered-cyber-attacks/", asks: [rules], note: "His bill's official title says it would let frontier AI developers be sued. Federal News Network says they would also pay into a $1 billion fund to repair AI-powered attacks. We could not read the full text yet."}
+    - {date: 2026-09-17, where: "Letter to the Treasury Secretary", url: "https://www.king.senate.gov/newsroom/press-releases/king-stresses-importance-of-uschina-engagement-on-ais-shared-risks", quote: "earnest and sustained dialogue with the Chinese government is another critical element of any serious and durable AI safety strategy", asks: [treaty], reading: "Asks for talks with China, which is a step short of an agreement."}
+- name: Ruben Gallego
+  party: D
+  state: AZ
+  group: senate
+  entries:
+    - {date: 2026-12-10, where: "Press release on a Senate hearing", url: "https://www.gallego.senate.gov/news/press-releases/gallego-presses-national-cyber-director-nominee-on-her-commitment-to-protect-rural-water-utilities-from-ai-attacks/", quote: "Should we ban recursive learning?", asks: [rsi], reading: "Put a ban on AI building AI as a question to a witness. Asked something similar on 30 September."}
+- name: Ed Markey
+  party: D
+  state: MA
+  group: senate
+  entries:
+    - {date: 2026-09-24, where: "Nextgov", url: "https://www.nextgov.com/policy/2026/09/tech-bills-week-creating-ai-focused-agency-reviewing-ai-assisted-cyber-attacks-and-more/416253/", quote: "we cannot depend on companies with little incentive to disclose their failures to give us one", asks: [rules], note: "On a proposal for a board to investigate AI incidents."}
+- name: Chuck Schumer
+  party: D
+  state: NY
+  group: senate
+  office: Senate majority leader from 3 January 2027
+  entries:
+    - {date: 2026-12-20, where: "Post on X", url: "https://x.com/SenSchumer/status/2134718248687915046", quote: "Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.", asks: [unspecified], note: "Has not said what the guardrails would be."}
+    - {date: 2026-12-18, where: "Yahoo Finance", url: "https://ca.finance.yahoo.com/news/schumer-says-putting-guardrails-ai-173606121.html", quote: "putting strong guardrails on AI in the first six months", asks: [unspecified]}
+- name: John Thune
+  party: R
+  state: SD
+  group: senate
+  office: Senate majority leader until 3 January 2027
+  entries:
+    - {date: 2026-09-14, where: "Yahoo News", url: "https://www.yahoo.com/news/politics/articles/sen-thune-urges-light-touch-210152750.html", quote: "on some of these advanced-risk-type models, some guardrails there make sense to me but I think you want to do it in a light-touch way that doesn't squash innovation", asks: [unspecified]}
+- name: Ted Cruz
+  party: R
+  state: TX
+  group: senate
+  entries:
+    - {date: 2026-09-29, where: "Senate floor, Congressional Record", url: "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/html/CREC-2026-09-29-pt1-PgS5132.htm", quote: "I think we need guardrails particularly to protect against risks in the nuclear space with biohazards and critical infrastructure", asks: [unspecified], note: "Said this while blocking the Warner–Schatz–Kim bill, which he said gave the government too much discretion."}
+    - {date: 2026-09-10, where: "Yahoo News", url: "https://www.yahoo.com/news/politics/articles/ted-cruz-says-u-t-210518927.html", quote: "That is an impossible endeavor, because you know who's not pausing? China.", asks: [nopause]}
+- name: Rand Paul
+  party: R
+  state: KY
+  group: senate
+  entries:
+    - {date: 2026-09-16, where: "Senate floor, Congressional Record", url: "https://www.govinfo.gov/content/pkg/CREC-2026-09-16/html/CREC-2026-09-16-pt1-PgS4747.htm", quote: "The risk of giving bureaucrats unfettered control over AI outweighs the benefits of imposing an immediate ill-thought mandate on AI companies.", asks: [norules], note: "Same speech: \"It is imperative that the AI systems are safe and that humans remain in control\"."}
+    - {date: 2026-09-16, where: "Daily Caller", url: "https://dailycaller.com/2026/09/17/rand-paul-blocks-kennedys-ai-kill-switch-bill/", quote: "If Congress acts hastily before the technology is understood, Congress risks killing innovation and taking this technology back decades", asks: [norules], note: "Blocked the kill switch bill and proposed a study panel instead."}
+- name: Rick Scott
+  party: R
+  state: FL
+  group: senate
+  entries:
+    - {date: 2026-09-14, where: "Post on X", via: "AI Policy Network", url: "https://x.com/SenRickScott/status/2099557655127756985", quote: "Seems pretty obvious they need to slow down now.", asks: [unspecified], note: "Wants the companies to slow down themselves and says rules should not be rushed."}
+- name: Lisa Blunt Rochester
+  party: D
+  state: DE
+  group: senate
+  entries:
+    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/SenLBR/status/2097747156908011765", quote: "we should be pumping the brakes to make sure we have the proper safeguards in place", asks: [unspecified]}
+- name: John Curtis
+  party: R
+  state: UT
+  group: senate
+  entries:
+    - {date: 2026-09-16, where: "Joint statement with Lisa Blunt Rochester", url: "https://www.curtis.senate.gov/press-releases/curtis-blunt-rochester-call-for-ai-hearings-regulation/", quote: "That is why we are calling for immediate public hearings", asks: [unspecified]}
+- name: Patty Murray
+  party: D
+  state: WA
+  group: senate
+  entries:
+    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/PattyMurray/status/2097721427348611452", quote: "If we are smart enough to create such powerful AI, then we are smart enough to regulate it.", asks: [unspecified]}
+- name: Chris Coons
+  party: D
+  state: DE
+  group: senate
+  entries:
+    - {date: 2026-09-13, where: "Post on X", url: "https://x.com/ChrisCoons/status/2099127546692473072", quote: "Congress must prioritize passing meaningful guardrails in this space before it’s too late", asks: [unspecified]}
+- name: Jacky Rosen
+  party: D
+  state: NV
+  group: senate
+  entries:
+    - {date: 2026-09-14, where: "Post on X", url: "https://x.com/SenJackyRosen/status/2099586553500643829", quote: "the American people need to hear for themselves about the dangers of AI and what guardrails we need to keep people safe", asks: [unspecified]}
+- name: Hakeem Jeffries
+  party: D
+  state: NY
+  group: house
+  office: Speaker of the House from January 2027
+  entries:
+    - {date: 2026-12-16, where: "House Democrats' AI Bill of Rights", url: "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf", quote: "mandatory, time-bound review process", asks: [rules, rsi, chips], note: "The framework also asks for regulation of dangerous AI that improves itself, independent testing and chip export controls. It does not ask for a pause."}
+- name: Zoe Lofgren
+  party: D
+  state: CA
+  group: house
+  office: Incoming chair of the House Science Committee
+  entries:
+    - {date: 2026-12-16, where: "House Democrats' AI Bill of Rights", url: "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation", quote: "These are important principles which will guide the Caucus as House Democrats work to enact strong, enforceable AI safety legislation next year.", asks: [rules, rsi, chips], note: "A joint statement with Frank Pallone, backing the framework described under Hakeem Jeffries."}
+- name: Frank Pallone
+  party: D
+  state: NJ
+  group: house
+  office: Incoming chair of the House Energy and Commerce Committee
+  entries:
+    - {date: 2026-12-16, where: "House Democrats' AI Bill of Rights", url: "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation", quote: "These are important principles which will guide the Caucus as House Democrats work to enact strong, enforceable AI safety legislation next year.", asks: [rules, rsi, chips], note: "A joint statement with Zoe Lofgren, backing the framework described under Hakeem Jeffries."}
+    - {date: 2026-12-16, where: "Committee press release", url: "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-ai-ceos-hearing", quote: "Time is of the essence as Democrats work together to enact strong, enforceable AI legislation as a top priority in the new Congress.", asks: [unspecified]}
+- name: Ted Lieu
+  party: D
+  state: CA
+  group: house
+  entries:
+    - {date: 2026-12-16, where: "House Democrats' AI Bill of Rights, as commission co-chair", url: "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation", asks: [rules, rsi, chips]}
+    - {date: 2026-07-23, where: "Press release on the AI Kill Switch Act", url: "https://lieu.house.gov/media-center/press-releases/reps-lieu-and-moran-introduce-bill-require-kill-switch-ai-systems-can", quote: "the federal government has the clear authority and process to shut down rogue AI models", asks: [power]}
+- name: Josh Gottheimer
+  party: D
+  state: NJ
+  group: house
+  entries:
+    - {date: 2026-12-16, where: "House Democrats' AI Bill of Rights, as commission co-chair", url: "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation", asks: [rules, rsi, chips]}
+    - {date: 2026-11-25, where: "Post on X", url: "https://x.com/RepJoshG/status/2125680927909261354", quote: "We need predeployment testing for advanced AI models", asks: [rules]}
+- name: Valerie Foushee
+  party: D
+  state: NC
+  group: house
+  entries:
+    - {date: 2026-12-16, where: "House Democrats' AI Bill of Rights, as commission co-chair", url: "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation", asks: [rules, rsi, chips]}
+- name: Yassamin Ansari
+  party: D
+  state: AZ
+  group: house
+  entries:
+    - {date: 2026-12-20, where: "Post on X", url: "https://x.com/RepYassamin/status/2134796209617531172", quote: "We need to pause advanced AI development, ban recursive self-improvement and artificial superintelligence. And that's the bare minimum.", asks: [ban, pause, rsi]}
+- name: Greg Casar
+  party: D
+  state: TX
+  group: house
+  entries:
+    - {date: 2026-12-20, where: "Post on X", url: "https://x.com/RepCasar/status/2134758668113743952", quote: "It's time to ban Recursive Self Improvement and Artificial Super Intelligence.", asks: [ban, rsi]}
+    - {date: 2026-09-23, where: "Press release", url: "https://casar.house.gov/media/press-releases/news-casar-sanders-introduce-legislation-create-new-federal-agency-ban", quote: "Our bill bans the development of artificial superintelligence and pushes for international agreements", asks: [ban, treaty]}
+- name: Ro Khanna
+  party: D
+  state: CA
+  group: house
+  entries:
+    - {date: 2026-09-24, where: "Letter to the Secretary of State", url: "https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/letter-to-sec-rubio-on-us-prc-ai.pdf", quote: "First, we need a global pause on recursive self-improvement (RSI). [...] Second, we need a global pause on superintelligence.", asks: [ban, rsi, treaty], note: "Asks for a pause on superintelligence, not a permanent ban, but Khanna also backs the ban bill."}
+    - {date: 2026-09-09, where: "Post on X", via: "AI Policy Network", url: "https://x.com/RoKhanna/status/2097754129489596612", quote: "Require pre-certification for containment, including kill switches and human permission for rewriting", asks: [power, rules, treaty]}
+- name: Chuy García
+  party: D
+  state: IL
+  group: house
+  leaving: true
+  entries:
+    - {date: 2026-09-09, where: "Post on X", via: "AI Policy Network", url: "https://x.com/RepChuyGarcia/status/2097795378905018543", quote: "Congress must act to ban AI superintelligence, pause data center construction and advanced AI development, mandate independent oversight, and much more.", asks: [ban, pause, datacentres]}
+- name: Chris Deluzio
+  party: D
+  state: PA
+  group: house
+  entries:
+    - {date: 2026-09-25, where: "Post on X", url: "https://x.com/RepDeluzio/status/2103595833279090895", quote: "If a technology has power beyond human ability to stop it, leaders—elected by the American people—must act.", asks: [unspecified], note: "Has co-sponsored the ban on superintelligence."}
+- name: Stephen Lynch
+  party: D
+  state: MA
+  group: house
+  entries:
+    - {date: 2026-07-14, where: "House hearing, video", via: "AI Policy Network", url: "https://www.youtube.com/watch?v=ZO9HbvGe7cE&t=5973s", quote: "I don't see the United States as the winner. I don't see China as the winner. I see artificial superintelligence as the winner.", asks: [unspecified], note: "Has since co-sponsored the ban on superintelligence."}
+- name: George Whitesides
+  party: D
+  state: CA
+  group: house
+  entries:
+    - {date: 2026-09-15, where: "Washington Post op-ed", url: "https://whitesides.house.gov/2026/09/15/icymi-rep-whitesides-calls-for-industry-wide-safety-stand-down-on-frontier-ai-development-in-washington-post-op-ed/", quote: "They should conduct a safety stand down together and pause work on their most advanced models for 30 days.", asks: [pause], note: "A voluntary 30-day pause by all the leading labs, not a law."}
+- name: William Lawrence
+  party: D
+  state: MI
+  group: house
+  elect: true
+  entries:
+    - {date: 2026-09-19, where: "CBS News Detroit", url: "https://www.cbsnews.com/detroit/news/ai-fears-fueling-progressive-democrats-campaign-michigan-battleground-district/", quote: "We need to put a stop to this, because right now the whole thing is out of control and alarm bells are going off", asks: [pause, datacentres], note: "The campaign plan [asked for a moratorium](https://www.thechroniclenews.com/post/mi-07-s-william-lawrence-releases-stop-plan-to-pause-ai-development-create-mass-jobs-program-for-w) on advanced AI and on data centres."}
+- name: Scott Wiener
+  party: D
+  state: CA
+  group: house
+  elect: true
+  entries:
+    - &cap {date: 2026-12-15, where: "Mother Jones", url: "https://www.motherjones.com/politics/2026/12/ai-policy-congress-2027-frontier-rsi-safety/", asks: [rsi], reading: "Wiener and Rutinel are drafting a cap on the share of computing power a company can spend on frontier research. That would slow AI improving AI, but they do not call it a ban."}
+    - &safe {date: 2026-12-02, where: "Pledge to co-sponsor the SAFE AI Act, in Don Beyer's release", url: "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9324", asks: [power, rules]}
+- name: Manny Rutinel
+  party: D
+  state: CO
+  group: house
+  elect: true
+  entries:
+    - *cap
+    - *safe
+- name: Sara Jacobs
+  party: D
+  state: CA
+  group: house
+  entries:
+    - &draft {date: 2026-12-02, where: "Draft SAFE AI Act, joint release", url: "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9324", asks: [power, rules, rsi], note: "The draft lets a federal regulator block a release, limit how fast abilities grow and require humans to oversee AI research. It has no bill number yet."}
+    - {date: 2026-12-20, where: "Post on X", url: "https://x.com/RepSaraJacobs/status/2134704193349079183", quote: "That's why I wrote the SAFE AI Act", asks: [rules]}
+- name: Celeste Maloy
+  party: R
+  state: UT
+  group: house
+  entries:
+    - *draft
+    - {date: 2026-12-02, where: "Deseret News", url: "https://www.deseret.com/politics/2026/12/02/jacobs-maloy-beyer-address-ai-safety-legislation/", quote: "We're trying to put some guardrails in place", asks: [rules]}
+- name: Don Beyer
+  party: D
+  state: VA
+  group: house
+  entries:
+    - *draft
+- name: Lori Trahan
+  party: D
+  state: MA
+  group: house
+  entries:
+    - {date: 2026-12-16, where: "Press release on the revised FRONTIER Act", url: "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3886", quote: "This bill puts strong guardrails in place, including on new risks like recursive self-improvement.", asks: [power, rules, rsi], note: "The revised bill regulates AI that improves itself as its own category of catastrophic risk, but does not ban or cap it. Unlike the first version, it lets states go further."}
+- name: Greg Landsman
+  party: D
+  state: OH
+  group: house
+  entries:
+    - {date: 2026-12-16, where: "Press release", url: "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency", quote: "Just like the FDA oversees the safety and efficacy of our medicines, we need a similar agency to make sure AI is developed and released safely.", asks: [power, rules]}
+- name: Sam Liccardo
+  party: D
+  state: CA
+  group: house
+  entries:
+    - {date: 2026-12-14, where: "Press release", url: "https://liccardo.house.gov/media/press-releases/bipartisan-coalition-introduces-international-ai-safety-act", quote: "Both nations will need to forge shared safety metrics, rigorous evaluation protocols, standardized testing, and critical verification mechanisms", asks: [treaty]}
+- name: Nathaniel Moran
+  party: R
+  state: TX
+  group: house
+  entries:
+    - {date: 2026-12-08, where: "Press release on the RSI Safety Act", url: "https://moran.house.gov/news/documentsingle.aspx?DocumentID=2998", quote: "It does not slow innovation, and it does not heap regulation on top", asks: [rules], note: "This bill asks for disclosure only. Also co-leads the AI Kill Switch Act."}
+- name: Brian Fitzpatrick
+  party: R
+  state: PA
+  group: house
+  leaving: true
+  entries:
+    - {date: 2026-11-29, where: "CBS transcript, Face the Nation", url: "https://www.cbsnews.com/news/brian-fitzpatrick-pennsylvania-republican-face-the-nation-transcript-11-29-2026/", quote: "China should want to come to the table, want to join the international community to set guardrails in place", asks: [treaty], reading: "Describes a shared international effort without naming an agreement."}
+- name: Tom Kean Jr.
+  party: R
+  state: NJ
+  group: house
+  leaving: true
+  entries:
+    - {date: 2026-09-24, where: "Nextgov", url: "https://www.nextgov.com/policy/2026/09/tech-bills-week-creating-ai-focused-agency-reviewing-ai-assisted-cyber-attacks-and-more/416253/", quote: "it is essential that humans remain in control of complex artificial intelligence systems", asks: [rules]}
+- name: Nicole Malliotakis
+  party: R
+  state: NY
+  group: house
+  entries:
+    - {date: 2026-09-24, where: "Press release", url: "https://malliotakis.house.gov/media/press-releases/malliotakis-cosponsors-bipartisan-frontier-act-establish-national-ai-framework", quote: "We need a balanced approach to AI with common sense guardrails and a uniform national standard", asks: [rules]}
+- name: Pramila Jayapal
+  party: D
+  state: WA
+  group: house
+  entries:
+    - {date: 2026-09-09, where: "Post on X", via: "AI Policy Network", url: "https://x.com/RepJayapal/status/2097695262051369070", quote: "We need to shut down their dangerous models and push out the executives who are signing off on their creation.", asks: [power], reading: "Shutting down models needs a power to do it. Does not name a law."}
+- name: Bill Foster
+  party: D
+  state: IL
+  group: house
+  entries:
+    - {date: 2026-09-09, where: "Post on X", via: "AI Policy Network", url: "https://x.com/RepBillFoster/status/2097791328319152411", quote: "The first useful step is our Chip Security Act", asks: [chips], note: "The same post says software controls alone will not contain superhuman AI."}
+- name: Becca Balint
+  party: D
+  state: VT
+  group: house
+  entries:
+    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/RepBeccaB/status/2097791781031047472", quote: "it’s time to pump the brakes", asks: [unspecified]}
+- name: Jim McGovern
+  party: D
+  state: MA
+  group: house
+  entries:
+    - {date: 2026-09-15, where: "House speech, video", via: "AI Policy Network", url: "https://www.youtube.com/watch?v=gT02qtGm5Qk", quote: "I don’t know about my Republican colleagues, but I think that’s a big deal.", asks: [unspecified], note: "On researchers' warnings of human extinction."}
+- name: Kelly Morrison
+  party: D
+  state: MN
+  group: house
+  office: "Moves to the Senate in January 2027, [appointed to Amy Klobuchar's seat](https://rollcall.com/2026/12/21/kelly-morrison-senate-appointed-amy-klobuchar)"
+  entries:
+    - {date: 2026-09-09, where: "Post on X", url: "https://x.com/KellyMorrisonMN/status/2097787186665951287", quote: "hearings, investigations, and comprehensive regulation", asks: [unspecified]}
+- name: Mike Johnson
+  party: R
+  state: LA
+  group: house
+  office: Speaker of the House until January 2027
+  entries:
+    - {date: 2026-09-28, where: "Fox Business interview, transcript by RealClearPolitics", url: "https://www.yahoo.com/news/politics/articles/speaker-johnson-ai-doom-gloom-130000685.html", quote: "we need some oversight", asks: [unspecified], note: "Same interview: \"We do not need a moratorium.\""}
+    - {date: 2026-09-15, where: "Remarks to reporters, The National News Desk", url: "https://nbcmontana.com/news/nation-world/some-congressional-republicans-gop-split-from-president-trump-on-ai-anthropic-warnings-threats", quote: "They can self-police. They can self-regulate. They don't need the government to tell them to slow it down.", asks: [norules], note: "Later that month he accepted some oversight."}
+    - {date: 2026-09-15, where: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/9/15/us-speaker-rejects-ai-pause-warns-of-losing-edge-to-china", quote: "We cannot have a moratorium on the development of AI", asks: [nopause], note: "Rejects a pause, but left room for some guardrails."}
+- name: Jill Tokuda
+  party: D
+  state: HI
+  group: house
+  entries:
+    - {date: 2026-12-03, where: "Clip on X, posted by someone else", via: "the poster", url: "https://x.com/ONagel33303/status/2128415680479527312", quote: "AI is an existential threat to every human being on this planet.", asks: [unspecified]}
+- name: Chris Pappas
+  party: D
+  state: NH
+  group: senate
+  elect: true
+  entries: []
+- name: Jon Ossoff
+  party: D
+  state: GA
+  group: senate
+  entries:
+    - {date: 2026-09-18, where: "Campaign rally, reported by AP", url: "https://www.bangordailynews.com/2026/09/18/nation/potential-democratic-candidates-race-to-respond-to-ai-threat-amid-trumps-dismissals/", quote: "a capable president would move swiftly to secure and reassure the American people, rush inspectors into frontier labs, fortify the nation against bioterrorism, demand legislation from Congress, and lead the world toward an AI treaty", asks: [treaty, rules], note: "Said this is what \"a capable president\" would do. The date is that of the report; the rally was the weekend before."}
+- name: Ted Budd
+  party: R
+  state: NC
+  group: senate
+  entries:
+    - {date: 2026-09-23, where: "Interview with Raw Story", url: "https://www.rawstory.com/ai-trump-warning/", quote: "I don't think you need to slow down, because China's not slowing down, but what you need to do is make sure they're focusing their engineering effort on safety.", asks: [nopause], note: "Opposes slowing down, but wants companies to focus on safety. The date is that of the report."}
+- name: Brett Guthrie
+  party: R
+  state: KY
+  group: house
+  entries:
+    - {date: 2026-09-16, where: "Politico summit, reported by Politico", url: "https://www.yahoo.com/news/politics/articles/poll-china-fears-drive-polarization-084500225.html", quote: "We absolutely can't surrender [...] And I think that's what it would be if we stopped AI development.", asks: [nopause], note: "Wants a national AI law with some protections."}
+- name: Brian Babin
+  party: R
+  state: TX
+  group: house
+  entries:
+    - {date: 2026-12-01, where: "Opening statement, House Science Committee", url: "https://science.house.gov/2026/12/opening-statement-of-chairman-brian-babin-at", quote: "we cannot afford to let fear or unnecessary government regulation stand in the way of American progress", asks: [norules], reading: "Speaking about superintelligence. \"Unnecessary\" leaves room for some rules."}
+    - {date: 2026-09-14, where: "Politico interview", url: "https://www.yahoo.com/news/politics/articles/house-republicans-must-decide-whether-005747597.html", quote: "I don't think that we need to slow down in the face of Chinese opposition", asks: [nopause]}
+- name: Rich McCormick
+  party: R
+  state: GA
+  group: house
+  entries:
+    - {date: 2026-12-03, where: "Event hosted by The Hill, reported by Newsmax", url: "https://www.yahoo.com/news/politics/articles/rep-mccormick-congress-halting-ai-191050222.html", quote: "What we don't want to do is get government involved, because we get in the way of that progress", asks: [norules], note: "Has also said AI companies should not be exempt from liability."}
+    - {date: 2026-11-07, where: "Post on X", url: "https://x.com/RepMcCormick/status/2119101320204296372", quote: "Democrats want to give China the biggest AI advantage of our lifetime. They are proposing a complete pause on advanced AI development and a ban on artificial superintelligence.", asks: [nopause]}
+- name: Scott Fitzgerald
+  party: R
+  state: WI
+  group: house
+  entries:
+    - {date: 2025-04-02, where: "House Judiciary subcommittee hearing, official transcript", url: "https://www.govinfo.gov/content/pkg/CHRG-119hhrg59906/html/CHRG-119hhrg59906.htm", quote: "We don't need a heavy-handed new regulatory regime to do that.", asks: [norules], note: "Said well before the 2026 debate; we found nothing newer."}
+- name: Michael Baumgartner
+  party: R
+  state: WA
+  group: house
+  entries:
+    - {date: 2025-09-16, where: "H.R. 5388, which he introduced", url: "https://www.govinfo.gov/content/pkg/BILLS-119hr5388ih/html/BILLS-119hr5388ih.htm", quote: "no State or political subdivision thereof may enforce, during the 5-year period beginning on the date of the enactment of this Act, any law or regulation", asks: [norules], note: "Would block most state AI laws for five years while national rules are worked out. In September 2026 said he wants \"the right regulatory framework\"."}
+- name: Steve Scalise
+  party: R
+  state: LA
+  group: house
+  office: House majority leader until 3 January 2027
+  entries:
+    - {date: 2026-09-15, where: "Daily Caller News Foundation", url: "https://dailycaller.com/2026/09/15/lawmakers-trump-ai-threat-guardrails", quote: "the next company that's going to be the future tech company would be crushed if you had heavy regulations", asks: [norules], note: "Says existing law already holds AI companies responsible for harm."}
+- name: Jay Obernolte
+  party: R
+  state: CA
+  group: house
+  entries:
+    - {date: 2026-09-15, where: "Post on X", url: "https://x.com/JayObernolte/status/2099678796001485310", quote: "Advanced AI raises important questions about safety and accountability, but stopping American innovation is not the answer.", asks: [nopause], reading: "Rejects \"stopping\" innovation without naming a pause. He wrote the first FRONTIER Act, which sets safety rules."}
+- name: Mike Rounds
+  party: R
+  state: SD
+  group: senate
+  entries:
+    - {date: 2026-09-20, where: "Fox News interview, Breitbart transcript", url: "https://www.breitbart.com/clips/2026/09/21/mike-rounds-no-way-we-can-do-moratoriums-on-artificial-intelligence/", quote: "these folks out here that are calling for moratoriums and so forth, there's no way we can do moratoriums on this.", asks: [nopause]}
+    - {date: 2026-09-20, where: "The same interview", url: "https://www.breitbart.com/clips/2026/09/21/mike-rounds-no-way-we-can-do-moratoriums-on-artificial-intelligence/", quote: "we can provide the American people with assurances that we'll have guidelines in place", asks: [unspecified], note: "Also wants \"sandboxes\" where frontier models are examined."}
+- name: John Fetterman
+  party: D
+  state: PA
+  group: senate
+  entries:
+    - {date: 2026-10-01, where: "Op-ed by Fetterman and McCormick", url: "https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/", quote: "making sure we have stronger and more explicit legal liability for AI companies, combined with targeted government oversight", asks: [rules], note: "Covers AI that \"causes catastrophic harm\"."}
+    - {date: 2026-10-01, where: "The same op-ed", url: "https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/", quote: "this moment requires a bipartisan, clear-eyed approach, not histrionics and moratoriums", asks: [nopause]}
+    - {date: 2026-08-10, where: "Post on X", url: "https://x.com/SenFettermanPA/status/2086893874098642958", quote: "America must lead in the development of AI, otherwise we live under China's rules. That must not happen.", asks: [nopause], note: "A reply to Bernie Sanders's call for a pause."}
+- name: Dave McCormick
+  party: R
+  state: PA
+  group: senate
+  entries:
+    - {date: 2026-10-01, where: "Op-ed by Fetterman and McCormick", url: "https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/", quote: "making sure we have stronger and more explicit legal liability for AI companies, combined with targeted government oversight", asks: [rules], note: "Covers AI that \"causes catastrophic harm\"."}
+    - {date: 2026-10-01, where: "The same op-ed", url: "https://www.mccormick.senate.gov/news/op-eds/john-fetterman-and-dave-mccormick-how-to-regulate-ai/", quote: "this moment requires a bipartisan, clear-eyed approach, not histrionics and moratoriums", asks: [nopause]}
+    - {date: 2026-09-22, where: "Report by The Center Square", url: "https://www.yahoo.com/news/politics/articles/mccormick-floats-dedicated-department-handle-223100521.html", quote: "if you basically say we're going to just stop, as some people have called for a pause on AI development: you can do that, but the Chinese, who are our biggest adversary, are going to take the lead.", asks: [nopause]}
+- name: Bernie Moreno
+  party: R
+  state: OH
+  group: senate
+  entries:
+    - {date: 2026-10-05, where: "Letter to the head of Anthropic, Senate press release", url: "https://www.moreno.senate.gov/newsroom/press-releases/moreno-blasts-anthropic-ceo-for-hypocritical-approach-to-super-intelligence/", quote: "We must address the risks associated with frontier SI. Doing so does not require halting its development or surrendering American technological dominance.", asks: [nopause, unspecified], note: "\"SI\" is the Trump administration's term for AI."}
+- name: Tim Sheehy
+  party: R
+  state: MT
+  group: senate
+  entries:
+    - {date: 2026-09-20, where: "Fox News Digital", url: "https://www.foxnews.com/politics/watch-ai-safety-scare-sparks-cap-hill-fight-over-guardrails-chinas-going-eat-our-lunch", quote: "We don't wanna slow it down cause if we slow down, China will win", asks: [nopause]}
+    - {date: 2026-09-20, where: "The same report", url: "https://www.foxnews.com/politics/watch-ai-safety-scare-sparks-cap-hill-fight-over-guardrails-chinas-going-eat-our-lunch", quote: "It's not unreasonable for us to expect to have some guardrails", asks: [unspecified]}
+- name: Bill Hagerty
+  party: R
+  state: TN
+  group: senate
+  entries:
+    - {date: 2026-04-13, where: "Fox Business interview, transcript on his Senate site", url: "https://www.hagerty.senate.gov/press-releases/2026/04/13/icymi-hagerty-joins-mornings-with-maria-on-fox-business-to-discuss-iran-reconciliation-ai/", quote: "there are often voices in Washington that suggest we should shut it down, that we should stop it. But in that case, who then takes the lead? China.", asks: [nopause], reading: "Argues against stopping AI, but months before the main debate about a pause."}
+    - {date: 2026-04-13, where: "The same interview", url: "https://www.hagerty.senate.gov/press-releases/2026/04/13/icymi-hagerty-joins-mornings-with-maria-on-fox-business-to-discuss-iran-reconciliation-ai/", quote: "certainly does make sense", asks: [unspecified], note: "Speaking of \"rules of the road\" and \"guardrails\". Does not want them \"so overly prescriptive that it kills the industry\"."}
+- name: Ron Johnson
+  party: R
+  state: WI
+  group: senate
+  entries:
+    - {date: 2026-11-18, where: "Fox Business interview, Breitbart transcript", url: "https://www.breitbart.com/clips/2026/11/18/ron-johnson-i-can-tell-you-with-100-certainty-congress-not-capable-of-reigning-ai-in/", quote: "We could use these instances to grow government and overregulate it, but certainly not capable of actually doing reasonable regulation to solve this problem. This is going to be up to the tech geniuses that have created this.", asks: [norules], note: "Talking about whether Congress can control AI."}
+- name: Steve Daines
+  party: R
+  state: MT
+  group: senate
+  leaving: true
+  entries:
+    - {date: 2026-09-15, where: "Fox News interview, on his Senate site", url: "https://www.daines.senate.gov/2026/09/15/daines-on-fox-news-we-need-to-be-gold-medalists-in-the-ai-race/", quote: "for those who assert that we should somehow slow down is nonsense", asks: [nopause, unspecified], note: "Also called for \"appropriate guardrails\"."}
+- name: Joni Ernst
+  party: R
+  state: IA
+  group: senate
+  leaving: true
+  entries:
+    - {date: 2026-09-30, where: "Senate hearing, press release", url: "https://www.ernst.senate.gov/news/press-releases/ernst-america-cant-hit-pause-on-ai-while-china-charges-ahead", quote: "so we need to keep moving forward. If we pause, we're not going to see China pause.", asks: [nopause, unspecified], note: "Same release: \"Congress must continue working to ensure proper guardrails are in place\"."}

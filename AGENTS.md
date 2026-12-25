@@ -113,7 +113,7 @@ By default, link to source documents (PDFs of papers, reports or books) and an a
 
 ## Commit and push
 
-For content work (new refs, MoCs, logs, posts), always commit and push at the end without asking. This overrides the conservative Beads default below.
+For content work (new refs, MoCs, logs, posts), always commit and push at the end without asking. Push straight to `main`, including from cloud sessions that start on their own `claude/...` branch: merge the latest `main` first, resolve any conflicts keeping both sides' work, then push (Rufus, 24 Dec 2026). Newsletter work still waits for his approval. This overrides the conservative Beads default below.
 
 ## Changelog
 

@@ -151,6 +151,7 @@ Other process details:
 
 ## Related
 
+- [[moc-metr]]: all of METR's 2026 reports
 - [[ai-2027]]: the scenario built on exactly this loop
 - [[anthropic-recursive-self-improvement]]
 - [[claude-fable-5-2]]
