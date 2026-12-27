@@ -24,8 +24,6 @@ The map above is only METR's corner. Jonas Geiping, a machine learning researche
 ![Two agent networks compared over one week. On the left, a huge dense disc of orange dots: Anthropic, about 5,300 employees and about 2 million agents. On its edge, a tiny circled speck is magnified on the right: METR, 4 people and about 1,000 agents, or about 10,000 over 11 weeks](/assets/anthropic-vs-metr-agent-swarm-scale.webp)
 *The speck on the edge of the big disc is METR's whole swarm. The agent counts are Geiping's rough estimates from the report, not figures from METR or Anthropic. Image: Jonas Geiping.*
 
-**Watch it grow:** Geiping also posted [a 35-second animation](https://x.com/jonasgeiping/status/2135772104251277700), made with Opus 5.6, of the swarm from March to December 2026. It counts agents running at the same moment, so its numbers are much smaller than the weekly total: from about 1,900 in March to about 43,000 by October, again as estimates. Josh Engels of METR [called it](https://x.com/JoshAEngels/status/2135788338523029975) "an approximate visualization" of what a fleet matching the report's data might look like.
-
 ## Links
 
 - **Josh Engels' post** (METR evaluator, excerpted below): https://x.com/JoshAEngels/status/2135504342455033877
