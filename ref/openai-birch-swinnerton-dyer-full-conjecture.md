@@ -54,6 +54,10 @@ The papers build a new theory, "synthetic arithmetic cohomology", in which the q
 
 ## Why it matters
 
+This ranks with the Riemann hypothesis among the great problems of number theory. Both are on the Clay list of seven. Riemann is about how the primes are spread out. BSD is about when a cubic equation in two unknowns has infinitely many solutions in fractions, part of one of the oldest questions in mathematics. If the proofs hold up:
+
+- **It gives a way to find the solutions.** There was no method guaranteed to find every rational point on an elliptic curve. Andrew Wiles's [official statement of the problem](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf) says a proof of the stronger form, the one claimed here, "would give an effective means" of doing so.
+- **A thousand-year-old puzzle is settled.** Which whole numbers are the area of a right-angled triangle whose sides are all whole numbers or fractions? The question goes back to Arab manuscripts of the 10th century. In 1983 Jerrold Tunnell found a simple counting test for it, but one direction of it relied on BSD. The rank part from 19 December is enough for this.
 - **It is the whole conjecture.** The prize asks only for the rank statement over ℚ. This adds the exact formula, in every dimension and over every number field.
 - **The gap closed in six days.** OpenAI's 19 December notes said the leading coefficient was undetermined in general.
 - **More came with it.** Lean also covers the Sato–Tate law for abelian varieties over number fields, which describes how solution counts vary from prime to prime.
