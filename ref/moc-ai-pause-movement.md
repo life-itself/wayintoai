@@ -1,11 +1,12 @@
 ---
 created: 2026-12-03
-tags: [moc, guide, ai-safety, ai-risk, pauseai, controlai, stop-ai, activism, protest, superintelligence, ai-policy, treaty]
+updated: 2026-12-27
+tags: [moc, guide, ai-safety, ai-risk, pauseai, controlai, stop-ai, activism, protest, superintelligence, ai-policy, treaty, irreplaceable]
 ---
 
 # Who is trying to pause or stop AI: a guide
 
-**TL;DR:** A small but fast-growing movement wants to pause, ban or halt frontier AI and superintelligence. Five groups do most of the work, and they split by strategy. **PauseAI** builds a volunteer street movement. **ControlAI** lobbies lawmakers for a legal ban. **StopAI** and **Stop the AI Race** do direct action outside the labs in San Francisco. **MIRI** designs the international treaty. By late 2026 they had bills before the UK Parliament and the US Congress, the largest AI safety march yet in London, and an individual on hunger strike outside Anthropic.
+**TL;DR:** A small but fast-growing movement wants to pause, ban or halt frontier AI and superintelligence. Six groups do most of the work, and they split by strategy. **PauseAI** builds a volunteer street movement. **ControlAI** lobbies lawmakers for a legal ban. **StopAI** and **Stop the AI Race** do direct action outside the labs in San Francisco. **MIRI** designs the international treaty. **Irreplaceable**, the newest, organises Americans for a freeze. By late 2026 they had bills before the UK Parliament and the US Congress, the largest AI safety march yet in London, and an individual on hunger strike outside Anthropic.
 
 ![TIME: The Growing Push to Ban Superintelligent AI](https://screenshotit.app/https://time.com/article/2026/09/08/ban-superintelligence-ai-uk-us-lawmakers/)
 
@@ -20,18 +21,30 @@ tags: [moc, guide, ai-safety, ai-risk, pauseai, controlai, stop-ai, activism, pr
 
 | Group | Where | What they ask for | How | Who leads |
 |---|---|---|---|---|
-| [PauseAI](https://pauseai.info) (Global) | Founded in the Netherlands, 2023; national chapters in about 15 countries | A temporary global pause on training the most powerful AI, in a binding international treaty | Protests, local chapters, lobbying | Maxime Fournes (CEO) |
+| [PauseAI](https://pauseai.info) (Global) | Founded in the Netherlands, 2023; national groups listed in [25 countries](https://pauseai.info/communities) (Dec 2026) | A temporary global pause on training the most powerful AI, in a binding international treaty | Protests, local chapters, lobbying | Maxime Fournes (President); Nathaniel Cooke (Interim Executive Director) |
 | [PauseAI US](https://www.pauseai-us.org) | US; a separate organisation from PauseAI Global | As above; backs the Sanders–Casar superintelligence ban | Protests, lobbying, state-level actions | Holly Elmore |
+| [People for a Pause](https://peopleforapause.net/about) | US, September 2026; PauseAI Global's partner there | A pause agreed between the US and China | Protests, local groups, meetings with Congress | Ben Aybar |
+| [Irreplaceable](https://irreplaceable.org) | US, August 2026 | A freeze on new frontier AI, by federal law | Local resolutions, walkouts, a coalition of campaign groups | Phil Aroneanu, who helped start 350.org |
 | [ControlAI](https://controlai.com) | London, 2023; also US, Canada, Germany | A legal ban on developing superintelligence, nationally and by international agreement | Professional lobbying; briefing lawmakers; drafting bills | Andrea Miotti (founder); Connor Leahy (US Director) |
 | StopAI | San Francisco, 2024 | A permanent ban on AGI | Nonviolent civil disobedience, such as blockading OpenAI's doors | Co-founded by Sam Kirchner and Guido Reichstadter |
-| Stop the AI Race | San Francisco and New York | Lab CEOs publicly committing to a conditional pause and calling for an AI treaty | Marches; a sidewalk "occupation" outside OpenAI | Michaël Trazzi, Max Blair |
-| [MIRI](https://intelligence.org) | Berkeley | A global halt on superintelligence, possibly for decades | Research, a draft treaty, policy advocacy | Its Technical Governance Team |
+| Stop the AI Race | San Francisco and New York | Lab CEOs publicly committing to a conditional pause and calling for an AI treaty | Marches; daily protest outside OpenAI, July to September 2026 | Michaël Trazzi, Max Blair |
+| [MIRI](https://intelligence.org) | Berkeley | A global halt on superintelligence, possibly for decades | Research, a draft treaty, and lobbying through [MIRI Action](https://intelligence.org/2026/12/21/miri-newsletter-128/) (December 2026) | Its Technical Governance Team |
 
 ## The street movement: PauseAI
 
-PauseAI is the broadest of the groups: a volunteer federation of national chapters coordinated by PauseAI Global, with chapters added in 2026 in Australia, Sweden, the Philippines and Nigeria. Maxime Fournes, previously head of PauseIA France, became CEO of PauseAI Global. PauseAI US, led by Holly Elmore, is a separate organisation with its own leadership and approach.
+PauseAI is the broadest of the groups: a volunteer federation of national groups coordinated by PauseAI Global. Its site lists 25 countries, and it says it had about 15 at the start of 2026. In December 2026 Maxime Fournes, previously head of PauseIA France, was listed as President, no longer CEO, alongside an [Interim Executive Director](https://pauseai.info/organization).
 
-Its biggest moment so far was the [[pauseai-london-march-nov-2026|March Against AI Extinction]] in London on 21 November 2026, which organisers put at over 1,000 people. Other actions in 2026 included a demonstration in Montréal (September) and a protest at the Idaho Capitol (October). By its own account, the global organisation is short of money: its CEO wrote that its runway ran to October 2026 ([EA Forum](https://forum.effectivealtruism.org/posts/dLexMyjhAMmG33KnB/existential-ai-safety-needs-an-effective-social-movement)).
+PauseAI US, led by Holly Elmore, is a separate organisation. In September 2026 PauseAI Global [withdrew its endorsement](https://www.lesswrong.com/posts/Bs8geGyWEitYvCzys/pauseai-has-officially-disendorsed-pauseai-us) of PauseAI US's leadership and said it has no US chapter. Since October its site has sent Americans to a new partner, [People for a Pause](https://pauseai.info/us-take-action).
+
+Its biggest moment so far was the [[pauseai-london-march-nov-2026|March Against AI Extinction]] in London on 21 November 2026, which organisers put at over 1,000 people. Other actions in 2026 included a demonstration in Montréal (September) and a protest at the Idaho Capitol (October).
+
+Money has been tight: in June PauseAI Global wrote that its funds ran to October 2026 ([EA Forum](https://forum.effectivealtruism.org/posts/dLexMyjhAMmG33KnB/existential-ai-safety-needs-an-effective-social-movement)). The Survival and Flourishing Fund has since [recommended about $1.5 million](https://survivalandflourishing.fund/2026/recommendations) for it.
+
+## The new American campaign: Irreplaceable
+
+[Irreplaceable](https://irreplaceable.org) launched on 28 August 2026 with veterans of climate groups such as Sunrise Movement and 350.org ([Protos](https://protos.com/effective-altruism-is-back-with-an-anti-ai-campaign/)). It is a campaign of everyday Americans, and it talks about jobs, children and electricity bills as much as catastrophe. Its director, Phil Aroneanu, [helped start 350.org](https://irreplaceable.org/press).
+
+On 30 November it began an "AI Freeze" campaign modelled on the Nuclear Freeze of the 1980s, with a planned seven-figure budget ([Semafor](https://www.semafor.com/article/11/30/2026/anti-ai-group-launches-new-campaign)). [Its plan](https://irreplaceable.org/our-plan) is local resolutions in 2027, the 2028 elections, then federal law in 2029.
 
 ## The lobbyists: ControlAI
 
@@ -47,7 +60,7 @@ Connor Leahy joined as US Director after closing his company Conjecture in 2026.
 
 **StopAI** chose civil disobedience from the start, blockading OpenAI's San Francisco entrance in February 2025. PauseAI split from it over lawbreaking. It has since been in trouble: co-founder Sam Kirchner disappeared in November 2025 after suggesting nonviolent protest had run its course. In June 2026 member Wynd Kaufmyn, a 69-year-old retired teacher, was convicted over the blockade and became the first person jailed for protesting AI ([SF Standard](https://sfstandard.com/2026/08/14/69-s-first-person-jailed-protesting-ai-has-regrets/)).
 
-**Stop the AI Race** is a separate group. In 2026 it marched hundreds of people past OpenAI, Anthropic and Google DeepMind ([SF Standard](https://sfstandard.com/2026/07/11/anti-ai-protest-openai-anthropic-google-san-francisco/), [Euronews](https://www.euronews.com/2026/09/18/protesters-target-openai-and-anthropic-in-san-francisco-over-ai-safety-fears)) and has kept up a sidewalk occupation outside OpenAI until its CEO calls for an AI treaty.
+**Stop the AI Race** is a separate group. In 2026 it marched hundreds of people past OpenAI, Anthropic and Google DeepMind ([SF Standard](https://sfstandard.com/2026/07/11/anti-ai-protest-openai-anthropic-google-san-francisco/), [Euronews](https://www.euronews.com/2026/09/18/protesters-target-openai-and-anthropic-in-san-francisco-over-ai-safety-fears)) and spent 39 days in daily protest outside OpenAI, asking its CEO to urge the US government to negotiate a treaty. On 14 November it led [marches for an AI treaty](https://aitreatymarch.org/press/) that it says drew over 1,000 people across [six countries](https://stoptherace.ai/).
 
 Individuals are escalating too: see [[anthropic-hunger-strike-nov-2026|the hunger strike outside Anthropic]].
 
@@ -65,11 +78,11 @@ The reported attempted firebombing of Sam Altman's home in April 2026 put PauseA
 
 - **US:** Bernie Sanders and Greg Casar's Ban Artificial Superintelligence Act (September 2026) would pause advanced AI development until federal safety rules exist, and permanently ban superintelligence. PauseAI US backs it, and MIRI supports its goal. See [[ai-risk-us-midterms]].
 - **UK:** the most advanced parliamentary campaign anywhere, via ControlAI and the Sobel bill, which also asks the UK to pursue an international agreement.
-- **Who in politics backs a pause:** senators Cory Booker and Elissa Slotkin joined in December 2026. See [[moc-politicians-ai-pause]].
+- **Who in politics backs a pause:** in the US, senators Bernie Sanders, Elizabeth Warren and Elissa Slotkin; in Europe, Germany's Greens and the UK's Liberal Democrats. No head of government does. See [[moc-politicians-ai-pause]].
 
 ## Pause, ban or halt?
 
-The groups agree on an international agreement as the end point but differ on the ask. **Pause** (PauseAI, Stop the AI Race) is conditional: stop until it can be done safely. **Ban** (ControlAI, the FLI statement, the Sanders–Casar bill) targets superintelligence specifically. **Halt** (MIRI) is a treaty-enforced global stop that could last decades.
+The groups agree on an international agreement as the end point but differ on the ask. **Pause** (PauseAI, People for a Pause, Stop the AI Race) is conditional: stop until it can be done safely. **Freeze** (Irreplaceable) asks Congress to freeze frontier development and put safeguards in place. **Ban** (ControlAI, the FLI statement, the Sanders–Casar bill) targets superintelligence specifically. **Halt** (MIRI) is a treaty-enforced global stop that could last decades.
 
 ## The wider resistance
 
