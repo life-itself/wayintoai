@@ -15,6 +15,8 @@ On 19 December 2026 OpenAI added four manuscripts from its internal model to its
 
 This adds to OpenAI's earlier claims on other Millennium problems: Navier–Stokes blow-up (September, [[openai-navier-stokes-millennium-proof]]), Yang–Mills existence without the mass gap (October, [[openai-eth-kakeya-yang-mills]]), and the Riemann Hypothesis via the Extended Riemann Hypothesis (12 December, [[openai-schanuel-abc-erh-12-dec]]). Anthropic's Levent Alpöge and Claude proved RH and GRH first ([[riemann-hypothesis-proved]]).
 
+**Update, 27 December 2026:** OpenAI has now published proofs of the full conjecture, including the exact formula this release left open. See [[openai-birch-swinnerton-dyer-full-conjecture]].
+
 > **Rufus's note (2026-12-21):**
 > Birch and Swinnerton-Dyer is done. That's another Millennium problem proved. OpenAI have now proved three of them, and they also proved the generalized Riemann hypothesis, as did Anthropic.
 
@@ -46,8 +48,8 @@ An elliptic curve is an equation like y² = x³ + ax + b. Its rational solutions
 
 ## Caveats
 
-- **Not the full conjecture.** OpenAI's release notes say "the rank result over ℚ leaves the leading coefficient undetermined in general". The full BSD formula also predicts the leading coefficient of the L-function. Clay's statement centres on the rank equality, which is why OpenAI calls the Millennium formulation resolved.
-- **No independent check yet.** As of 20 December, The Next Web and i10x report no outside Lean build or expert review. One outlet says MIT's Andrew Sutherland has confirmed the Lean proof, but we could not find a primary source. Sutherland did rebuild OpenAI's 12 December Lean proofs.
+- **Not the full conjecture.** (The [25 December release](/ref/openai-birch-swinnerton-dyer-full-conjecture) claims the rest.) OpenAI's release notes say "the rank result over ℚ leaves the leading coefficient undetermined in general". The full BSD formula also predicts the leading coefficient of the L-function. Clay's statement centres on the rank equality, which is why OpenAI calls the Millennium formulation resolved.
+- **The Lean code is checked; the papers are not.** *(Updated 27 December.)* On 20 December MIT's Andrew Sutherland reported that [all 48 of his checks passed](https://math.mit.edu/~drew/openai-bsd/), and [Jack McCarthy's separate build](https://jackmccarthy.org/bsd-check) compiled without errors. We have found no expert review of the written papers.
 - **Scale.** The four papers run to about 2,570 pages, and the Lean code is millions of lines. No human can read all of it soon. The Lean check of the stated theorem is what makes it credible.
 - **Clay prize.** Clay requires publication and two years of acceptance. Clay president Martin Bridson is reported as saying the rules "were drawn up in a pre-AI era", so it is unclear whether an AI proof is eligible.
 

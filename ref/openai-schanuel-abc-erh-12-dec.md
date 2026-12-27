@@ -77,7 +77,7 @@ So the comparison runs both ways. Alpöge's RH proof is the verified one, but no
 - **A second, independent proof of the Riemann Hypothesis.** Alpöge's Lean proof was certified in November. Now a different model at a rival lab has its own, by a different argument, with a readable paper alongside it. If it checks out, that is two routes to RH, and the first human-readable one.
 - **Transcendence was one of the field's most stubborn corners.** That e + π is transcendental is one of the best-known "obvious but unprovable" facts in mathematics. Schanuel's conjecture, from the 1960s, settles that and a huge range of similar questions about e, π and logarithms at once.
 - **abc, with a twist.** Mochizuki's 2012 claim of abc is still not accepted by most experts. This one is in Lean, and for ordinary integers effective: it gives a way to compute the bound, so in principle some Diophantine questions become calculations.
-- **Famous conjectures are falling in weeks.** Since 7 October the two labs have claimed quasi-RH, RH, GRH and now ERH, abc, a form of Vojta and Schanuel, though only some are independently verified, and big problems like BSD in general, twin primes and Goldbach remain open. See [[moc-ai-and-mathematics]].
+- **Famous conjectures are falling in weeks.** Since 7 October the two labs have claimed quasi-RH, RH, GRH and now ERH, abc, a form of Vojta and Schanuel, though only some are independently verified, and big problems like twin primes and Goldbach remain open. (The BSD rank conjecture over ℚ followed [a week later](/ref/openai-birch-swinnerton-dyer-rank-conjecture), and [the full conjecture](/ref/openai-birch-swinnerton-dyer-full-conjecture) on 25 December.) See [[moc-ai-and-mathematics]].
 
 ## Caveats
 
