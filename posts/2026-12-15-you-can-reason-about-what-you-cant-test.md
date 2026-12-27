@@ -100,6 +100,12 @@ The better answer is the one Narayanan half gives: build the continuous measures
 
 Calling it unfalsifiable holds it to a standard no forecast of a one-off catastrophe could meet, then blames it for failing. Argue with the links, not with the idea that there can be links.
 
+**For X:**
+
+> "You can't falsify it" is true of the whole and false of the parts. We have one climate and no spare to test on, so we test each step of the argument. Same with AI. "Aliens might land" has no evidence for any step. AI does: we're building and measuring it. Argue with the steps.
+
+More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+
 ## Appendix: Saxe's data
 
 Saxe's post is real evidence, and worth taking seriously. He built a ledger of 217 public agent incidents and 619 published test results. He is open that the uncertainty is wide. It's exactly the kind of evidence the "unfalsifiable" framing says can't exist. But I don't think it shows what he says it does, for three reasons.

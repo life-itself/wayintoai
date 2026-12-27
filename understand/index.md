@@ -9,6 +9,7 @@ AI is not only a new set of tools. It is changing how knowledge is made, how wor
 ## Start here
 
 - [The case for catastrophic risk from AI, as an argument map →](/ref/ai-catastrophic-risk-argument-map) — the core argument in fifteen steps, with the evidence for each and where sceptics push back.
+- [AI risk FAQ →](/understand/ai-risk-faq) — short answers to the arguments that keep coming up, ready to paste into a reply, with links to the full essays.
 - [How fast is AI advancing? →](/ref/moc-ai-acceleration-evidence) — the answers in one page, with charts and how far to trust each.
 - [Pacing the Frontier →](/ref/pacing-the-frontier) — why 1,384 frontier-AI employees called for the capacity to deliberately slow development when needed.
 - [Where politicians stand on limiting AI →](/ref/moc-politicians-ai-pause) — who in politics backs a pause, a ban or safety rules, and who is openly against, with evidence for each.

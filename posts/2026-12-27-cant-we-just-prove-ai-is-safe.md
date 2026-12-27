@@ -26,6 +26,8 @@ So alignment, the work of making AI reliably do what we want, can't be the plan.
 
 > We get one try at superintelligence, so alignment has to work first time. We rarely manage that even with ordinary software, and AI is grown, not built: nobody can read what it's aiming at. Work on alignment, yes. But it's no reason to keep building. Pause first.
 
+More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+
 ## One try
 
 Most of what we have made safe, we made safe by failing. In 1999 NASA lost the Mars Climate Orbiter because one team's software used imperial units and another's expected metric. It was an expensive embarrassment. NASA found the mistake, and later missions got to Mars.

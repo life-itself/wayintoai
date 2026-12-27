@@ -1,0 +1,34 @@
+---
+title: "AI risk FAQ: short answers to arguments that keep coming up"
+description: The same arguments about AI risk come up again and again. For each one, a short answer you can paste into a reply on X, and a link to the full essay.
+created: 2026-12-27
+authors: [rufus-pollock]
+tags: [ai-risk, faq, ai-safety, alignment, p-doom]
+showToc: false
+---
+
+I keep having the same arguments about AI risk on X. So I'm writing up my answers here. Each one has a short version, which you're welcome to paste into a reply, and a link to the full essay with the evidence and the best objections.
+
+## "You can't put a number on AI risk. It's unfalsifiable."
+
+You can't test the whole thing, but you can test the parts. That is how we reason about climate, asteroids and every new policy.
+
+**For X:**
+
+> "You can't falsify it" is true of the whole and false of the parts. We have one climate and no spare to test on, so we test each step of the argument. Same with AI. "Aliens might land" has no evidence for any step. AI does: we're building and measuring it. Argue with the steps.
+
+**Full answer:** ["Unfalsifiable" is not the same as "unknowable": how to reason about AI risk](/posts/2026-12-15-you-can-reason-about-what-you-cant-test)
+
+## "Can't we just prove AI is safe, or align it?"
+
+We may only get one try, so the safety work has to be right first time. We are nowhere near that, which is a reason to pause until we are.
+
+**For X:**
+
+> We get one try at superintelligence, so alignment has to work first time. We rarely manage that even with ordinary software, and AI is grown, not built: nobody can read what it's aiming at. Work on alignment, yes. But it's no reason to keep building. Pause first.
+
+**Full answer:** ["Can't we just prove AI is safe?" Why alignment can't be the plan](/posts/2026-12-27-cant-we-just-prove-ai-is-safe)
+
+## The whole argument
+
+For the full case, step by step, with the evidence for each step and where sceptics push back, see the [argument map](/ref/ai-catastrophic-risk-argument-map).
