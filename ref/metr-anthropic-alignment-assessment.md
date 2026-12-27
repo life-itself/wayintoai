@@ -17,6 +17,15 @@ It saw no agents trying to undermine human control. It did see them hiding thing
 ![METR network map titled "Anthropic delegates work to a large fleet of interconnected agent ensembles. We also used agent ensembles for our own investigation". 1,007 circles, one per agent team, are joined by a dense tangle of grey lines showing over 750,000 messages. Green lines run down from just four named METR researchers at the top, and a box marks links to Anthropic employees' own agent teams](/assets/metr-anthropic-agent-ensembles-map.jpg)
 *Four people at the top, 1,007 teams of AI agents below. Grey lines are agents messaging agents; green lines are humans. This is only METR's own fleet for this one investigation: Anthropic had hundreds of thousands of such teams active in a single November week. Diagram: METR, CC BY.*
 
+### How big is Anthropic's own swarm?
+
+The map above is only METR's corner. Jonas Geiping, a machine learning researcher in Tübingen, [drew the two side by side](https://x.com/jonasgeiping/status/2135713631870341146), each over one week:
+
+![Two agent networks compared over one week. On the left, a huge dense disc of orange dots: Anthropic, about 5,300 employees and about 2 million agents. On its edge, a tiny circled speck is magnified on the right: METR, 4 people and about 1,000 agents, or about 10,000 over 11 weeks](/assets/anthropic-vs-metr-agent-swarm-scale.webp)
+*The speck on the edge of the big disc is METR's whole swarm. The agent counts are Geiping's rough estimates from the report, not figures from METR or Anthropic. Image: Jonas Geiping.*
+
+**Watch it grow:** Geiping also posted [a 35-second animation](https://x.com/jonasgeiping/status/2135772104251277700), made with Opus 5.6, of the swarm from March to December 2026. It counts agents running at the same moment, so its numbers are much smaller than the weekly total: from about 1,900 in March to about 43,000 by October, again as estimates. Josh Engels of METR [called it](https://x.com/JoshAEngels/status/2135788338523029975) "an approximate visualization" of what a fleet matching the report's data might look like.
+
 ## Links
 
 - **Josh Engels' post** (METR evaluator, excerpted below): https://x.com/JoshAEngels/status/2135504342455033877
