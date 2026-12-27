@@ -90,7 +90,7 @@ That idea has been a distraction, for years, from the urgent job of getting a pa
 
 I include myself in this. I love technology, and I love using AI. I also think that on the current path it will likely be catastrophic.
 
-If you believe in alignment, you should want a pause too. It is how you get the time to do the work.
+If you believe in alignment, you should want a pause too. It is how you get the time to do the work. (And if you're thinking "but what about China?", [here is my answer](/posts/2026-12-27-if-we-dont-build-it-china-will).)
 
 ## What we'd need to know first
 

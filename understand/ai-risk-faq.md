@@ -29,6 +29,16 @@ We may only get one try, so the safety work has to be right first time. We are n
 
 **Full answer:** ["Can't we just prove AI is safe?" Why alignment can't be the plan](/posts/2026-12-27-cant-we-just-prove-ai-is-safe)
 
+## "If we don't build it, China will."
+
+Nobody can stop alone, but that doesn't mean nobody can stop. Two countries and a handful of labs could stop together, if each can check on the other.
+
+**For X:**
+
+> "If we don't build it, China will" is a reason not to stop alone. It's no reason not to stop together. If nobody can control it, it doesn't matter who gets there first. The US and USSR didn't trust each other either. They made deals they could check. We can do that with AI.
+
+**Full answer:** ["If we don't build it, China will": why the AI race can be stopped](/posts/2026-12-27-if-we-dont-build-it-china-will)
+
 ## The whole argument
 
 For the full case, step by step, with the evidence for each step and where sceptics push back, see the [argument map](/ref/ai-catastrophic-risk-argument-map).
