@@ -167,7 +167,8 @@ The `ref/politicians-ai-*.md` pages are built from data. Don't edit them by hand
 2. Pick categories from the list in `build.py`. A company-held off switch is `rules`; a government or court power is `power`. If the words are vague, use the closest category and explain why in `reading`. Use `note` for plain context. Opponents get `nopause` (rejects a pause or slowdown) or `norules` (resists binding rules on AI developers). Praising AI or wanting to beat China is not enough, and always note any limit the person does back.
 3. Prefer the politician's own site, a transcript, bill text or their post on X. If someone else transcribed a video, name them in `via`.
 4. Run `python3 data/politicians-ai/check.py` to test each quote against its source, then `python3 data/politicians-ai/build.py`.
-5. Update `ref/moc-politicians-ai-pause.md` if the person is a head of government, a legislative leader or a senator who backs a pause or ban.
+5. The UK superintelligence bill page, `ref/uk-artificial-superintelligence-bill.md`, is built the same way: signatories are in `uk-letter.yaml`, the words in `uk-bill-page.md`.
+6. Update `ref/moc-politicians-ai-pause.md` if the person is a head of government, a legislative leader or a senator who backs a pause or ban.
 
 ### 5. Git Workflow
 

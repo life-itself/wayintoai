@@ -51,7 +51,7 @@ On 30 November it began an "AI Freeze" campaign modelled on the Nuclear Freeze o
 ControlAI asks for a ban rather than a pause, and works on lawmakers directly. It has the most political traction of any of these groups, mainly in the UK:
 
 - 125 UK parliamentarians had signed its campaign statement by May 2026, treating superintelligence as a national security threat ([Fortune](https://fortune.com/2026/07/30/ai-formally-recognized-national-global-security-threat-london-politicians-controlai/)).
-- Its Artificial Superintelligence Security Bill was introduced by Labour MP Alex Sobel as a Ten-Minute Rule Bill in September 2026, and more than 70 MPs and peers wrote to the Prime Minister asking him to back a ban ([TheNextWeb](https://thenextweb.com/news/uk-superintelligence-ban-letter-burnham-sobel-bill)).
+- Its Artificial Superintelligence Security Bill was introduced by Labour MP Alex Sobel as a Ten-Minute Rule Bill in September 2026, and 86 MPs and peers have signed a letter asking the Prime Minister to back a ban. See [[uk-artificial-superintelligence-bill|what the bill says and who signed]].
 - It says it has briefed over 400 lawmakers in the US, UK, Canada and Germany, and that about half of the UK ones it briefs go on to back it. These are its own figures.
 
 Connor Leahy joined as US Director after closing his company Conjecture in 2026. The Guardian reports that ControlAI is funded by [[jaan-tallinn|Jaan Tallinn]], who led Anthropic's first funding round. As founder Andrea Miotti puts it, "a national bill does not solve the international problem" ([TIME](https://time.com/article/2026/09/08/ban-superintelligence-ai-uk-us-lawmakers/)).
@@ -77,7 +77,7 @@ The reported attempted firebombing of Sam Altman's home in April 2026 put PauseA
 ## In politics
 
 - **US:** Bernie Sanders and Greg Casar's Ban Artificial Superintelligence Act (September 2026) would pause advanced AI development until federal safety rules exist, and permanently ban superintelligence. PauseAI US backs it, and MIRI supports its goal. See [[ai-risk-us-midterms]].
-- **UK:** the most advanced parliamentary campaign anywhere, via ControlAI and the Sobel bill, which also asks the UK to pursue an international agreement.
+- **UK:** the most advanced parliamentary campaign anywhere, via ControlAI and [[uk-artificial-superintelligence-bill|the Sobel bill]]. A second Sobel bill, on international coordination, followed in December 2026.
 - **Who in politics backs a pause:** in the US, senators Bernie Sanders, Elizabeth Warren and Elissa Slotkin; in Europe, Germany's Greens and the UK's Liberal Democrats. No head of government does. See [[moc-politicians-ai-pause]].
 
 ## Pause, ban or halt?

@@ -1,0 +1,92 @@
+# Signatories of the letter to the Prime Minister asking for a ban on superintelligence,
+# 11 September 2026: https://images.controlai.com/final%20letter.pdf (PDF dated 6 October).
+# Names in the PDF's order. The PDF gives no parties: party, seat, spelling and id come from
+# Parliament's members API (members-api.parliament.uk), read on 27 December 2026.
+# later: signed after the letter was delivered. Labour includes Labour and Co-operative.
+# backer: named on the bill itself as supporting it (Bill 142, as introduced).
+- {name: "Alex Sobel", party: Labour, house: Commons, seat: "Leeds Central and Headingley", id: 4658}
+- {name: "Baroness Berger", party: Labour, house: Lords, id: 4036}
+- {name: "Jess Asato", party: Labour, house: Commons, seat: "Lowestoft", id: 5156, backer: true}
+- {name: "Lord Goldsmith of Richmond Park", party: Conservative, house: Lords, id: 4062}
+- {name: "Lord Hunt of Kings Heath", party: Labour, house: Lords, id: 2024}
+- {name: "Luke Myer", party: Labour, house: Commons, seat: "Middlesbrough South and East Cleveland", id: 5147}
+- {name: "Tom Collins", party: Labour, house: Commons, seat: "Worcester", id: 5087}
+- {name: "John McDonnell", party: Labour, house: Commons, seat: "Hayes and Harlington", id: 178, backer: true}
+- {name: "Patrick Hurley", party: Labour, house: Commons, seat: "Southport", id: 5052}
+- {name: "Cat Eccles", party: Labour, house: Commons, seat: "Stourbridge", id: 5293}
+- {name: "Afzal Khan", party: Labour, house: Commons, seat: "Manchester Rusholme", id: 4671, backer: true}
+- {name: "Dawn Butler", party: Labour, house: Commons, seat: "Brent East", id: 1489}
+- {name: "Jeff Smith", party: Labour, house: Commons, seat: "Manchester Withington", id: 4456}
+- {name: "Lee Barron", party: Labour, house: Commons, seat: "Corby and East Northamptonshire", id: 5315}
+- {name: "Paula Barker", party: Labour, house: Commons, seat: "Liverpool Wavertree", id: 4828}
+- {name: "Neil Duncan-Jordan", party: Labour, house: Commons, seat: "Poole", id: 5359}
+- {name: "Euan Stainbank", party: Labour, house: Commons, seat: "Falkirk", id: 5110}
+- {name: "Chris Hinchliff", party: Labour, house: Commons, seat: "North East Hertfordshire", id: 5244}
+- {name: "Bell Ribeiro-Addy", party: Labour, house: Commons, seat: "Clapham and Brixton Hill", id: 4764}
+- {name: "Yasmin Qureshi", party: Labour, house: Commons, seat: "Bolton South and Walkden", id: 3924, backer: true}
+- {name: "Tristan Osborne", party: Labour, house: Commons, seat: "Chatham and Aylesford", id: 5220}
+- {name: "Samantha Niblett", party: Labour, house: Commons, seat: "South Derbyshire", id: 5150}
+- {name: "Kim Johnson", party: Labour, house: Commons, seat: "Liverpool Riverside", id: 4824}
+- {name: "Richard Burgon", party: Labour, house: Commons, seat: "Leeds East", id: 4493}
+- {name: "Bambos Charalambous", party: Labour, house: Commons, seat: "Southgate and Wood Green", id: 4610, backer: true}
+- {name: "Baroness Gill", party: Labour, house: Lords, id: 5429}
+- {name: "Lord Foulkes of Cumnock", party: Labour, house: Lords, id: 579}
+- {name: "Baroness Ritchie of Downpatrick", party: Labour, house: Lords, id: 4130}
+- {name: "Lord Knight of Weymouth", party: Labour, house: Lords, id: 4160}
+- {name: "Sir Desmond Swayne", party: Conservative, house: Commons, seat: "New Forest West", id: 55, backer: true}
+- {name: "Baroness Bloomfield of Hinton Waldrist", party: Conservative, house: Lords, id: 4582}
+- {name: "Baroness Browning", party: Conservative, house: Lords, id: 236}
+- {name: "Lord De Mauley", party: Conservative, house: Lords, id: 2202}
+- {name: "Baroness Verma", party: Conservative, house: Lords, id: 3790}
+- {name: "Baroness Evans of Bowes Park", party: Conservative, house: Lords, id: 4329}
+- {name: "Lord Evans of Rainow", party: Conservative, house: Lords, id: 4081}
+- {name: "Manuela Perteghella", party: Liberal Democrat, house: Commons, seat: "Stratford-on-Avon", id: 5122, backer: true}
+- {name: "Wera Hobhouse", party: Liberal Democrat, house: Commons, seat: "Bath", id: 4602, backer: true}
+- {name: "Charlie Maynard", party: Liberal Democrat, house: Commons, seat: "Witney", id: 5325, backer: true}
+- {name: "Gideon Amos", party: Liberal Democrat, house: Commons, seat: "Taunton and Wellington", id: 5250}
+- {name: "Charlotte Cane", party: Liberal Democrat, house: Commons, seat: "Ely and East Cambridgeshire", id: 5182}
+- {name: "Ian Roome", party: Liberal Democrat, house: Commons, seat: "North Devon", id: 5138}
+- {name: "Vikki Slade", party: Liberal Democrat, house: Commons, seat: "Mid Dorset and North Poole", id: 5327}
+- {name: "Richard Foord", party: Liberal Democrat, house: Commons, seat: "Honiton and Sidmouth", id: 4942}
+- {name: "Baroness Ludford", party: Liberal Democrat, house: Lords, id: 1867}
+- {name: "Lord McNally", party: Liberal Democrat, house: Lords, id: 919}
+- {name: "Baroness Miller of Chilthorne Domer", party: Liberal Democrat, house: Lords, id: 1934}
+- {name: "Lord Clement-Jones", party: Liberal Democrat, house: Lords, id: 3396}
+- {name: "Lord Oates", party: Liberal Democrat, house: Lords, id: 4549}
+- {name: "Baroness Doocey", party: Liberal Democrat, house: Lords, id: 4197}
+- {name: "Baroness Bonham-Carter of Yarnbury", party: Liberal Democrat, house: Lords, id: 3699}
+- {name: "Baroness Benjamin", party: Liberal Democrat, house: Lords, id: 4167}
+- {name: "Iqbal Mohamed", party: Independent, house: Commons, seat: "Dewsbury and Batley", id: 5268}
+- {name: "Lara Bird", party: SNP, house: Commons, seat: "Arbroath and Broughty Ferry", id: 5449}
+- {name: "Brendan O'Hara", party: SNP, house: Commons, seat: "Argyll, Bute and South Lochaber", id: 4371}
+- {name: "Pete Wishart", party: SNP, house: Commons, seat: "Perth and Kinross-shire", id: 1440}
+- {name: "Graham Leadbitter", party: SNP, house: Commons, seat: "Moray West, Nairn and Strathspey", id: 5277}
+- {name: "Chris Law", party: SNP, house: Commons, seat: "Dundee Central", id: 4403}
+- {name: "Carla Denyer", party: Green, house: Commons, seat: "Bristol Central", id: 5102}
+- {name: "Hannah Spencer", party: Green, house: Commons, seat: "Gorton and Denton", id: 5447}
+- {name: "Ben Lake", party: Plaid Cymru, house: Commons, seat: "Ceredigion Preseli", id: 4630, backer: true}
+- {name: "Lord Alton of Liverpool", party: Crossbench, house: Lords, id: 738}
+- {name: "Lord Rees of Ludlow", party: Crossbench, house: Lords, id: 3751}
+- {name: "Lord Green of Deddington", party: Crossbench, house: Lords, id: 4346}
+- {name: "Baroness D'Souza", party: Crossbench, house: Lords, id: 3709}
+- {name: "Lord Bird", party: Crossbench, house: Lords, id: 4564}
+- {name: "Lord Butler of Brockwell", party: Crossbench, house: Lords, id: 3337}
+- {name: "Lord Bishop of Hereford", party: Bishop, house: Lords, id: 5003}
+- {name: "Baroness Uddin", party: Non-affiliated, house: Lords, id: 1827}
+- {name: "Lord Mackenzie of Framwellgate", party: Non-affiliated, house: Lords, id: 1881}
+- {name: "Baroness Foster of Aghadrumsee", party: Non-affiliated, house: Lords, id: 4969}
+- {name: "Dr Allison Gardner", party: Labour, house: Commons, seat: "Stoke-on-Trent South", id: 5334, later: true, backer: true}
+- {name: "Sir John Hayes", party: Conservative, house: Commons, seat: "South Holland and The Deepings", id: 350, later: true}
+- {name: "Rushanara Ali", party: Labour, house: Commons, seat: "Bethnal Green and Stepney", id: 4138, later: true}
+- {name: "Baroness Cass", party: Crossbench, house: Lords, id: 5369, later: true}
+- {name: "Adrian Ramsay", party: Green, house: Commons, seat: "Waveney Valley", id: 5320, later: true}
+- {name: "Baroness Lister of Burtersett", party: Labour, house: Lords, id: 4234, later: true}
+- {name: "Baroness Hooper", party: Conservative, house: Lords, id: 2005, later: true}
+- {name: "Baroness Manzoor", party: Conservative, house: Lords, id: 4289, later: true}
+- {name: "Rachael Maskell", party: Labour, house: Commons, seat: "York Central", id: 4471, later: true}
+- {name: "Lord Watson of Invergowrie", party: Labour, house: Lords, id: 1241, later: true}
+- {name: "Baroness Royall of Blaisdon", party: Labour, house: Lords, id: 3703, later: true}
+- {name: "Dr Simon Opher", party: Labour, house: Commons, seat: "Stroud", id: 5030, later: true}
+- {name: "Tom Gordon", party: Liberal Democrat, house: Commons, seat: "Harrogate and Knaresborough", id: 5032, later: true}
+- {name: "Olly Glover", party: Liberal Democrat, house: Commons, seat: "Didcot and Wantage", id: 5318, later: true}
+- {name: "Sarah Dyke", party: Liberal Democrat, house: Commons, seat: "Glastonbury and Somerton", id: 4995, later: true}

@@ -17,7 +17,7 @@ This is part of [[moc-politicians-ai-pause|Where politicians stand on limiting A
 - **Joint call:** 25 European leaders and ministers, covering 17 of the 27 EU countries, have signed [A Call for Control of Frontier AI Models](https://www.regjeringen.no/contentassets/35b2ea6933304966bd739ff4b8107300/a-call-for-control-of-frontier-ai-models-final.pdf), launched by Norway and Finland in September 2026. It asks for required testing before release. The UK, Italy and Sweden are not on the list.
 - **European Parliament:** in November 2026 it asked for an international treaty on AI, citing the nuclear non-proliferation treaty as a model. The vote does not bind anyone.
 - **UK government:** Andy Burnham wants an international agreement but has not backed a pause. The Business Secretary said a global pause is not "possible" for now.
-- **UK parliament:** more than 70 MPs and peers [signed a letter](https://images.controlai.com/final%20letter.pdf) in support of a ban on superintelligence. Labour MP Alex Sobel has introduced two bills. The government says the first is not the right approach.
+- **UK parliament:** 86 MPs and peers [signed a letter](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter) in support of a ban on superintelligence. Labour MP Alex Sobel has introduced two bills. The government says [the first](/ref/uk-artificial-superintelligence-bill) is not the right approach.
 - **Germany:** the Greens' party conference backed a temporary worldwide halt on the most capable models, and ruling out AI that improves itself. Karl Lauterbach of the governing SPD wants a slowdown.
 - **Italy:** Giorgia Meloni rejects a general moratorium, but says one should be considered in areas where people could lose control of AI, if every country joins.
 - **Hungary** goes furthest on powers: its science minister proposes EU experts who could slow or stop risky models.
@@ -38,8 +38,8 @@ This is part of [[moc-politicians-ai-pause|Where politicians stand on limiting A
 | [Iqbal Mohamed](/ref/politicians-ai-europe#iqbal-mohamed-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
 | [Jeff Smith](/ref/politicians-ai-europe#jeff-smith-united-kingdom), United Kingdom | ● | ○ |  |  |  | ● |
 | [Jess Asato](/ref/politicians-ai-europe#jess-asato-united-kingdom), United Kingdom | ● |  |  |  | ● | ● |
+| [86 MPs and peers](/ref/politicians-ai-europe#86-mps-and-peers-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
 | [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
-| [More than 70 MPs and peers](/ref/politicians-ai-europe#more-than-70-mps-and-peers-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
 | [Olly Glover](/ref/politicians-ai-europe#olly-glover-united-kingdom), United Kingdom | ● |  |  |  |  | ● |
 | [German Greens](/ref/politicians-ai-europe#german-greens-germany), Germany |  | ● | ● |  | ● | ● |
 | [Victoria Collins](/ref/politicians-ai-europe#victoria-collins-united-kingdom), United Kingdom |  | ● |  |  | ● | ● |
@@ -428,8 +428,8 @@ MP, Liberal Democrat.
 **Ban superintelligence; Deal between countries**
 
 - 15 Oct 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-10-15/debates/1E6244F0-7E51-4BE3-A138-2A31F1D92603/x): "champion an international agreement to properly regulate AI and prohibit super-intelligent AI development"
-- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
-  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+- 11 Sep 2026, [Letter from 86 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - 15 of the 86 signed after the letter was sent. The government says it does not support the bill the letter backs. [Full list of signatories](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 
 #### Rupert Lowe (United Kingdom)
 
@@ -447,17 +447,19 @@ MP, Labour.
 
 - 15 Dec 2026, [Second bill, long title](https://bills.parliament.uk/bills/4347): "A Bill to make provision about international coordination relating to artificial superintelligence; and for connected purposes."
   - The Artificial Superintelligence (International Coordination) Bill.
+- 11 Sep 2026, [Letter from 86 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - 15 of the 86 signed after the letter was sent. The government says it does not support the bill the letter backs. [Full list of signatories](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 - 8 Sep 2026, [First bill, introduced in the House of Commons](https://hansard.parliament.uk/commons/2026-09-08/debates/09804EEA-ECA3-40E5-9E96-984DFCB2B139/x): "make provision to prohibit the development, deployment and operation of artificial superintelligence systems"
-  - The government says it does not support the bill. [Bill page](https://bills.parliament.uk/bills/4288).
+  - The government says it does not support the bill. [What it says and who backs it](/ref/uk-artificial-superintelligence-bill).
 
-#### More than 70 MPs and peers (United Kingdom)
+#### 86 MPs and peers (United Kingdom)
 
-Letter to the Prime Minister. Signatories from outside Labour, the Liberal Democrats and the Conservatives include Greens, SNP and Plaid Cymru MPs.
+49 MPs and 37 peers who signed a letter to the Prime Minister, from Labour, the Liberal Democrats, the Conservatives, the SNP, the Greens, Plaid Cymru and no party. [Full list](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 
 **Ban superintelligence; Deal between countries**
 
-- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
-  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+- 11 Sep 2026, [Letter from 86 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - 15 of the 86 signed after the letter was sent. The government says it does not support the bill the letter backs. [Full list of signatories](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 
 #### Jeff Smith (United Kingdom)
 
@@ -467,8 +469,8 @@ MP, Labour.
 
 - 15 Dec 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x): "If those five companies could be prevailed on either to pause or to slow their development of AI"
   - *Our reading:* Asks for leading companies to be persuaded to pause or slow down, not for a law.
-- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
-  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+- 11 Sep 2026, [Letter from 86 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - 15 of the 86 signed after the letter was sent. The government says it does not support the bill the letter backs. [Full list of signatories](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 
 #### Jess Asato (United Kingdom)
 
@@ -477,8 +479,8 @@ MP, Labour.
 **Ban superintelligence; Safety rules; Deal between countries**
 
 - 19 Nov 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x): "The rules for these companies must be binding, not just morally but legally"
-- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
-  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+- 11 Sep 2026, [Letter from 86 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - 15 of the 86 signed after the letter was sent. The government says it does not support the bill the letter backs. [Full list of signatories](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 
 #### Rebecca Long Bailey (United Kingdom)
 
@@ -504,8 +506,8 @@ MP, Conservative.
 
 - 19 Nov 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-11-19/debates/950A02CE-0D7C-4572-ACF6-11B7E5A8D258/x): "Until such a ban on further development of AI is put into place, a temporary pause, at least on the training of the most powerful general AI systems, is necessary."
   - Also asks for an international safety agency and stronger liability for developers.
-- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
-  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+- 11 Sep 2026, [Letter from 86 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - 15 of the 86 signed after the letter was sent. The government says it does not support the bill the letter backs. [Full list of signatories](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 
 #### Iqbal Mohamed (United Kingdom)
 
@@ -514,8 +516,8 @@ MP, Independent.
 **Ban superintelligence; Safety rules; Deal between countries**
 
 - 15 Dec 2026, [Hansard, House of Commons](https://hansard.parliament.uk/commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/x): "strong, enforceable and fit-for-purpose AI regulations"
-- 11 Sep 2026, [Letter from more than 70 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
-  - Some signed after the letter was sent. The government says it does not support the bill the letter backs.
+- 11 Sep 2026, [Letter from 86 MPs and peers (PDF)](https://images.controlai.com/final%20letter.pdf): "The UK should lead an international agreement prohibiting the development of superintelligent AI, while preserving strategic AI ambitions."
+  - 15 of the 86 signed after the letter was sent. The government says it does not support the bill the letter backs. [Full list of signatories](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter).
 
 #### Sian Berry (United Kingdom)
 

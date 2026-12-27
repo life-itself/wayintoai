@@ -4,7 +4,8 @@ Usage: python3 data/politicians-ai/build.py
 For the US: writes ref/politicians-ai-us-evidence.md, fills the {{placeholders}}
 in us-page.md to make ref/politicians-ai-us.md, and draws the chart in assets/.
 For Europe and the rest of the world: makes one page each, with the evidence
-below the table. Edit the YAML or the *-page.md templates, never the output. To check quotes against
+below the table. For the UK superintelligence bill: makes its page from
+uk-letter.yaml. Edit the YAML or the *-page.md templates, never the output. To check quotes against
 their sources first, run check.py.
 """
 import collections, pathlib, re, datetime
@@ -127,6 +128,32 @@ def region(key, slugname):
     print(key, len(people), collections.Counter(a for p in people for a in p["got"]))
     return people
 
+def uk_bill(people):
+    """Build the UK superintelligence bill page from uk-letter.yaml and uk-bill-page.md."""
+    signed = load("uk-letter.yaml")
+    known = {p["name"]: slug(f"{p['name']} ({p['country']})") for p in people if p.get("country") == "United Kingdom"}
+    houses = {h: [s for s in signed if s["house"] == h] for h in ("Commons", "Lords")}
+    parties = collections.Counter(s["party"] for s in signed)
+    parties = sorted(parties, key=lambda k: (-parties[k], k))
+    surname = lambda s: re.sub(r" of .*", "", s["name"]).split()[-1] if s["party"] != "Bishop" else "Hereford"
+    def who(s):
+        key = re.sub(r"^(Sir|Dr) ", "", s["name"])
+        name = f"[{s['name']}](/ref/politicians-ai-europe#{known[key]})" if key in known else s["name"]
+        return name + (" **B**" if s.get("backer") else "") + (" †" if s.get("later") else "")
+    def table(h, cols):
+        rows = sorted(houses[h], key=lambda s: (parties.index(s["party"]), surname(s)))
+        return "\n".join(["| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)] + ["| " + " | ".join([who(s), s["party"]] + ([s["seat"]] if h == "Commons" else [])) + " |" for s in rows])
+    count = lambda k, h: sum(s["party"] == k for s in houses[h]) or ""
+    ctx = {
+        "n": len(signed), "n_later": sum(bool(s.get("later")) for s in signed), "n_first": sum(not s.get("later") for s in signed),
+        "n_mps": len(houses["Commons"]), "n_peers": len(houses["Lords"]), "n_backers": sum(bool(s.get("backer")) for s in signed),
+        "party_table": "\n".join(["| Party | MPs | Peers | Total |", "|---|--:|--:|--:|"] + [f"| {k} | {count(k, 'Commons')} | {count(k, 'Lords')} | {sum(s['party'] == k for s in signed)} |" for k in parties]),
+        "mps": table("Commons", ["Name", "Party", "Constituency"]), "peers": table("Lords", ["Name", "Party"]),
+    }
+    text = (HERE / "uk-bill-page.md").read_text()
+    (ROOT / "ref/uk-artificial-superintelligence-bill.md").write_text(re.sub(r"\{\{(\w+)\}\}", lambda m: str(ctx[m.group(1)]), text))
+    print("uk letter", {k: v for k, v in ctx.items() if isinstance(v, int)})
+
 def chart(counts):
     logo = re.search(r'<g id="wayintoai".*?</g>', (ROOT / "docs/numbers-and-charts.md").read_text(), re.S).group(0)
     rows = sorted(counts.items(), key=lambda kv: -kv[1][0])
@@ -206,5 +233,7 @@ def main():
 
 if __name__ == "__main__":
     sitting, everyone = main()
-    everyone += region("europe", "politicians-ai-europe") + region("world", "politicians-ai-world")
+    europe = region("europe", "politicians-ai-europe")
+    uk_bill(europe)
+    everyone += europe + region("world", "politicians-ai-world")
     charts.draw_all(sitting, everyone)

@@ -47,9 +47,10 @@
   country: "United Kingdom"
   entries:
     - {date: 2026-12-15, where: "Second bill, long title", url: "https://bills.parliament.uk/bills/4347", quote: "A Bill to make provision about international coordination relating to artificial superintelligence; and for connected purposes.", check: "https://bills-api.parliament.uk/api/v1/Bills/4347", asks: [treaty], note: "The Artificial Superintelligence (International Coordination) Bill."}
-    - {date: 2026-09-08, where: "First bill, introduced in the House of Commons", url: "https://hansard.parliament.uk/commons/2026-09-08/debates/09804EEA-ECA3-40E5-9E96-984DFCB2B139/x", quote: "make provision to prohibit the development, deployment and operation of artificial superintelligence systems", check: "https://hansard-api.parliament.uk/debates/debate/09804EEA-ECA3-40E5-9E96-984DFCB2B139.json", asks: [ban], note: "The government says it does not support the bill. [Bill page](https://bills.parliament.uk/bills/4288)."}
-- name: "More than 70 MPs and peers"
-  office: "Letter to the Prime Minister. Signatories from outside Labour, the Liberal Democrats and the Conservatives include Greens, SNP and Plaid Cymru MPs"
+    - {date: 2026-09-08, where: "First bill, introduced in the House of Commons", url: "https://hansard.parliament.uk/commons/2026-09-08/debates/09804EEA-ECA3-40E5-9E96-984DFCB2B139/x", quote: "make provision to prohibit the development, deployment and operation of artificial superintelligence systems", check: "https://hansard-api.parliament.uk/debates/debate/09804EEA-ECA3-40E5-9E96-984DFCB2B139.json", asks: [ban], note: "The government says it does not support the bill. [What it says and who backs it](/ref/uk-artificial-superintelligence-bill)."}
+    - {joint: ukletter}
+- name: "86 MPs and peers"
+  office: "49 MPs and 37 peers who signed a letter to the Prime Minister, from Labour, the Liberal Democrats, the Conservatives, the SNP, the Greens, Plaid Cymru and no party. [Full list](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter)"
   country: "United Kingdom"
   entries:
     - {joint: ukletter}

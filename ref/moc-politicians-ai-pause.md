@@ -69,7 +69,7 @@ New laws need Congress, and probably President Trump's agreement. Democrats take
 | [Ed Davey](/ref/politicians-ai-europe#ed-davey-united-kingdom), leader of the UK Liberal Democrats | Pause | "We urgently need a global pause on superintelligent AI now" |
 | [German Greens](/ref/politicians-ai-europe#german-greens-germany) | Pause | A temporary worldwide halt on the most capable models, and no AI that improves itself |
 
-In the UK, Labour MP [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-kingdom) has a bill to ban superintelligence, and more than 70 MPs and peers [signed a letter](https://images.controlai.com/final%20letter.pdf) in support.
+In the UK, Labour MP [Alex Sobel](/ref/politicians-ai-europe#alex-sobel-united-kingdom) has [a bill to ban superintelligence](/ref/uk-artificial-superintelligence-bill), and 86 MPs and peers [signed a letter](/ref/uk-artificial-superintelligence-bill#who-signed-the-letter) in support.
 
 ## Other countries
 
