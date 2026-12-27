@@ -23,10 +23,10 @@ It still gets only half of them right. The 40 hours is a rough figure from newer
 
 ### Humans cracked about 4 famous maths problems a year. In 2026 it was 23
 
-![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer](/assets/maths-problems-solved-2000-2026.svg)
-*One square is one problem. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026).*
+![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer. Thick rings mark Millennium Prize problems: one in 2000 to 2025, three in 2026](/assets/maths-problems-solved-2000-2026-millennium.svg)
+*One square is one problem. Thick ring: a Millennium Prize problem. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026).*
 
-AI was used in 22 of them. The Riemann hypothesis stood for 167 years; one mathematician and Claude took six weeks. [Maths and other fields](#2-is-it-passing-human-experts)
+AI was used in 22 of them. Three were Millennium Prize problems; people had solved one in the 26 years before. The Riemann hypothesis stood for 167 years; one mathematician and Claude took six weeks. [Maths and other fields](#2-is-it-passing-human-experts)
 
 ### AI is now building AI
 

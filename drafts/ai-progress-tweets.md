@@ -87,7 +87,7 @@ Receipts: https://wayintoai.com/ref/moc-ai-acceleration-evidence
 | Tweet | File |
 |---|---|
 | 1 | [Answers tree](https://wayintoai.com/assets/ai-advance-answers-tree-2026-12.svg) |
-| 2 | [Maths chart](https://wayintoai.com/assets/maths-problems-solved-2000-2026.svg) |
+| 2 | [Maths chart](https://wayintoai.com/assets/maths-problems-solved-2000-2026-millennium.svg) |
 | 3 | [Task length chart](https://wayintoai.com/assets/ai-task-length-metr-2026-12.svg) |
 | 4 | [Pelican, start of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-4-5.mp4) (15 seconds) and [end of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-5-6.mp4) (112 seconds, sound). Or quote [the original post](https://x.com/alexalbert__/status/2135100921264971953), which is sharper |
 | 5 | [Anthropic chart](https://wayintoai.com/assets/anthropic-rsi-pace-fig1-aeci-frontier.png) |

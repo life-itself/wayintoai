@@ -3,7 +3,7 @@ title: Famous maths problems solved, 2000 to 2026
 publish: false
 ---
 
-Data behind the chart `assets/maths-problems-solved-2000-2026.svg`.
+Data behind the chart `assets/maths-problems-solved-2000-2026-millennium.svg`.
 
 - `problems.csv`: 120 problems, one row each, with year, who solved it and whether AI was used.
 - `2026.csv`: the 2026 rows, typed in by hand with dates and AI systems. `build.py` adds them to `problems.csv`.
@@ -16,6 +16,7 @@ Data behind the chart `assets/maths-problems-solved-2000-2026.svg`.
 - Only top-level entries count. Results listed as consequences of another (abc under Vojta, for example) don't.
 - The Riemann hypothesis and its generalized and extended versions count once.
 - We added three that Wikipedia covers elsewhere: Navier–Stokes, the smooth 4D Poincaré conjecture, and Birch and Swinnerton-Dyer.
+- A thick ring marks the four Millennium Prize problems counted here: Poincaré (2002), Navier–Stokes, Riemann, and Birch and Swinnerton-Dyer. Yang–Mills is left out because only the existence half has been claimed.
 - "With AI" means AI was used in the solution, whether or not people worked on it too.
 
 ## Limits

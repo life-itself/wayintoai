@@ -2,9 +2,9 @@
 
 Major discoveries and milestones where AI systems have contributed to — or independently produced — mathematical proofs, conjecture disproofs, and original research.
 
-![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer](/assets/maths-problems-solved-2000-2026.svg)
+![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer. Thick rings mark Millennium Prize problems: one in 2000 to 2025, three in 2026](/assets/maths-problems-solved-2000-2026-millennium.svg)
 
-*One square is one problem. Grey: solved by people. Orange: solved with AI. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026). Not every 2026 proof has been checked by outsiders.*
+*One square is one problem. Grey: solved by people. Orange: solved with AI. Thick ring: a Millennium Prize problem. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026). Not every 2026 proof has been checked by outsiders.*
 
 ## 2025–2026: The acceleration
 
