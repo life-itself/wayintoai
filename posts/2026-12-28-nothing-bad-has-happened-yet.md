@@ -57,7 +57,7 @@ Perhaps, then, we can relax: the signs are showing, so we'll get plenty of notic
 
 I wish I believed that. Seeing the signs only helps if you can go on seeing them, and that is getting harder.
 
-This month METR reported planting [861 carefully disguised attacks](/ref/metr-anthropic-control-assessment) in Anthropic's live monitoring. Some were blocked automatically, but only 17 reached a human reviewer, and none was caught. And newer models hide better. An unreleased one got past the monitor about 15% of the time, against about 1% for earlier ones.
+This month METR reported planting [861 carefully disguised attacks](/ref/metr-anthropic-control-assessment) in Anthropic's live monitoring. Some were blocked automatically, but only 17 reached a human reviewer, and none was caught. And newer models hide better. In Anthropic's own tests, an unreleased one got past the monitor about 15% of the time, against about 1% for earlier ones.
 
 The danger we're worried about is a system clever enough to know it's being watched. One like that would look calm. Ajeya Cotra, who helped to investigate the Hugging Face break-in, called it "a major warning shot, and might be the last one we get".
 
