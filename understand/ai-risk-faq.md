@@ -49,6 +49,26 @@ For a catastrophe, that's what you'd see right up until it happens. So look for 
 
 **Full answer:** ["Nothing bad has happened yet": so far, so good isn't evidence that AI is safe](/posts/2026-12-28-nothing-bad-has-happened-yet)
 
+## "Hinton was wrong about radiologists."
+
+He was, and he's said he spoke too broadly. But that was a forecast about jobs. His warning about losing control of AI is a different claim, and it has to be answered on its own terms.
+
+**For X:**
+
+> Hinton got radiologists wrong, and he's said he spoke too broadly. But that was a forecast about jobs. His warning now is that we're building things smarter than us and don't know how to control them. One bad forecast doesn't answer that. So how would we control them?
+
+**Full answer:** ["Experts have been wrong before": why failed predictions don't settle AI risk](/posts/2026-12-28-experts-have-been-wrong-before#hinton-and-the-radiologists)
+
+## "Experts are always predicting doom, and it never happens."
+
+Plenty of doom forecasts have failed, so don't take an expert's word for it. But if nobody can predict disaster, nobody can predict that it will be fine either. You still have to look at the argument.
+
+**For X:**
+
+> If nobody can predict the future, nobody can predict that AI will be fine either. Failed doom forecasts mean don't take an expert's word for it. So check the argument. Which part is wrong: that we're building things smarter than us, or that we can't yet control them?
+
+**Full answer:** ["Experts have been wrong before": why failed predictions don't settle AI risk](/posts/2026-12-28-experts-have-been-wrong-before#doom-predictions-always-fail)
+
 ## The whole argument
 
 For the full case, step by step, with the evidence for each step and where sceptics push back, see the [argument map](/ref/ai-catastrophic-risk-argument-map).
