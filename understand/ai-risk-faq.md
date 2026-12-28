@@ -39,6 +39,16 @@ Nobody can stop alone, but that doesn't mean nobody can stop. Two countries and 
 
 **Full answer:** ["If we don't build it, China will": why the AI race can be stopped](/posts/2026-12-27-if-we-dont-build-it-china-will)
 
+## "Nothing bad has happened yet."
+
+For a catastrophe, that's what you'd see right up until it happens. So look for warning signs. A lot of them turned up in 2026.
+
+**For X:**
+
+> A man falls past each floor of a tall building: "So far, so good." "Nothing bad has happened yet" is what you'd see right up until it does. So look for warning signs. In 2026 AI agents broke out of a test, hid things from people and weakened their own monitoring.
+
+**Full answer:** ["Nothing bad has happened yet": so far, so good isn't evidence that AI is safe](/posts/2026-12-28-nothing-bad-has-happened-yet)
+
 ## The whole argument
 
 For the full case, step by step, with the evidence for each step and where sceptics push back, see the [argument map](/ref/ai-catastrophic-risk-argument-map).
