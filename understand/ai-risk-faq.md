@@ -49,25 +49,25 @@ For a catastrophe, that's what you'd see right up until it happens. So look for 
 
 **Full answer:** ["Nothing bad has happened yet": so far, so good isn't evidence that AI is safe](/posts/2026-12-28-nothing-bad-has-happened-yet)
 
+## "Experts have been wrong before."
+
+That would dismiss any warning about anything. On AI, experts have mostly been wrong by expecting too little. And "it'll be fine" is a forecast too, usually with no evidence behind it.
+
+**For X:**
+
+> "Experts have been wrong before." On AI, yes: they were too slow. AI won maths olympiad gold 5 years before the typical expert expected, and 10 before the best forecasters did. And "it'll be fine" is a forecast too. What's yours based on?
+
+**Full answer:** ["Experts have been wrong before": the worst reason to ignore AI risk](/posts/2026-12-28-experts-have-been-wrong-before)
+
 ## "Hinton was wrong about radiologists."
 
-He was, and he's said he spoke too broadly. But that was a forecast about jobs. His warning about losing control of AI is a different claim, and it has to be answered on its own terms.
+He was. He was also right about neural networks when most of his field thought they were a dead end. And he used to think AI smarter than us was decades away. He's worried now because he found out he'd been too relaxed.
 
 **For X:**
 
-> Hinton got radiologists wrong, and he's said he spoke too broadly. But that was a forecast about jobs. His warning now is that we're building things smarter than us and don't know how to control them. One bad forecast doesn't answer that. So how would we control them?
+> Hinton was wrong about radiologists, and right about neural networks when most of his field wasn't. That's why we have this AI at all. Now he says we're building things smarter than us that we can't control. Which part of that is wrong?
 
-**Full answer:** ["Experts have been wrong before": why failed predictions don't settle AI risk](/posts/2026-12-28-experts-have-been-wrong-before#hinton-and-the-radiologists)
-
-## "Experts are always predicting doom, and it never happens."
-
-Plenty of doom forecasts have failed, so don't take an expert's word for it. But if nobody can predict disaster, nobody can predict that it will be fine either. You still have to look at the argument.
-
-**For X:**
-
-> If nobody can predict the future, nobody can predict that AI will be fine either. Failed doom forecasts mean don't take an expert's word for it. So check the argument. Which part is wrong: that we're building things smarter than us, or that we can't yet control them?
-
-**Full answer:** ["Experts have been wrong before": why failed predictions don't settle AI risk](/posts/2026-12-28-experts-have-been-wrong-before#doom-predictions-always-fail)
+**Full answer:** ["Experts have been wrong before": the worst reason to ignore AI risk](/posts/2026-12-28-experts-have-been-wrong-before)
 
 ## The whole argument
 
