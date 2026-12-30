@@ -55,13 +55,13 @@ That would dismiss any warning about anything. On AI, experts have mostly been w
 
 **For X:**
 
-> "Experts have been wrong before." On AI, yes: they were too slow. AI won maths olympiad gold 5 years before the typical expert expected, and 10 before the best forecasters did. And "it'll be fine" is a forecast too. What's yours based on?
+> "Experts have been wrong before." On AI, yes: they were too slow. AI hit maths olympiad gold level 5 years before the typical expert expected, and 10 before the best forecasters did. And "it'll be fine" is a forecast too. What's yours based on?
 
 **Full answer:** ["Experts have been wrong before": the worst reason to ignore AI risk](/posts/2026-12-28-experts-have-been-wrong-before)
 
 ## "Hinton was wrong about radiologists."
 
-He was. He was also right about neural networks when most of his field thought they were a dead end. And he used to think AI smarter than us was decades away. He's worried now because he found out he'd been too relaxed.
+He was. He was also right about neural networks when most of his field thought they were a dead end. And he used to think AI smarter than us was decades away. He's worried now because it came on so much faster than he expected. And he's warning against his own life's work.
 
 **For X:**
 
