@@ -46,6 +46,19 @@ Google adds that it has seen "a number of attempts to access, distill, or exfilt
 
 We found no later Google statement that answers these questions, as of 31 December.
 
+## What could "code" mean?
+
+Google doesn't define it. An AI model has two main parts:
+
+| Part | What it is | What a thief could do with it |
+|---|---|---|
+| **Code** | Software that describes the model's design and runs it, and perhaps the software that trains it | Learn how Google builds and runs Gemini. It won't produce answers without the weights |
+| **Weights** | A huge file of numbers, learned in training | With matching code and enough computers, perhaps run the model itself |
+
+*Our explanation of the usual meanings, not Google's.*
+
+In normal use "code" would not include the weights. But "copies of code from versions of" two models is an unusual phrase, and could be loose wording for either.
+
 ## Why the missing word matters
 
 The weights are the trained model itself: the numbers a lab spends a fortune to produce. Code alone won't run Gemini. Someone with the weights, matching code and enough computing power might be able to, on their own machines and outside Google's control.
@@ -56,7 +69,7 @@ Google also said in October how well protected its models are. The [safety repor
 
 ## Caveats
 
-- **Don't read the silence as an answer.** It is not evidence that the weights were stolen. Investigations often start with partial statements.
+- **The silence is notable, but it isn't proof.** Google specifically addresses customer, user and training data, and its other models. It doesn't do the same for these two models' weights, which would have been the most reassuring thing to say. It may not know yet, may be choosing its words for legal reasons, or may have bad news. We can't tell which.
 - Claims online that the weights can be downloaded are unconfirmed.
 
 ## Related
