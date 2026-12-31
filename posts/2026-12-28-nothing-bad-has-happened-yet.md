@@ -4,6 +4,8 @@ description: "AI hasn't caused a catastrophe, so what's the problem? With this k
 date: 2026-12-28
 authors: [rufus-pollock]
 tags: [ai-risk, warning-signs, misalignment, ai-safety, agents, epistemics]
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 AI keeps getting more powerful, hundreds of millions of people use it, and the world hasn't ended. People have been warning about this for years. So what's the problem?

@@ -4,6 +4,8 @@ original_date: 2026-12-29
 author: Google (Heather Adkins and Chris Betz)
 newsletter: weekly
 tags: [google, gemini, gemini-4-carbon, gemini-4-hydrogen, security, security-incident, model-weights, sec-filing, major-news]
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 # Google says an attacker stole code for two Gemini 4 models

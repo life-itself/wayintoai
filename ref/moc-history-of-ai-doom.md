@@ -2,6 +2,8 @@
 created: 2026-12-31
 author: Way Into AI
 tags: [moc, history, ai-risk, superintelligence, intelligence-explosion, takeover, self-replication, samuel-butler, alan-turing, norbert-wiener, ij-good, vernor-vinge, nick-bostrom, eliezer-yudkowsky]
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 # Machines taking over: a short history of the idea, 1863–2023

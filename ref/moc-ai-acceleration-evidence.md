@@ -5,6 +5,8 @@ tags: [moc, ai-progress, acceleration, evidence, data, charts, benchmarks, recur
 image: /assets/how-fast-is-ai-advancing-card.png
 featured: true
 newsletter: weekly
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 # How fast is AI advancing?

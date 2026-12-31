@@ -4,6 +4,8 @@ original_date: 2026-12-29
 author: Anonymous ("constantterm")
 newsletter: weekly
 tags: [ai, mathematics, langlands-program, number-theory, lean, formal-verification, riemann-hypothesis, fontaine-mazur, automorphic-forms, anonymous, andrew-sutherland, major-news]
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 # Someone has anonymously posted a proof of a huge part of the Langlands program

@@ -5,6 +5,8 @@ author: OpenAI
 tags: [ai, mathematics, openai, proofs, lean, formal-verification, birch-swinnerton-dyer, elliptic-curves, abelian-varieties, l-functions, number-theory]
 newsletter: weekly
 featured: true
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 # OpenAI proves the full Birch and Swinnerton-Dyer conjecture, six days after the rank part

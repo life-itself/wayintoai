@@ -3,6 +3,8 @@ created: 2026-12-31
 original_date: 2026-12-23
 author: Buck Shlegeris (Redwood Research)
 tags: [anthropic, metr, redwood-research, buck-shlegeris, sam-marks, alignment, misalignment, risk-report, chain-of-thought, model-7, transparency, ai-safety]
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 # Anthropic's public account of its alignment training was wrong, and a team lead there says so

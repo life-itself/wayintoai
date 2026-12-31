@@ -4,6 +4,8 @@ description: "The people who saw the danger of AI first bet on a technical fix a
 date: 2026-12-25
 authors: [rufus-pollock]
 tags: [ai-safety, alignment, ai-governance, pause, effective-altruism, rationalism, openai, anthropic]
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 When I first read Nick Bostrom's *Superintelligence*, one thing baffled me. He spends almost the whole book showing that a superintelligent AI would be extremely hard to control, and that we'd probably get only one try. Then, near the end, he waves away the obvious answer, which is to agree not to build it. The chances that we will all put the bomb down, he says, "seem almost negligible". He grants earlier that delay could help, but it never reaches his list of what to do. Work on control does.

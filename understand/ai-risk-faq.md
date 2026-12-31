@@ -5,6 +5,8 @@ created: 2026-12-27
 authors: [rufus-pollock]
 tags: [ai-risk, faq, ai-safety, alignment, p-doom]
 showToc: false
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 I keep having the same arguments about AI risk on X. So I'm writing up my answers here. Each one has a short version, which you're welcome to paste into a reply, and a link to the full essay with the evidence and the best objections.

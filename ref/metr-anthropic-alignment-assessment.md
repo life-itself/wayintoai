@@ -6,6 +6,8 @@ newsletter: weekly
 featured: true
 image: /assets/metr-anthropic-agent-ensembles-map.jpg
 tags: [metr, anthropic, ai-safety, alignment, misalignment, agents, multi-agent, agent-ensembles, agent-swarm, monitoring, oversight, recursive-self-improvement, chain-of-thought, evaluations, major-news]
+newsletter_sent: 2026-12-31
+newsletter_url: https://wayintoai.com/weekly/2026-w53
 ---
 
 # METR spent ten weeks inside Anthropic and mostly couldn't tell if its AI agents are aligned
