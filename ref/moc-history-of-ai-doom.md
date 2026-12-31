@@ -12,6 +12,8 @@ newsletter_url: https://wayintoai.com/weekly/2026-w53
 
 ## Timeline
 
+<picture><source media="(max-width: 640px)" srcset="/assets/machines-taking-over-timeline-tall-2026-12.png"><img src="/assets/machines-taking-over-timeline-wide-2026-12.png" alt="Timeline drawn to scale, 1863 to 2023: Samuel Butler, Karel Čapek, Alan Turing, I. J. Good, Vernor Vinge, and the 2023 statement on extinction risk" width="1600" height="900" style="width:100%;height:auto"></picture>
+
 | Year | Who | What they said |
 |---|---|---|
 | **1863** | Samuel Butler, [Darwin among the Machines](https://en.wikisource.org/wiki/Darwin_among_the_Machines) | Machines are evolving, and "we are ourselves creating our own successors". His remedy: destroy them all |
