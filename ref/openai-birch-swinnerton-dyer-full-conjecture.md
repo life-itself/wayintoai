@@ -13,7 +13,7 @@ OpenAI has published eight more papers from its internal model, dated 25 Decembe
 
 ![OpenAI's release notes for 25 December 2026, announcing the full Birch and Swinnerton-Dyer result](https://screenshotit.app/https://github.com/openai/math/blob/main/history.md)
 
-The main theorem comes with a Lean proof, which a computer can check. We have found no outside check of it yet.
+The main theorem comes with a Lean proof, which a computer can check. **Update (29 Dec 2026):** Andrew Sutherland of MIT has [checked it independently](https://math.mit.edu/~drew/full-bsd), and all 88 checks passed.
 
 > **Rufus's note (2026-12-27):**
 > Another massive maths result. It extends the 19 December one: we now have a full proof of Birch and Swinnerton-Dyer.
@@ -42,7 +42,7 @@ For the curve above, the rank is 2, so near s = 1 the L-function behaves like 0.
 | **Rank** | Elliptic curves over ℚ | Every abelian variety over every number field |
 | **Exact formula** | Left open in general over ℚ; proved over function fields | Every abelian variety over every number field |
 | **In Lean?** | Yes | Yes, both rows |
-| **Outside check of the Lean?** | Yes, [Andrew Sutherland (MIT)](https://math.mit.edu/~drew/openai-bsd/) and [Jack McCarthy](https://jackmccarthy.org/bsd-check) | None found by 27 December |
+| **Outside check of the Lean?** | Yes, [Andrew Sutherland (MIT)](https://math.mit.edu/~drew/openai-bsd/) and [Jack McCarthy](https://jackmccarthy.org/bsd-check) | Yes, [Sutherland](https://math.mit.edu/~drew/full-bsd), 29 December |
 
 *Sources: OpenAI's Lean notes for families [386](https://github.com/openai/math/blob/main/lean/docs/386.md) and [387](https://github.com/openai/math/blob/main/lean/docs/387.md), and the two checkers' pages.*
 
@@ -64,7 +64,7 @@ This ranks with the Riemann hypothesis among the great problems of number theory
 
 ## Caveats
 
-- **No outside check yet.** The checks by Sutherland and McCarthy cover the 19 December code only. Even a clean Lean check leaves people to confirm that the formal statement says what the conjecture says.
+- **The checks needed a fix.** For 9 of the 11 statements checked, including the main one, Sutherland had to apply two patches from OpenAI's authors, because Lean ran out of memory on the published version. And even a clean Lean check leaves people to confirm that the formal statement says what the conjecture says.
 - **No human review that we could find.** The eight papers run to 2,478 pages, on top of about 2,570 on 19 December.
 - **Twisted versions are only partly done.** For a refinement that uses extra symmetries (Artin twists), the papers claim the order of vanishing and the size of the leading coefficient. They leave its phase, its direction as a complex number, open in general. Lean covers only the order.
 - **One correction already.** OpenAI fixed a sentence in a proof in the 19 December paper on Tate–Shafarevich groups, which the new work uses. It says the theorem is unchanged.
