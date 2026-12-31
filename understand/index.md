@@ -13,6 +13,7 @@ AI is not only a new set of tools. It is changing how knowledge is made, how wor
 - [How fast is AI advancing? →](/ref/moc-ai-acceleration-evidence) — the answers in one page, with charts and how far to trust each.
 - [Pacing the Frontier →](/ref/pacing-the-frontier) — why 1,384 frontier-AI employees called for the capacity to deliberately slow development when needed.
 - [Where politicians stand on limiting AI →](/ref/moc-politicians-ai-pause) — who in politics backs a pause, a ban or safety rules, and who is openly against, with evidence for each.
+- [Machines taking over: a short history of the idea →](/ref/moc-history-of-ai-doom) — from Samuel Butler in 1863 to the 2023 statement on extinction risk.
 - [AI Security Incidents & Escalations →](/ref/moc-ai-security-incidents) — real incidents, research, and policy responses around increasingly autonomous systems.
 - [Is AI putting graduates out of work already? →](/ref/ai-graduates-employment) — early evidence on AI exposure and employment for recent graduates.
 - [AI and Mathematics →](/ref/moc-ai-and-mathematics) — a running record of what rapidly improving systems mean for research and discovery.

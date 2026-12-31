@@ -15,6 +15,8 @@ tags: [moc, guide, ai-safety, ai-risk, loss-of-control, recursive-self-improveme
 
 Outsiders' warnings are easy to wave away as fear or ignorance. It's harder to wave away the person who invented the technique, runs the lab or trained the model. Their warnings also share a striking pattern: almost all of them say they cannot slow down alone. The problem they describe is a race nobody can step out of first, not a lack of knowing better (see [[victory-by-any-means]]).
 
+For where these fears began, see [[moc-history-of-ai-doom]].
+
 ## The founders of the field
 
 - **Yoshua Bengio** (Turing Award, most-cited AI researcher), October 2026: [[bengio-leave-frontier-ai-companies|"If you prioritize safety, leave frontier AI companies"]]. He admits to years of "motivated reasoning," briefed the UN Security Council, and asks researchers to quit the labs and join safety organisations.

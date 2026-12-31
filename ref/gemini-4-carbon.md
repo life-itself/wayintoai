@@ -48,6 +48,7 @@ It is Google's clearest frontier entry this year. Like Opus 5.5 and GPT-6 Astra,
 
 ## Related
 
+- [[google-gemini-4-code-theft]]: code for this model was stolen in December 2026
 - [[moc-frontier-model-releases]]
 - [[moc-google-ai-releases]]
 - [[claude-opus-5-5]]

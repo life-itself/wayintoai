@@ -23,6 +23,7 @@ Google's fast, cheap Gemini 4 model, built for quick everyday execution or as th
 
 ## Related
 
+- [[google-gemini-4-code-theft]]: code for this model was stolen in December 2026
 - [[gemini-4-neon]]
 - [[gemini-4-carbon]]
 - [[moc-google-ai-releases]]

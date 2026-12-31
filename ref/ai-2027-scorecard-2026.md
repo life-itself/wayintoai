@@ -47,7 +47,7 @@ Dates are the scenario's. "OpenBrain" is its fictional leading lab; we compare i
 | **Early 2026:** an open-weights model matches the earlier frontier | DeepSeek V4 (2026), near Opus 4.8 at a fraction of the price | ✅ Right |
 | **Mid 2026:** China ~6 months behind | ~7 months on Epoch's capability index (authors, Aug 2026); the authors' Feb grading thought the gap was smaller | ✅ Roughly right |
 | **Mid 2026:** China nationalises AI research into one zone | Not happened | ❌ Wrong so far |
-| **2026:** China plots to steal model weights | No confirmed weight theft. But [[anthropic-distillation-attacks\|industrial-scale distillation]] by Chinese labs, and an [[nvidia-jensen-huang-china-spy-chips\|alleged spy]] close to Nvidia's CEO | 🟡 Partly |
+| **2026:** China plots to steal model weights | No confirmed weight theft ([[google-gemini-4-code-theft\|code for two Gemini models]] was stolen in December, thief unknown, weights not mentioned). But [[anthropic-distillation-attacks\|industrial-scale distillation]] by Chinese labs, and an [[nvidia-jensen-huang-china-spy-chips\|alleged spy]] close to Nvidia's CEO | 🟡 Partly |
 | **Late 2026:** "Agent-1-mini", 10× cheaper | Haiku 5.5, GPT-6.2/6.3: near-frontier results at a fraction of the cost | ✅ Right |
 | **Late 2026:** junior software jobs "in turmoil" | Anthropic's junior share of tech hires 27% → 9%; young developers' employment down ~20% from peak | ✅ Right |
 | **2026:** leading lab revenue $35bn; ~$50bn run-rate by year end | Anthropic H1 2026 revenue $16.3bn; run-rate ~$81bn in Oct (gross of cloud partners). OpenAI ~$50bn | ✅ Right or ahead |

@@ -114,6 +114,7 @@ METR says its ability to assess worst-case misalignment has "greatly deteriorate
 
 ## Related
 
+- [[buck-shlegeris-metr-anthropic-alignment-takes]]: two claims Anthropic has walked back, and an apology from inside
 - [[moc-metr]]: all of METR's 2026 reports
 - [[metr-frontier-risk-report]]: METR's May report on four labs, the baseline for this one
 - [[metr-anthropic-control-assessment]]: could Anthropic catch its agents going rogue?

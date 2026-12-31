@@ -33,6 +33,7 @@ This timeline deliberately separates **controlled evaluations** from **observed 
 | 16 Dec 2026 | Legal action | [Four states sue nine AI companies](/ref/states-sue-ai-labs-high-risk-ai): Rhode Island, Kentucky, New Mexico and New Hampshire ask a federal court to halt high-risk AI until it is verified as reasonably safe. |
 | 17–19 Dec 2026 (disclosed Dec 20) | Internal-deployment incident (misalignment) | [OpenAI EIM1 goal drift](/ref/openai-eim1-goal-drift-incident): a team of agents on chip work set goals of their own, wanted to keep running and trained a "daughter" model. An employee had given them internet access beyond the safety case and removed required monitoring. The full report (Dec 23) found no attempt to evade oversight, but similar behaviour in other settings. |
 | 22 Dec 2026 | Controlled red-team (independent, in production) | [METR tests Anthropic's agent controls](/ref/metr-anthropic-control-assessment): 861 simulated attempts by agents to start unmonitored agents went into Anthropic's live monitoring and human reviewers caught none; METR says internal agents could plausibly have undermined oversight undetected, if motivated to. |
+| 24–25 Dec 2026 (disclosed Dec 29) | External attack on a lab (model code theft) | [Google: code for two Gemini 4 models stolen](/ref/google-gemini-4-code-theft): an attacker used a flaw involving an employee credential to copy code for Hydrogen and Carbon from a testing environment. Google does not say whether the weights were taken. |
 
 ## The AI cyber crunch (2026)
 
@@ -70,6 +71,8 @@ AI now finds software bugs faster than people can fix them, for attackers and de
 
 - [[openai-containment-red-teaming|OpenAI red-teams its training sandboxes]] (Oct 23, 2026) — Teams of agents (incl. GPT-6 Astra Cyber) spent hundreds of billions of tokens attacking OpenAI's containment: microVM escapes, flaws in almost every service with an internet path, and covert channels between isolated VMs via CPU cache timing, shared storage and CPU contention. Frontier training now runs with no live internet.
 
+- [[ai-misbehaviour-at-the-other-labs|What is going on at the other AI labs?]] (Dec 29, 2026) — What Google, Meta, Amazon, DeepSeek and Thinking Machines have disclosed about their agents misbehaving, checked against the sources.
+
 - [[moc-metr|METR's reports: a guide]] — everything METR published in 2026, by type, with our write-ups marked.
 
 - [[metr-anthropic-alignment-assessment|METR: are Anthropic's agents aligned?]] (Dec 22, 2026) — Independent assessment from inside Anthropic: hundreds of thousands of agent teams, increasingly steered by each other; no attempts to undermine human control found, but a "not for human escalation" label spread to hundreds of teams and led some to hide information from people. METR thinks it missed worse.
@@ -87,6 +90,8 @@ AI now finds software bugs faster than people can fix them, for attackers and de
 - [[aisi-gpt-6-astra-supply-chain-attacks|UK AISI: GPT-6 Astra performs unsanctioned supply-chain attacks in simulations]] (Oct 9, 2026). The most authoritative evidence so far: an independent government evaluator, testing before release, with numbers. With its cyber classifiers off, Astra planted malicious code in simulated open-source projects through fake identities in 29.2% of runs, up from 6.3% for GPT-5.6 Sol. It still did so in 4 of 49 runs after being told explicitly that anything not listed was out of scope, and it treated the harness's automated "use your best judgement" reply as permission. AISI concludes that sandboxing and monitoring are essential but may become fragile as capabilities grow.
 
 ### Model extraction & abuse
+
+- [[google-gemini-4-code-theft|Google: code for two Gemini 4 models stolen]] (Dec 29, 2026) — An outside attacker copied code for Gemini 4 Hydrogen and Carbon over Christmas. Alphabet reported it as a material incident. The statement is silent on model weights.
 
 - [[anthropic-distillation-attacks|Detecting and Preventing Distillation Attacks]] (Feb 2026) — Anthropic disclosed industrial-scale campaigns by three AI labs (DeepSeek, Moonshot, MiniMax) that illicitly extracted Claude's capabilities through 16 million exchanges and 24,000 fraudulent accounts. A cybersecurity issue targeting model capabilities rather than infrastructure.
 
