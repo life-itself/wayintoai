@@ -71,6 +71,10 @@
     {
       "from": "/ref/ai-and-mathematics",
       "to": "/ref/moc-ai-and-mathematics"
+    },
+    {
+      "from": "/ref/china-ai-law-draft",
+      "to": "/ref/china-ai-law-2026"
     }
   ]
 }

@@ -38,7 +38,7 @@ France, Germany, Spain, Poland, Canada, Australia, Singapore, Türkiye and South
 
 ## China
 
-Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. His government went further two weeks later: a [[china-ai-law-draft|draft national AI law]] would make developers guard against extreme risks such as loss of control, and let the state interrupt AI systems in an emergency. It is not a pause, and not yet law. In September, China and the US agreed to open [a channel for AI incidents](https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says). See [[politicians-ai-world|the rest of the world]].
+Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. His government went further two weeks later: a [[china-ai-law-2026|draft national AI law]] would make developers guard against extreme risks such as loss of control, and let the state interrupt AI systems in an emergency. It is not a pause, and not yet law. In September, China and the US agreed to open [a channel for AI incidents](https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says). See [[politicians-ai-world|the rest of the world]].
 
 ## United States
 

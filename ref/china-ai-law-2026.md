@@ -1,5 +1,5 @@
 ---
-title: "China's draft AI law: summary and full English translation"
+title: "China's AI Law (2026)"
 description: "China's first national AI law, in draft: what it would do about extreme risks, critical AI, emergency powers, open source and foreign restrictions, with a full English translation and the Chinese text."
 created: 2027-01-01
 original_date: 2026-12-31
@@ -8,7 +8,7 @@ tags: [ai-policy, china, regulation, legislation, extreme-risks, loss-of-control
 newsletter: weekly
 ---
 
-# China's draft AI law: summary and full English translation
+# China's AI Law (2026)
 
 On 31 December 2026 China published a draft national Artificial Intelligence Law (人工智能法). It would make AI developers guard against loss of control, weapons proliferation and autonomous cyberattacks. It is a draft, not yet law: public comment runs until 29 January 2027.
 
