@@ -34,5 +34,6 @@ This is AI doing the part of science usually reserved for the scientist: choosin
 
 ## See also
 
+- [[moc-ai-and-physics]]
 - [[moc-ai-and-mathematics]]
 - [[openai-navier-stokes-millennium-proof]]

@@ -13,6 +13,8 @@ On 26 October 2026 OpenAI announced three new results from its internal models, 
 
 ![OpenAI: Working with academic communities to build scientific understanding](https://screenshotit.app/https://openai.com/index/building-scientific-understanding-with-academic-communities/)
 
+**Update (1 Jan 2027):** in November the expert committee accepted the Yang–Mills proof and released it: the Lean code on 10 November, the written proof on 25 November ([Quanta](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209)). It shows such a theory exists, not that it is unique over long distances, and the mass gap is still open. More in [[moc-ai-and-physics]].
+
 ## Links
 
 - **Announcement**: [Working with academic communities to build scientific understanding](https://openai.com/index/building-scientific-understanding-with-academic-communities/) (OpenAI, 26 Oct 2026)
@@ -44,4 +46,5 @@ After the credit fights over [[openai-navier-stokes-millennium-proof|Navier–St
 
 - [[openai-math-results-release]]: the 7 October bulk release of 719 papers
 - [[openai-navier-stokes-millennium-proof]]
+- [[moc-ai-and-physics]]
 - [[moc-ai-and-mathematics]]

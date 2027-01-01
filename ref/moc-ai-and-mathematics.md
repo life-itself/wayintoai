@@ -48,6 +48,7 @@ These are not AI "solving math" in the sense of finding entirely new branches or
 
 ## See also
 
+- [[moc-ai-and-physics]] — AI's results in physics
 - [[moc-openai-mathematics]] — OpenAI's releases in order, with a timeline
 - [[moc-ai-and-humanities]] — the same pattern reaching history and literature
 - [[ai-is-rewriting-mathematics]] — Nofil's Substack timeline and commentary

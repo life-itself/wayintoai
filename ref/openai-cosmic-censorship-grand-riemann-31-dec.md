@@ -96,6 +96,7 @@ The two differ. Buckmaster and Alpöge's numerical check sits outside their Lean
 
 ## See also
 
+- [[moc-ai-and-physics]]: what AI has found in physics, including an October claim about censorship near black holes
 - [[moc-openai-mathematics]]: every OpenAI maths release, with a timeline
 - [[moc-ai-and-mathematics]]: the wider record, across all labs
 - [[anonymous-langlands-gln-lean-proof]]

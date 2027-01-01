@@ -45,6 +45,7 @@ A Lean pass shows the proof follows. Experts still have to confirm that the form
 
 ## Related
 
+- [[moc-ai-and-physics]]: the physics results, from all labs
 - [[moc-ai-and-mathematics]]: all labs
 - [[riemann-hypothesis-proved]]: Anthropic's Riemann proof
 - [[tao-fields-medalists-ai-mathematics-declaration]]: 25 Fields Medallists object
