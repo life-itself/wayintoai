@@ -84,6 +84,20 @@ Each premise: **box label**, then the full claim, then *the evidence and how str
 | Governance works | P13, C5 | Compute is trackable and concentrated, so treaties and controls can slow a race, as with nuclear weapons. |
 | Slow takeoff, warnings heeded | P3, P14 | Change is gradual, failures come small and visible first, and societies do respond to clear harm. |
 
+### Common objections, and where they land
+
+Short answers to each are in the [AI risk FAQ](/understand/ai-risk-faq).
+
+| What people say | Where it lands |
+|---|---|
+| ["It's just a stochastic parrot"](/posts/2027-01-01-its-just-a-stochastic-parrot) | A (P2, and so C1) and B (C2, though "as if" already allows for it) |
+| ["Can't we just prove AI is safe?"](/posts/2026-12-27-cant-we-just-prove-ai-is-safe) | C (P7, P9 and C3) |
+| ["If we don't build it, China will"](/posts/2026-12-27-if-we-dont-build-it-china-will) | E: accepts the race (P13) and uses it as a reason not to stop |
+| ["Nothing bad has happened yet"](/posts/2026-12-28-nothing-bad-has-happened-yet) | The conclusion (F), not a step. The warning signs that answer it bear on B and C |
+| ["It's unfalsifiable"](/posts/2026-12-15-you-can-reason-about-what-you-cant-test) | No single step: it objects to the whole form of argument |
+| ["Experts have been wrong before"](/posts/2026-12-28-experts-have-been-wrong-before) | No step: it attacks the people making the argument |
+| ["Hinton was wrong about radiologists"](/posts/2026-12-28-experts-have-been-wrong-before) | No step: it attacks one person making the argument |
+
 ## Other routes to catastrophe
 
 The map covers loss of control only. Even if alignment were solved, AI could still go badly through:
