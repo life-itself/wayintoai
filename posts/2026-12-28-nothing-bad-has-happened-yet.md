@@ -23,8 +23,6 @@ A man jumps off a tall building. As he passes each floor he says: "So far, so go
 >
 > Share: [X](https://x.com/intent/post?text=A%20man%20falls%20past%20each%20floor%20of%20a%20tall%20building%3A%20%22So%20far%2C%20so%20good.%22%20%22Nothing%20bad%20has%20happened%20yet%22%20is%20what%20you%27d%20see%20right%20up%20until%20it%20does.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-nothing-bad-has-happened-yet) · [Bluesky](https://bsky.app/intent/compose?text=A%20man%20falls%20past%20each%20floor%20of%20a%20tall%20building%3A%20%22So%20far%2C%20so%20good.%22%20%22Nothing%20bad%20has%20happened%20yet%22%20is%20what%20you%27d%20see%20right%20up%20until%20it%20does.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-nothing-bad-has-happened-yet) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-nothing-bad-has-happened-yet)
 
-There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
-
 ## What the argument gets right
 
 A track record does count for something. If people predict disaster and it keeps not coming, you should trust them a bit less. And most AI, most of the time, does what it's asked. I use it all day.

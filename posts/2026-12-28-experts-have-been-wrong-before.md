@@ -26,8 +26,6 @@ Try it on anything else. Your doctor says the lump needs to come out: doctors ha
 >
 > Share: [X](https://x.com/intent/post?text=%22Experts%20have%20been%20wrong%20before.%22%20On%20AI%2C%20yes%3A%20they%20were%20too%20slow.%20And%20%22it%27ll%20be%20fine%22%20is%20a%20forecast%20too.%20What%27s%20yours%20based%20on%3F&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [Bluesky](https://bsky.app/intent/compose?text=%22Experts%20have%20been%20wrong%20before.%22%20On%20AI%2C%20yes%3A%20they%20were%20too%20slow.%20And%20%22it%27ll%20be%20fine%22%20is%20a%20forecast%20too.%20What%27s%20yours%20based%20on%3F%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before)
 
-There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
-
 ## Why listen to Hinton?
 
 There's a purist reply to all this: never mind who said it, look at the argument.
@@ -45,9 +43,9 @@ None of that makes him right. And his mistake about radiologists is a good reaso
 If four in ten aircraft engineers gave your plane at least a one in ten chance of crashing, you wouldn't say that engineers have been wrong before. You'd get off.
 
 > [!pullquote]
-> Hinton was wrong about radiologists, and right about neural networks when most of his field wasn't. Now he says we're building things smarter than us that we can't control. Which part of that is wrong?
+> If four in ten aircraft engineers gave your plane at least a one in ten chance of crashing, you wouldn't say that engineers have been wrong before. You'd get off.
 >
-> Share: [X](https://x.com/intent/post?text=Hinton%20was%20wrong%20about%20radiologists%2C%20and%20right%20about%20neural%20networks%20when%20most%20of%20his%20field%20wasn%27t.%20Now%20he%20says%20we%27re%20building%20things%20smarter%20than%20us%20that%20we%20can%27t%20control.%20Which%20part%20of%20that%20is%20wrong%3F&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [Bluesky](https://bsky.app/intent/compose?text=Hinton%20was%20wrong%20about%20radiologists%2C%20and%20right%20about%20neural%20networks%20when%20most%20of%20his%20field%20wasn%27t.%20Now%20he%20says%20we%27re%20building%20things%20smarter%20than%20us%20that%20we%20can%27t%20control.%20Which%20part%20of%20that%20is%20wrong%3F%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before)
+> Share: [X](https://x.com/intent/post?text=If%20four%20in%20ten%20aircraft%20engineers%20gave%20your%20plane%20at%20least%20a%20one%20in%20ten%20chance%20of%20crashing%2C%20you%20wouldn%27t%20say%20that%20engineers%20have%20been%20wrong%20before.%20You%27d%20get%20off.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [Bluesky](https://bsky.app/intent/compose?text=If%20four%20in%20ten%20aircraft%20engineers%20gave%20your%20plane%20at%20least%20a%20one%20in%20ten%20chance%20of%20crashing%2C%20you%20wouldn%27t%20say%20that%20engineers%20have%20been%20wrong%20before.%20You%27d%20get%20off.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before)
 
 ## This isn't fortune-telling
 
@@ -109,6 +107,11 @@ Which brings us to the radiologists. In 2016 Hinton said AI would do better than
 Look at what those brakes were: a regulator that has to approve it, an insurer that can refuse to cover it, and a doctor who gets sued if it's wrong. The companies racing to build superintelligence face nothing that strong. The EU has [safety duties](https://digital-strategy.ec.europa.eu/en/faqs/guidelines-obligations-general-purpose-ai-providers) for the makers of the biggest models. But nobody has to be shown that a system can be controlled before it is built. If radiology shows anything, it shows what we're missing.
 
 And on the question that matters here, Hinton was too slow. He used to think that AI smarter than people was ["30 to 50 years or even longer away"](https://en.wikipedia.org/wiki/Geoffrey_Hinton). He changed his mind because it came on so much faster than he expected. So his warning today comes from finding out that he'd been *too relaxed*. The people who quote radiologists at him never mention that one.
+
+> [!pullquote]
+> Hinton was wrong about radiologists, and right about neural networks when most of his field wasn't. Now he says we're building things smarter than us that we can't control. Which part of that is wrong?
+>
+> Share: [X](https://x.com/intent/post?text=Hinton%20was%20wrong%20about%20radiologists%2C%20and%20right%20about%20neural%20networks%20when%20most%20of%20his%20field%20wasn%27t.%20Now%20he%20says%20we%27re%20building%20things%20smarter%20than%20us%20that%20we%20can%27t%20control.%20Which%20part%20of%20that%20is%20wrong%3F&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [Bluesky](https://bsky.app/intent/compose?text=Hinton%20was%20wrong%20about%20radiologists%2C%20and%20right%20about%20neural%20networks%20when%20most%20of%20his%20field%20wasn%27t.%20Now%20he%20says%20we%27re%20building%20things%20smarter%20than%20us%20that%20we%20can%27t%20control.%20Which%20part%20of%20that%20is%20wrong%3F%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before)
 
 Even the people sounding the alarm didn't see it all coming. [AI 2027](/ref/ai-2027-scorecard-2026) was the most famous alarming forecast of 2025. Its technical predictions have mostly held up. But it said nothing about AI solving the great open problems of mathematics. This year, by our count, AI [helped to solve 52 of the 100 most-studied](/ref/maths-top-100), including the Riemann hypothesis, which had stood for 167 years. (Not all the proofs have been checked by outsiders yet. [Riemann's has](/ref/riemann-hypothesis-proved).)
 

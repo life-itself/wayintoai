@@ -27,8 +27,6 @@ Hasbun only makes the first part. He doesn't say AI is harmless. But other peopl
 >
 > Share: [X](https://x.com/intent/post?text=An%20echo%20only%20gives%20back%20what%20you%20shouted.%20In%20November%20an%20AI%20helped%20prove%20the%20Riemann%20Hypothesis%2C%20unsolved%20for%20167%20years.%20Who%20shouted%20that%3F&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2027-01-01-its-just-a-stochastic-parrot) · [Bluesky](https://bsky.app/intent/compose?text=An%20echo%20only%20gives%20back%20what%20you%20shouted.%20In%20November%20an%20AI%20helped%20prove%20the%20Riemann%20Hypothesis%2C%20unsolved%20for%20167%20years.%20Who%20shouted%20that%3F%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2027-01-01-its-just-a-stochastic-parrot) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2027-01-01-its-just-a-stochastic-parrot)
 
-There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
-
 ## The best case for the parrot
 
 The phrase comes from a [2021 paper](https://doi.org/10.1145/3442188.3445922) by Emily Bender, Timnit Gebru and colleagues. A language model, they wrote, is a system for "haphazardly stitching together" bits of language it has seen, "according to probabilistic information about how they combine, but without any reference to meaning: a stochastic parrot".

@@ -105,8 +105,6 @@ Calling it unfalsifiable holds it to a standard no forecast of a one-off catastr
 >
 > Share: [X](https://x.com/intent/post?text=%22You%20can%27t%20falsify%20it%22%20is%20true%20of%20the%20whole%20and%20false%20of%20the%20parts.%20We%20have%20one%20climate%20and%20no%20spare%20to%20test%20on%2C%20so%20we%20test%20each%20step%20of%20the%20argument.%20Same%20with%20AI.%20Argue%20with%20the%20steps.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-15-you-can-reason-about-what-you-cant-test) · [Bluesky](https://bsky.app/intent/compose?text=%22You%20can%27t%20falsify%20it%22%20is%20true%20of%20the%20whole%20and%20false%20of%20the%20parts.%20We%20have%20one%20climate%20and%20no%20spare%20to%20test%20on%2C%20so%20we%20test%20each%20step%20of%20the%20argument.%20Same%20with%20AI.%20Argue%20with%20the%20steps.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-15-you-can-reason-about-what-you-cant-test) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-15-you-can-reason-about-what-you-cant-test)
 
-There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
-
 ## Appendix: Saxe's data
 
 Saxe's post is real evidence, and worth taking seriously. He built a ledger of 217 public agent incidents and 619 published test results. He is open that the uncertainty is wide. It's exactly the kind of evidence the "unfalsifiable" framing says can't exist. But I don't think it shows what he says it does, for three reasons.

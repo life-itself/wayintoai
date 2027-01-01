@@ -22,8 +22,6 @@ It's the best argument against a pause, and it's half right.
 >
 > Share: [X](https://x.com/intent/post?text=%22If%20we%20don%27t%20build%20it%2C%20China%20will%22%20is%20a%20reason%20not%20to%20stop%20alone.%20It%27s%20no%20reason%20not%20to%20stop%20together.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-if-we-dont-build-it-china-will) · [Bluesky](https://bsky.app/intent/compose?text=%22If%20we%20don%27t%20build%20it%2C%20China%20will%22%20is%20a%20reason%20not%20to%20stop%20alone.%20It%27s%20no%20reason%20not%20to%20stop%20together.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-if-we-dont-build-it-china-will) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-if-we-dont-build-it-china-will)
 
-There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
-
 ## What the argument gets right
 
 If one lab pauses, the others carry on. If the US pauses and China doesn't, China catches up and then leads. So each keeps going, including people who think it's dangerous. Anthropic [dropped its promise to pause](/posts/2026-12-25-how-ai-safety-became-a-reason-to-go-faster) this year on roughly those grounds.

@@ -27,8 +27,6 @@ So alignment, the work of making AI reliably do what we want, can't be the plan.
 >
 > Share: [X](https://x.com/intent/post?text=We%20get%20one%20try%20at%20superintelligence%2C%20so%20alignment%20has%20to%20work%20first%20time.%20We%20rarely%20manage%20that%20even%20with%20ordinary%20software%2C%20and%20nobody%20can%20read%20what%20an%20AI%20is%20aiming%20at.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-cant-we-just-prove-ai-is-safe) · [Bluesky](https://bsky.app/intent/compose?text=We%20get%20one%20try%20at%20superintelligence%2C%20so%20alignment%20has%20to%20work%20first%20time.%20We%20rarely%20manage%20that%20even%20with%20ordinary%20software%2C%20and%20nobody%20can%20read%20what%20an%20AI%20is%20aiming%20at.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-cant-we-just-prove-ai-is-safe) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-cant-we-just-prove-ai-is-safe)
 
-There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
-
 ## One try
 
 Most of what we have made safe, we made safe by failing. In 1999 NASA lost the Mars Climate Orbiter because one team's software used imperial units and another's expected metric. It was an expensive embarrassment. NASA found the mistake, and later missions got to Mars.
