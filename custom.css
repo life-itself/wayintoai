@@ -62,6 +62,12 @@ body { background: var(--color-background); }
 .rendered-mdx:not(.is-plain) a { color: var(--color-accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 .rendered-mdx:not(.is-plain) a:hover { text-decoration-thickness: 2px; }
 .rendered-mdx:not(.is-plain) blockquote { border-left: 2px solid var(--color-accent); color: inherit; font-style: italic; }
+/* Pull quote: > [!pullquote]. Large type between hairlines, so it never reads as a
+   quotation from someone else. The last paragraph holds the share links. */
+.rendered-mdx:not(.is-plain) [data-callout-type="pullquote"] { background: none; border: 0; border-block: 1px solid var(--site-rule); border-top: 2px solid var(--color-accent); border-radius: 0; margin-block: 2.5rem; padding: 1.25rem 0 1rem; }
+.rendered-mdx:not(.is-plain) [data-callout-type="pullquote"] > [data-callout-title] { display: none; }
+.rendered-mdx:not(.is-plain) [data-callout-type="pullquote"] > [data-callout-body] > p { font-size: clamp(1.35rem, 1.1rem + 1.2vw, 1.7rem); line-height: 1.35; margin: 0; text-wrap: pretty; }
+.rendered-mdx:not(.is-plain) [data-callout-type="pullquote"] > [data-callout-body] > p:last-child:not(:first-child) { color: var(--site-muted); font-family: var(--wai-mono); font-size: 0.78rem; line-height: 1.6; margin-top: 1rem; }
 .rendered-mdx:not(.is-plain) hr { border-color: var(--site-rule); }
 .rendered-mdx:not(.is-plain) :where(code, pre, kbd) { font-family: var(--wai-mono); }
 .rendered-mdx:not(.is-plain) :where(table) { font-family: var(--wai-mono); font-size: 0.85rem; }

@@ -21,15 +21,12 @@ Try it on anything else. Your doctor says the lump needs to come out: doctors ha
 5. **On AI, experts have mostly been wrong in one direction: too slow.** That's a reason to worry more.
 6. **"It'll be fine" is a forecast too.** It needs evidence as much as the warning does, and it usually comes with none.
 
-**For X, on failed predictions of doom:**
+> [!pullquote]
+> "Experts have been wrong before." On AI, yes: they were too slow. And "it'll be fine" is a forecast too. What's yours based on?
+>
+> Share: [X](https://x.com/intent/post?text=%22Experts%20have%20been%20wrong%20before.%22%20On%20AI%2C%20yes%3A%20they%20were%20too%20slow.%20And%20%22it%27ll%20be%20fine%22%20is%20a%20forecast%20too.%20What%27s%20yours%20based%20on%3F&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [Bluesky](https://bsky.app/intent/compose?text=%22Experts%20have%20been%20wrong%20before.%22%20On%20AI%2C%20yes%3A%20they%20were%20too%20slow.%20And%20%22it%27ll%20be%20fine%22%20is%20a%20forecast%20too.%20What%27s%20yours%20based%20on%3F%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before)
 
-> "Experts have been wrong before." On AI, yes: they were too slow. AI hit maths olympiad gold level 5 years before the typical expert expected, and 10 before the best forecasters did. And "it'll be fine" is a forecast too. What's yours based on?
-
-**For X, on Hinton and radiologists:**
-
-> Hinton was wrong about radiologists, and right about neural networks when most of his field wasn't. That's why we have this AI at all. Now he says we're building things smarter than us that we can't control. Which part of that is wrong?
-
-More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
 
 ## Why listen to Hinton?
 
@@ -46,6 +43,11 @@ None of that makes him right. And his mistake about radiologists is a good reaso
 **And it isn't only him.** In 2023 the heads of OpenAI, Google DeepMind and Anthropic, with more than 100 professors of AI, [signed a statement](https://en.wikipedia.org/wiki/Statement_on_AI_Risk) putting the risk of extinction from AI alongside pandemics and nuclear war. When 2,778 AI researchers were surveyed that year, [between 38% and 51%](https://arxiv.org/abs/2401.02843), depending on how they were asked, gave at least a one in ten chance to outcomes as bad as human extinction. Experts do disagree about this, and as a group they are [more hopeful about AI](/ref/experts-vs-public-ai) than the public. That makes the number more striking, not less. These are people who like the technology.
 
 If four in ten aircraft engineers gave your plane at least a one in ten chance of crashing, you wouldn't say that engineers have been wrong before. You'd get off.
+
+> [!pullquote]
+> Hinton was wrong about radiologists, and right about neural networks when most of his field wasn't. Now he says we're building things smarter than us that we can't control. Which part of that is wrong?
+>
+> Share: [X](https://x.com/intent/post?text=Hinton%20was%20wrong%20about%20radiologists%2C%20and%20right%20about%20neural%20networks%20when%20most%20of%20his%20field%20wasn%27t.%20Now%20he%20says%20we%27re%20building%20things%20smarter%20than%20us%20that%20we%20can%27t%20control.%20Which%20part%20of%20that%20is%20wrong%3F&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [Bluesky](https://bsky.app/intent/compose?text=Hinton%20was%20wrong%20about%20radiologists%2C%20and%20right%20about%20neural%20networks%20when%20most%20of%20his%20field%20wasn%27t.%20Now%20he%20says%20we%27re%20building%20things%20smarter%20than%20us%20that%20we%20can%27t%20control.%20Which%20part%20of%20that%20is%20wrong%3F%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-experts-have-been-wrong-before)
 
 ## This isn't fortune-telling
 

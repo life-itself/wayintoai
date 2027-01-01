@@ -18,11 +18,12 @@ It's a good image, and the thought behind it is very common: AI is a "stochastic
 2. **Learning from patterns doesn't make you a parrot.** Children learn from patterns too, and then say things of their own.
 3. **For AI risk, what counts is what it can do.** If not understanding holds AI back, that will show up in what it can't do. So look there.
 
-**For X:**
+> [!pullquote]
+> An echo only gives back what you shouted. In November an AI helped prove the Riemann Hypothesis, unsolved for 167 years. Who shouted that?
+>
+> Share: [X](https://x.com/intent/post?text=An%20echo%20only%20gives%20back%20what%20you%20shouted.%20In%20November%20an%20AI%20helped%20prove%20the%20Riemann%20Hypothesis%2C%20unsolved%20for%20167%20years.%20Who%20shouted%20that%3F&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2027-01-01-its-just-a-stochastic-parrot) · [Bluesky](https://bsky.app/intent/compose?text=An%20echo%20only%20gives%20back%20what%20you%20shouted.%20In%20November%20an%20AI%20helped%20prove%20the%20Riemann%20Hypothesis%2C%20unsolved%20for%20167%20years.%20Who%20shouted%20that%3F%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2027-01-01-its-just-a-stochastic-parrot) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2027-01-01-its-just-a-stochastic-parrot)
 
-> An echo only gives back what you shouted. In November an AI helped prove the Riemann Hypothesis, unsolved for 167 years. Who shouted that? Call it a parrot if you like. The case for AI risk is about what it can do, and it doesn't need to understand anything to do it.
-
-More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
 
 ## The best case for the parrot
 

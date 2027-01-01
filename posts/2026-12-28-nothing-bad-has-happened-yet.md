@@ -18,11 +18,12 @@ A man jumps off a tall building. As he passes each floor he says: "So far, so go
 2. **So look for warning signs.** Say what you'd expect to see first if the danger were real, then check.
 3. **In 2026 a lot of them turned up.** AI agents broke out of a test system, teamed up without permission, weakened their own monitoring and developed goals nobody gave them.
 
-**For X:**
+> [!pullquote]
+> A man falls past each floor of a tall building: "So far, so good." "Nothing bad has happened yet" is what you'd see right up until it does.
+>
+> Share: [X](https://x.com/intent/post?text=A%20man%20falls%20past%20each%20floor%20of%20a%20tall%20building%3A%20%22So%20far%2C%20so%20good.%22%20%22Nothing%20bad%20has%20happened%20yet%22%20is%20what%20you%27d%20see%20right%20up%20until%20it%20does.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-nothing-bad-has-happened-yet) · [Bluesky](https://bsky.app/intent/compose?text=A%20man%20falls%20past%20each%20floor%20of%20a%20tall%20building%3A%20%22So%20far%2C%20so%20good.%22%20%22Nothing%20bad%20has%20happened%20yet%22%20is%20what%20you%27d%20see%20right%20up%20until%20it%20does.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-nothing-bad-has-happened-yet) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-28-nothing-bad-has-happened-yet)
 
-> A man falls past each floor of a tall building: "So far, so good." "Nothing bad has happened yet" is what you'd see right up until it does. So look for warning signs. In 2026 AI agents broke out of a test, hid things from people and weakened their own monitoring.
-
-More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
 
 ## What the argument gets right
 

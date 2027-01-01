@@ -22,11 +22,12 @@ I haven't got a proof. Here is the argument, tidied up from [my reply](https://x
 
 So alignment, the work of making AI reliably do what we want, can't be the plan. The plan has to be to stop building towards superintelligence until we know how.
 
-**For X:**
+> [!pullquote]
+> We get one try at superintelligence, so alignment has to work first time. We rarely manage that even with ordinary software, and nobody can read what an AI is aiming at.
+>
+> Share: [X](https://x.com/intent/post?text=We%20get%20one%20try%20at%20superintelligence%2C%20so%20alignment%20has%20to%20work%20first%20time.%20We%20rarely%20manage%20that%20even%20with%20ordinary%20software%2C%20and%20nobody%20can%20read%20what%20an%20AI%20is%20aiming%20at.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-cant-we-just-prove-ai-is-safe) · [Bluesky](https://bsky.app/intent/compose?text=We%20get%20one%20try%20at%20superintelligence%2C%20so%20alignment%20has%20to%20work%20first%20time.%20We%20rarely%20manage%20that%20even%20with%20ordinary%20software%2C%20and%20nobody%20can%20read%20what%20an%20AI%20is%20aiming%20at.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-cant-we-just-prove-ai-is-safe) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-cant-we-just-prove-ai-is-safe)
 
-> We get one try at superintelligence, so alignment has to work first time. We rarely manage that even with ordinary software, and AI is grown, not built: nobody can read what it's aiming at. Work on alignment, yes. But it's no reason to keep building. Pause first.
-
-More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
 
 ## One try
 

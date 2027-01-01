@@ -100,11 +100,12 @@ The better answer is the one Narayanan half gives: build the continuous measures
 
 Calling it unfalsifiable holds it to a standard no forecast of a one-off catastrophe could meet, then blames it for failing. Argue with the links, not with the idea that there can be links.
 
-**For X:**
+> [!pullquote]
+> "You can't falsify it" is true of the whole and false of the parts. We have one climate and no spare to test on, so we test each step of the argument. Same with AI. Argue with the steps.
+>
+> Share: [X](https://x.com/intent/post?text=%22You%20can%27t%20falsify%20it%22%20is%20true%20of%20the%20whole%20and%20false%20of%20the%20parts.%20We%20have%20one%20climate%20and%20no%20spare%20to%20test%20on%2C%20so%20we%20test%20each%20step%20of%20the%20argument.%20Same%20with%20AI.%20Argue%20with%20the%20steps.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-15-you-can-reason-about-what-you-cant-test) · [Bluesky](https://bsky.app/intent/compose?text=%22You%20can%27t%20falsify%20it%22%20is%20true%20of%20the%20whole%20and%20false%20of%20the%20parts.%20We%20have%20one%20climate%20and%20no%20spare%20to%20test%20on%2C%20so%20we%20test%20each%20step%20of%20the%20argument.%20Same%20with%20AI.%20Argue%20with%20the%20steps.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-15-you-can-reason-about-what-you-cant-test) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-15-you-can-reason-about-what-you-cant-test)
 
-> "You can't falsify it" is true of the whole and false of the parts. We have one climate and no spare to test on, so we test each step of the argument. Same with AI. "Aliens might land" has no evidence for any step. AI does: we're building and measuring it. Argue with the steps.
-
-More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
 
 ## Appendix: Saxe's data
 

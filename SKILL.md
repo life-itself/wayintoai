@@ -263,6 +263,8 @@ of Gmail (2M emails, 150K attachments) in a single Go binary.
 - Reference entries: comprehensive but organized
 - Use headers to break up long content
 
+**Essays:** keep them short, and use the `[!pullquote]` callout with share links for pull quotes: [docs/essays.md](docs/essays.md).
+
 **Paragraphs, numbers and charts** (posts and refs): follow [docs/numbers-and-charts.md](docs/numbers-and-charts.md).
 - Paragraphs of at most about 60 words; break where the thought turns.
 - Three or more comparable figures go in a small Markdown table with a source caption, not a sentence.

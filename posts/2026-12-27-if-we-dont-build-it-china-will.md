@@ -17,11 +17,12 @@ It's the best argument against a pause, and it's half right.
 3. **They don't need to trust each other.** They need to be able to check. That's hard but possible, because the biggest AI systems need huge data centres full of chips that very few companies can make.
 4. **Winning is no prize if nobody can control what they've built.** That is as true in Beijing as in Washington.
 
-**For X:**
+> [!pullquote]
+> "If we don't build it, China will" is a reason not to stop alone. It's no reason not to stop together.
+>
+> Share: [X](https://x.com/intent/post?text=%22If%20we%20don%27t%20build%20it%2C%20China%20will%22%20is%20a%20reason%20not%20to%20stop%20alone.%20It%27s%20no%20reason%20not%20to%20stop%20together.&url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-if-we-dont-build-it-china-will) · [Bluesky](https://bsky.app/intent/compose?text=%22If%20we%20don%27t%20build%20it%2C%20China%20will%22%20is%20a%20reason%20not%20to%20stop%20alone.%20It%27s%20no%20reason%20not%20to%20stop%20together.%20https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-if-we-dont-build-it-china-will) · [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwayintoai.com%2Fposts%2F2026-12-27-if-we-dont-build-it-china-will)
 
-> "If we don't build it, China will" is a reason not to stop alone. It's no reason not to stop together. If nobody can control it, it doesn't matter who gets there first. The US and USSR didn't trust each other either. They made deals they could check. We can do that with AI.
-
-More short answers like this are in the [AI risk FAQ](/understand/ai-risk-faq).
+There's a version to paste into a reply on X in the [AI risk FAQ](/understand/ai-risk-faq).
 
 ## What the argument gets right
 
