@@ -12,7 +12,7 @@ newsletter_url: https://wayintoai.com/weekly/2026-w53
 
 ## Timeline
 
-<picture><source media="(max-width: 640px)" srcset="/assets/machines-taking-over-timeline-tall-2026-12.png"><img src="/assets/machines-taking-over-timeline-wide-2026-12.png" alt="Timeline drawn to scale, 1863 to 2023: Samuel Butler, Karel Čapek, Alan Turing, I. J. Good, Vernor Vinge, and the 2023 statement on extinction risk" width="1600" height="900" style="width:100%;height:auto"></picture>
+<picture><source media="(max-width: 640px)" srcset="/assets/machines-taking-over-timeline-tall-2026-12.png"><img src="/assets/machines-taking-over-timeline-wide-2027-01.png" alt="Timeline, 1863 to 2023, with the long gaps shortened: Samuel Butler, Erewhon, Karel Čapek, Alan Turing, Norbert Wiener, I. J. Good, Vernor Vinge, Steve Omohundro, Nick Bostrom, and the 2023 statement on extinction risk" width="2000" height="1125" style="width:100%;height:auto"></picture>
 
 | Year | Who | What they said |
 |---|---|---|
@@ -32,6 +32,12 @@ newsletter_url: https://wayintoai.com/weekly/2026-w53
 | **2023** | [Statement on AI Risk](https://aistatement.com/), signed by Hinton, Bengio and AI company leaders | "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war" |
 
 *A selection, not a full history. See [sources](#what-we-checked).*
+
+### Top-down version
+
+The same ten, with the years drawn to scale. Copy and share either one.
+
+![Top-down timeline drawn to scale, 1863 to 2023, with the same ten entries](/assets/machines-taking-over-timeline-tall-2026-12.png)
 
 ## The ideas, and where they come from
 
