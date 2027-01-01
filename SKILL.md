@@ -123,6 +123,8 @@ Borrow the shape, not the sirens or "broke Einstein's universe". Keep "if it hol
 
 For requested content updates, follow the repository's Git workflow above: commit completed work by default and push it unless it is newsletter work, which requires Rufus's approval before pushing. Include related assets and do not include unrelated existing changes.
 
+**Passing reactions are not notes.** When Rufus shares a link with a quick remark ("massive political news"), don't publish it as a "Rufus's note". Use it in the text or as our own commentary, with the reason: "We see this as massive political news: …". Keep the dated note for real experience or considered feedback, as above.
+
 **When NOT to update:**
 - Minor typos or formatting fixes (batch these)
 - Speculative changes without verification
@@ -170,6 +172,10 @@ newsletter_candidates:
 For a log-only item, add a small reference entry when selecting it for newsletter coverage, put the selection metadata there, and link it from the log. This keeps selection at item level when a day contains several entries. Log prose remains limited to 1–2 sentences per entry.
 
 During newsletter preparation, find candidates with `rg -n '^newsletter: (weekly|standalone)$' posts ref`, then read each item. After an item is actually emailed, add `newsletter_sent: YYYY-MM-DD` and, when available, `newsletter_url` to the canonical item; skip sent items by default in subsequent reviews. Selection and delivery are manual; no email automation is implied. The infrastructure changelog's `promote` flag remains a separate convention.
+
+### Laws, bills and treaties
+
+Follow [docs/law-pages.md](docs/law-pages.md): one-sentence bullets first, then a summary, then verbatim excerpts, with a long full text on its own page.
 
 ### Politicians and AI limits
 
