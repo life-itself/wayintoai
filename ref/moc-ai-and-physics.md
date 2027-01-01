@@ -43,6 +43,16 @@ AI went from helping with a formula in February 2026 to claiming, on New Year's 
 
 *Mostly from the labs and authors themselves. Not a complete list.*
 
+## "The greatest graduate student known to humankind"
+
+Brian Greene, a physicist at Columbia, says he gave ChatGPT a problem from a paper he and Janna Levin hadn't published yet. With a few prompts, and without being told the answer, it got there in half an hour. It had taken the two of them months.
+
+<video controls preload="metadata" poster="/assets/brian-greene-chatgpt-graduate-student.jpg" src="/assets/brian-greene-chatgpt-graduate-student.mp4"></video>
+
+*One-minute clip, [shared on X](https://x.com/RimonR23/status/2138656354072240613) on 31 December 2026.*
+
+It's as if you have "the greatest graduate student known to humankind, even an army of them, at your disposal", he says. "So what is it going to be like in five years?"
+
 ## Two claims about Einstein that seem to clash
 
 In October OpenAI said strong cosmic censorship holds near spinning black holes. In December it said the conjecture fails. Both can be true, because they are about different starting points. October's claim covers almost all starting conditions close to those of a spinning black hole. December's covers a different set of starting conditions, where no black hole forms at all.
