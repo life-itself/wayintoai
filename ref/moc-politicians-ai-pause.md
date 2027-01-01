@@ -2,7 +2,7 @@
 title: "Where politicians stand on limiting AI"
 description: "Which senior politicians around the world support or oppose limits on frontier AI, and what each one asks for."
 created: 2026-12-09
-updated: 2026-12-25
+updated: 2027-01-01
 tags: [moc, ai-pause, ai-policy, politics, us-politics, uk-politics, superintelligence, regulation]
 newsletter_sent: 2026-12-16
 newsletter_url: https://wayintoai.com/weekly/2026-w51
@@ -38,7 +38,7 @@ France, Germany, Spain, Poland, Canada, Australia, Singapore, Türkiye and South
 
 ## China
 
-Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. No Chinese statement we found names a specific limit. In September, China and the US agreed to open [a channel for AI incidents](https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says). See [[politicians-ai-world|the rest of the world]].
+Xi Jinping told the G20 in December 2026 that AI, including superintelligence, must stay a ["controllable" tool](https://www.news.cn/20261216/e8eab46a1a8a46128a44e815003da5b1/c.html) of humanity. His government went further two weeks later: a [[china-ai-law-draft|draft national AI law]] would make developers guard against extreme risks such as loss of control, and let the state interrupt AI systems in an emergency. It is not a pause, and not yet law. In September, China and the US agreed to open [a channel for AI incidents](https://aljazeera.com/news/2026/9/26/china-us-to-open-ai-communication-channel-after-summit-white-house-says). See [[politicians-ai-world|the rest of the world]].
 
 ## United States
 
