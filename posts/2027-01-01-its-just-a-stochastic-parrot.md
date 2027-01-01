@@ -20,7 +20,7 @@ Here is the claim, and where it fails. It has two parts: one about AI, and one a
 
 The first part fails because AI does more than echo. The second fails because danger comes from what AI can do, whether or not it understands any of it.
 
-Hasbun only makes the first part. He doesn't say AI is harmless. But the argument often ends up there.
+Hasbun only makes the first part. He doesn't say AI is harmless. But other people go on to the second part, and that's the one that matters for AI risk.
 
 > [!pullquote]
 > An echo only gives back what you shouted. In November an AI helped prove the Riemann Hypothesis, unsolved for 167 years. Who shouted that?
