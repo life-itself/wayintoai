@@ -14,9 +14,13 @@ It's a good image, and the thought behind it is very common: AI is a "stochastic
 
 ## The short answer
 
-1. **It does more than echo.** An echo can only return what you shouted. AI now produces things nobody has said before, including a proof of the Riemann Hypothesis.
-2. **Learning from patterns doesn't make you a parrot.** Children learn from patterns too, and then say things of their own.
-3. **For AI risk, what counts is what it can do.** If not understanding holds AI back, that will show up in what it can't do. So look there.
+Here is the claim, and where it fails. It has two parts: one about AI, and one about why that makes it safe.
+
+<picture><source media="(max-width: 600px)" srcset="/assets/stochastic-parrot-claim-tree-2027-01-phone.svg" /><img src="/assets/stochastic-parrot-claim-tree-2027-01.svg" alt="The stochastic parrot claim about AI, as a tree. The claim: AI is just a stochastic parrot, so it's no great danger. It fails. Part 1, about AI: it only repeats patterns and isn't really intelligent. That it learned patterns from our writing mostly holds; that it only gives back what we put in fails, because it helped prove the Riemann Hypothesis; whether it understands what it says is open. Part 2, about the risk: a parrot can't be much of a danger. That it can't go beyond us fails, because a chess engine understands nothing and still beats us; that it wants nothing, so it's no threat, fails, because AI agents already act as if they have goals." width="100%" /></picture>
+
+The first part fails because AI does more than echo. The second fails because danger comes from what AI can do, whether or not it understands any of it.
+
+Hasbun only makes the first part. He doesn't say AI is harmless. But the argument often ends up there.
 
 > [!pullquote]
 > An echo only gives back what you shouted. In November an AI helped prove the Riemann Hypothesis, unsolved for 167 years. Who shouted that?
@@ -34,23 +38,6 @@ There is a serious argument behind it. Words get their meaning from the world. Y
 They were also right to warn us about ourselves. We see a mind behind anything that talks fluently. So the fact that AI talks like a person is poor evidence that it thinks like one. On that, Hasbun has a point: answering back isn't proof of a mind.
 
 And they never said a parrot was harmless. The paper is called "On the Dangers of Stochastic Parrots". Their dangers were different from mine: bias, environmental cost, and people trusting fluent text with no meaning behind it. But the people who coined the phrase didn't think it meant there was nothing to worry about.
-
-## Four claims in one
-
-"It's just a stochastic parrot" sounds like one claim. When it's used to dismiss AI risk, I count four, and the last usually goes unsaid.
-
-| The claim | Does it hold? |
-|---|---|
-| **1. AI learned by predicting patterns in human text** | Mostly yes, though it is now also trained by trial and error on hard problems |
-| **2. So all it can do is echo them back** | No |
-| **3. So it isn't really intelligent, and doesn't understand** | Open. It depends what you mean by the words |
-| **4. So it's no great danger** | Doesn't follow, even if 3 is true |
-
-Here it is as a picture:
-
-![The parrot argument as a tree. At the top, the conclusion: so AI is no great danger. A broken line separates it from the reasons below, because danger depends on what AI can do, not on whether it understands. Of the three reasons, "AI learned patterns from human text" holds, "so all it can do is echo them back" is crossed out as false, and "so it doesn't really understand" is open.](/assets/stochastic-parrot-argument-tree-2027-01.svg)
-
-Hasbun's post stops at the third: it's not intelligence. He doesn't say AI is harmless. But the argument often ends up there, so I'll take the last three in turn.
 
 ## Does it only echo?
 

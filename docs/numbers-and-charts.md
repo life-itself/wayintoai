@@ -74,6 +74,10 @@ rejects HTML. Use the Markdown table there; it becomes the bar chart.
 - Dark mode: add a `prefers-color-scheme: dark` block (paper `#0e0e10`, ink
   `#e9e9e6`, accent `#93a6ff`, grey `#4a4a50`).
 
+### Claim trees
+
+To show an argument and where it fails, draw a claim tree left to right: the claim in a solid blue box, its parts in blue outline, the reasons in grey, each with a short reply. Verdict marks are the one exception to the single accent: red cross for fails, faded green tick for holds, grey question mark for open. `scripts/claim-tree/tree.py` draws it, with a stacked version for phones. Example: `assets/stochastic-parrot-claim-tree-2027-01.svg`.
+
 ### Sign every image we make
 
 Every chart, diagram or map we make carries a small Way Into AI mark: the logo tile, then `wayintoai.com` in grey. It credits the image when someone shares it on its own, and should stay discreet. Don't add it to other people's images (screenshots, vendor charts, photos).
