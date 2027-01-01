@@ -39,6 +39,7 @@ showEditLink: false
 <section class="wai__section">
 <h2>Recently selected</h2>
 <div class="wai__list">
+<a href="/ref/openai-cosmic-censorship-grand-riemann-31-dec"><span class="wai__date">31 Dec 2026</span><span class="wai__title">OpenAI's New Year's Eve maths drop: naked singularities, the grand Riemann hypothesis and a stronger Navier–Stokes</span><span class="wai__kind">understand</span></a>
 <a href="/ref/openai-birch-swinnerton-dyer-full-conjecture"><span class="wai__date">27 Dec 2026</span><span class="wai__title">OpenAI proves the full Birch and Swinnerton-Dyer conjecture, six days after the rank part</span><span class="wai__kind">understand</span></a>
 <a href="/ref/moc-ai-acceleration-evidence"><span class="wai__date">25 Dec 2026</span><span class="wai__title">What AI can do now doubles every 3–4 months: the evidence, in charts</span><span class="wai__kind">understand</span></a>
 <a href="/ref/metr-anthropic-alignment-assessment"><span class="wai__date">22 Dec 2026</span><span class="wai__title">METR spent ten weeks inside Anthropic and mostly couldn't tell if its AI agents are aligned</span><span class="wai__kind">understand</span></a>

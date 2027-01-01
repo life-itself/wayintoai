@@ -12,6 +12,8 @@ newsletter_url: https://wayintoai.com/weekly/2026-w53
 
 On 29 December 2026 an unnamed account put 18 million lines of computer-checkable proof on GitHub. It claims a large part of the Langlands program, often called a "grand unified theory" of mathematics. Early checks at MIT have found nothing wrong with the logic. Nobody has yet confirmed that the statements proved are the famous ones they are named after.
 
+**Update (31 Dec 2026):** OpenAI has released [its own proof of much the same core](/ref/openai-cosmic-censorship-grand-riemann-31-dec), with 39 papers explaining it. It is a separate release and doesn't mention this one.
+
 ![The anonymous repository on GitHub](https://screenshotit.app/https://github.com/constantterm/gln)
 
 ## Links

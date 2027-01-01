@@ -83,6 +83,18 @@ tags: [tag1, tag2, tag3]
   - Website: `![Tool](https://screenshotit.app/https://dmux.ai/)`
   - Article: `![Article](https://screenshotit.app/https://anthropic.com/news/article)`
 
+**Papers: show the first page.** For a paper, a crop of page 1 (title, byline, abstract) usually looks better than a screenshot of the repo. Optional, not a rule. `pdftoppm -f 1 -l 1 -r 150 -x 100 -y 100 -W 1075 -H 755 -png paper.pdf out`, then save to `assets/<slug>-paper.png`.
+
+**Releases with several results: open with "How big is each result?"** A table near the top with the result, what it says in plain words, and how big it is if it holds. Say whose ranking it is. It gives readers the point in seconds and doubles as raw material for a tweet. Example: `ref/openai-cosmic-censorship-grand-riemann-31-dec.md`.
+
+**Writing a summary or tweet of a big result** (pattern from a post Rufus liked, 1 Jan 2027):
+1. Open with the strongest consequence and a human detail (Hawking bet against this, twice), not the paper's title.
+2. Explain the one idea needed in two short sentences: what a singularity is, what the old rule said.
+3. Say what changed, then the strangest implication (same start, many futures).
+4. End with "also in this release": one plain line per other result.
+
+Borrow the shape, not the sirens or "broke Einstein's universe". Keep "if it holds" wherever nobody outside has checked.
+
 ### 3. Updating Existing Entries
 
 **When to add updates:**

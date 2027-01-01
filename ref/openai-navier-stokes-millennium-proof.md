@@ -11,6 +11,8 @@ tags: [ai, mathematics, navier-stokes, millennium-prize-problem, fluid-dynamics,
 
 ![OpenAI: performance of GPT-6 Astra vs the new internal model on a curated set of open math problems — the new model, training only since Aug 28, is already roughly 2–3× Astra's pass rate](/assets/openai-new-model-since-aug-28-2026-09-10.jpg)
 
+**Update (31 Dec 2026):** this proof needed an outside force. OpenAI has now released [a stronger one without it](/ref/openai-cosmic-censorship-grand-riemann-31-dec), six weeks after Buckmaster and Alpöge claimed the same.
+
 **Source:** [openai.com/index/navier-stokes-solution](https://openai.com/index/navier-stokes-solution/) — Sep 8, 2026
 
 ---
