@@ -1,8 +1,9 @@
 ---
 title: "In 2026, AI solved half of the biggest problems in all of maths. It's the canary."
 description: "Of the 100 biggest unsolved problems in maths on 1 January 2026, 53 had a claimed solution by 31 December, 52 of them with AI. Almost nobody saw it coming."
-date: 2027-01-02
-publish: false
+date: 2027-01-01
+featured: true
+newsletter: weekly
 image: /assets/maths-top-100-preview-2026-12-31.png
 authors: [rufus-pollock]
 ---
@@ -11,15 +12,9 @@ Take the 100 biggest unsolved problems in maths on 1 January 2026. By 31 Decembe
 
 ![100 boxes, one per maths problem, sized by how many papers were written about it. 53 are solved: 52 orange, with AI, including the largest, the Riemann hypothesis, and one black, by people alone. 47 are still open, including P versus NP, Goldbach and Hodge](/assets/maths-top-100-by-size-2026-12-31.svg)
 
-*"Biggest" means most written about: how many papers name the problem in [zbMATH](https://zbmath.org/), the main index of maths research. The count is by [Damon Binder](https://defensesindepth.bio/mathocalypse-tracker/), who tracks which ones fall. [See all 100, with the proofs](/ref/maths-top-100).*
+*"Biggest" means most written about: how many papers name the problem in [zbMATH](https://zbmath.org/), the main index of maths research. The count is by [Damon Binder](https://defensesindepth.bio/mathocalypse-tracker/), who tracks which ones fall; we added one his list doesn't have yet. [See all 100, with the proofs](/ref/maths-top-100).*
 
 They aren't all the same size. About 2,500 papers name the Riemann hypothesis; the smallest here have under a hundred. But AI didn't just pick off the small ones. It took seven of the ten biggest.
-
-Max Nadeau [put it well](https://x.com/MaxNadeau_/status/2138788874713522576) on New Year's Eve, before the last two were counted:
-
-> Of the 100 most-studied open problems as of Jan 1, *51* were resolved in 2026. It's poetic that we crossed the halfway mark on the last day of the year.
->
-> The average resolved problem had been open for 61 years. Humbling.
 
 ## It happened in four months
 
