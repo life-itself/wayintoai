@@ -16,7 +16,7 @@ On 1 January 2026 these were the 100 open problems mathematicians wrote about mo
 
 Take the top 100 at the start of each year and count how many fell that year. From 1976 to 2025 the total was 53, and never more than four in a year. In 2026 alone it was 53.
 
-![Blocks showing top-100 problems solved each year from 1976. Most years have none to four. 2026 has a column of 53, of which 52 are orange, solved with AI](/assets/maths-top-100-by-year-2026-12-31.svg)
+![Blocks showing top-100 problems solved each year from 1976. Most years have none to four. 2026 has a column of 53, of which 52 are orange, solved with AI](/assets/maths-top-100-by-year-2026-12-31b.svg)
 
 ## How it's counted
 
