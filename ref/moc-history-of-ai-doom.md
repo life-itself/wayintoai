@@ -12,7 +12,7 @@ newsletter_url: https://wayintoai.com/weekly/2026-w53
 
 ## Timeline
 
-<picture><source media="(max-width: 640px)" srcset="/assets/machines-taking-over-timeline-tall-2026-12.png"><img src="/assets/machines-taking-over-timeline-wide-2027-01.png" alt="Timeline, 1863 to 2023, with the long gaps shortened: Samuel Butler, Erewhon, Karel Čapek, Alan Turing, Norbert Wiener, I. J. Good, Vernor Vinge, Steve Omohundro, Nick Bostrom, and the 2023 statement on extinction risk" width="2000" height="1125" style="width:100%;height:auto"></picture>
+<picture><source media="(max-width: 640px)" srcset="/assets/machines-taking-over-timeline-tall-2027-01.png"><img src="/assets/machines-taking-over-timeline-wide-2027-01.png" alt="Timeline, 1863 to 2023, with the long gaps shortened: Samuel Butler, Erewhon, Karel Čapek, Alan Turing, Norbert Wiener, I. J. Good, Vernor Vinge, Steve Omohundro, Nick Bostrom, and the 2023 statement on extinction risk" width="2000" height="1125" style="width:100%;height:auto"></picture>
 
 | Year | Who | What they said |
 |---|---|---|
@@ -35,9 +35,9 @@ newsletter_url: https://wayintoai.com/weekly/2026-w53
 
 ### Top-down version
 
-The same ten, with the years drawn to scale. Copy and share either one.
+The same ten, in a shape that reads well on a phone. Copy and share either one.
 
-![Top-down timeline drawn to scale, 1863 to 2023, with the same ten entries](/assets/machines-taking-over-timeline-tall-2026-12.png)
+![Top-down timeline, 1863 to 2023, with the long gaps shortened and the same ten entries](/assets/machines-taking-over-timeline-tall-2027-01.png)
 
 ## The ideas, and where they come from
 
