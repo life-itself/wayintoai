@@ -12,15 +12,28 @@ On 1 January 2026 these were the 100 open problems mathematicians wrote about mo
 
 *Thick outline: a Millennium Prize problem. Riemann (1), Birch and Swinnerton-Dyer (5) and Navier–Stokes (16) have claimed solutions; P versus NP (3) and Hodge (13) are open.*
 
+## Sized by how much was written about them
+
+The problems aren't equal. About 2,500 papers name the Riemann hypothesis; the smallest here have under a hundred. The 53 that were solved account for 58% of all the papers.
+
+![100 boxes, one per problem, sized by number of papers. The solved ones, in orange, include Riemann, cosmic censorship, Jacobian, abc and unique games](/assets/maths-top-100-by-size-2026-12-31.svg)
+
+## The speed-up during 2026
+
+![Running total of top-100 maths problems solved during 2026. None until late May, 3 by the end of August, 7 by the end of September, 29 by the end of October and 53 by 31 December. A dashed line shows the usual pace of one a year](/assets/maths-top-100-during-2026.svg)
+
+*Dated by when a proof was made public. Labs release results in batches, so the big steps are release days.*
+
 ## As many in one year as in the 50 before it
 
 Take the top 100 at the start of each year and count how many fell that year. From 1976 to 2025 the total was 53, and never more than four in a year. In 2026 alone it was 53.
 
-![Blocks showing top-100 problems solved each year from 1976. Most years have none to four. 2026 has a column of 53, of which 52 are orange, solved with AI](/assets/maths-top-100-by-year-2026-12-31b.svg)
+![Blocks showing top-100 problems solved each year from 1976. Most years have none to four. 2026 has a column of 53, of which 52 are orange, solved with AI](/assets/maths-top-100-by-year-2026-12-31c.svg)
 
 ## How it's counted
 
-- **The list** comes from Damon Binder's [Mathocalypse tracker](https://defensesindepth.bio/mathocalypse-tracker/), and the earlier years from his [essay](https://defensesindepth.bio/quantifying-the-mathocalypse/). He ranks problems by how many papers name them, with recent papers counting more. That measures attention, not difficulty. The 2026 list has four problems the earlier lists lack, so the comparison is close, not exact.
+- **The list** ranks problems by how many papers from 1996 to 2025 name them in the title or abstract, with recent papers counting more. The papers come from [zbMATH](https://zbmath.org/), the main index of maths research. Damon Binder, a physicist by training, did the counting for his [Mathocalypse tracker](https://defensesindepth.bio/mathocalypse-tracker/); the earlier years are from his [essay](https://defensesindepth.bio/quantifying-the-mathocalypse/). It measures attention, not difficulty. The 2026 list has four problems the earlier lists lack, so the comparison is close, not exact.
+- **Our check:** we reran ten of his counts in zbMATH. Our looser searches gave the same or higher numbers, as you'd expect: 382 papers against his 377 for unique games, 487 against 466 for cosmic censorship.
 - **Solved** means a proof or disproof is public and nobody has credibly disputed it. 45 of the 53 have a proof checked by computer in Lean as well as a written one. For three of them, the last step is a standard theorem not itself checked in Lean. Eight have only a written proof. Few have been through a journal.
 - **With AI** means any use of AI in the solution. The tracker separates "AI" from "human + AI". We don't. Even on its stricter split, only three of the 52 are credited purely to people working with AI.
 - **One we added:** Hadwiger–Nelson (85), in OpenAI's 31 December release but not in its release notes. The tracker said 52 when we read it on 1 January 2027.

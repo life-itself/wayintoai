@@ -2,9 +2,15 @@
 
 Major discoveries and milestones where AI systems have contributed to — or independently produced — mathematical proofs, conjecture disproofs, and original research. For OpenAI's releases alone, with a timeline, see [[moc-openai-mathematics]].
 
-![Ten by ten grid of the 100 most-studied open maths problems. 53 were solved in 2026: 52 orange, solved with AI, and one black, solved by people alone](/assets/maths-top-100-solved-2026-12-31.svg)
+![100 boxes, one per maths problem, sized by how many papers were written about it. 53 are solved, 52 of them with AI, including Riemann, cosmic censorship, Jacobian, abc and unique games](/assets/maths-top-100-by-size-2026-12-31.svg)
 
-*The 100 open problems mathematicians wrote about most, as of 1 January 2026. Thick outline: a Millennium Prize problem. Data from [Damon Binder's tracker](https://defensesindepth.bio/mathocalypse-tracker/), plus one we added. Not every proof has been checked by outsiders. [See all 100, with links to the proofs](/ref/maths-top-100).*
+*The 100 open problems most written about at the start of 2026. Paper counts from zbMATH, by [Damon Binder](https://defensesindepth.bio/mathocalypse-tracker/). Not every proof has been checked by outsiders. [See all 100, with links to the proofs](/ref/maths-top-100).*
+
+## 2026, month by month
+
+![Running total of top-100 maths problems solved during 2026. None until late May, 3 by the end of August, 7 by the end of September, 29 by the end of October and 53 by 31 December. A dashed line shows the usual pace of one a year](/assets/maths-top-100-during-2026.svg)
+
+*Dated by when a proof was made public. By the end of August it was 3. By the end of December it was 53. People had averaged about one a year since 1976.*
 
 ## 2025–2026: The acceleration
 

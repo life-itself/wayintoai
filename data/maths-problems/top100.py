@@ -5,12 +5,12 @@ HERE = pathlib.Path(__file__).parent; BASE = 'https://defensesindepth.bio/'
 get = lambda p: urllib.request.urlopen(urllib.request.Request(BASE + p, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60).read().decode()
 def first_json(text, start, bracket): return json.JSONDecoder().raw_decode(text[text.index(bracket, text.index(start)):])[0]
 P = first_json(get('mathocalypse-tracker/data.js'), 'PROBLEMS', '[')
-fields = ['rank', 'problem', 'field', 'posed', 'solved', 'result', 'with_ai', 'who_or_what', 'proof', 'written_proof', 'lean_proof', 'source']
+fields = ['rank', 'problem', 'field', 'posed', 'papers', 'solved', 'result', 'with_ai', 'who_or_what', 'proof', 'written_proof', 'lean_proof', 'source']
 # Our rule: any AI in the solution counts as AI. The tracker splits "AI" from "people with AI"; we don't.
 rows = []
 for p in P:
     done = bool(p.get('date')) and p.get('level') != 'announced'
-    rows.append(dict(rank=p['rank'], problem=p['name'], field=p['field'], posed=p['posed'], solved=p['date'] if done else '', result=p['kind'].replace('other', 'resolved') if done else '',
+    rows.append(dict(rank=p['rank'], problem=p['name'], field=p['field'], posed=p['posed'], papers=p['papers'], solved=p['date'] if done else '', result=p['kind'].replace('other', 'resolved') if done else '',
         with_ai='' if not done else 'no' if p['by'] == 'people' else 'yes', who_or_what=(p.get('who') or '') if done else '',
         proof={'both': 'written and Lean', 'written': 'written only', 'formal': 'Lean only'}[p['level']] if done else '',
         written_proof=p.get('written', '') if done else '', lean_proof=p.get('formal', '') if done else '', source=p.get('source', '') if done else ''))

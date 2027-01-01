@@ -5,9 +5,9 @@ publish: false
 
 ## Top 100 (current)
 
-Behind [the top-100 page](/ref/maths-top-100) and its two graphics.
+Behind [the top-100 page](/ref/maths-top-100) and its graphics.
 
-- `top-100.csv`: the 100 most-studied open problems on 1 January 2026: when each was posed, when and how it was solved, whether AI was used, and links to the proofs.
+- `top-100.csv`: the 100 most-studied open problems on 1 January 2026: when each was posed, how many papers name it, when and how it was solved, whether AI was used, and links to the proofs.
 - `our-additions.csv`: solutions we found that the tracker lacks. An entry is ignored once the tracker has it.
 - `solved-by-year.csv`: how many of each year's top 100 were solved that year, 1975 to 2026.
 - To update: `python3 top100.py`, then `python3 top100_chart.py` (change `STAMP` and the image links, because images are cached).

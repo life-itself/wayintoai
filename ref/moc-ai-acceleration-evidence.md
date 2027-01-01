@@ -25,8 +25,8 @@ It still gets only half of them right. The 40 hours is a rough figure from newer
 
 ### As many top maths problems fell in 2026 as in the 50 years before
 
-![Ten by ten grid of the 100 most-studied open maths problems. 53 were solved in 2026: 52 orange, solved with AI, and one black, solved by people alone](/assets/maths-top-100-solved-2026-12-31.svg)
-*The 100 open problems mathematicians wrote about most, as of 1 January 2026. Data from [Damon Binder](https://defensesindepth.bio/mathocalypse-tracker/), plus one we added. [All 100, with proofs](/ref/maths-top-100).*
+![Running total of top-100 maths problems solved during 2026. None until late May, 3 by the end of August, 7 by the end of September, 29 by the end of October and 53 by 31 December. A dashed line shows the usual pace of one a year](/assets/maths-top-100-during-2026.svg)
+*Running total of the 100 most-studied open problems, dated by when a proof was made public. Data from [Damon Binder](https://defensesindepth.bio/mathocalypse-tracker/), plus one we added. [All 100, with proofs](/ref/maths-top-100).*
 
 From 1976 to 2025, 53 problems were solved from the top 100 of their year. In 2026 alone it was 53, and AI was used in 52. Three were Millennium Prize problems; people had solved one in the 26 years before. [Maths and other fields](#2-is-it-passing-human-experts)
 
