@@ -60,11 +60,7 @@ Nor is maths finished. 47 of the 100 are still unsolved, P versus NP among them.
 
 Maths went first because you can check a proof by machine, so an AI can try and fail as often as it likes with nobody in the loop ([I wrote about that in October](/posts/2026-10-09-maths-goes-industrial)). Most work isn't like that, and that will slow things down.
 
-But look at what has already started. In physics, AI went from [helping with a formula in February](/ref/moc-ai-and-physics) to claiming in December that a famous conjecture about Einstein's equations is false. Here is the physicist Brian Greene on giving ChatGPT a problem that had taken him and a colleague months. It took half an hour.
-
-<video controls preload="metadata" poster="/assets/brian-greene-chatgpt-graduate-student.jpg" src="/assets/brian-greene-chatgpt-graduate-student.mp4"></video>
-
-*One-minute clip, [shared on X](https://x.com/RimonR23/status/2138656354072240613) on 31 December 2026.*
+But look at what has already started. In physics, AI went from helping with a formula in February to claiming in December that a famous conjecture about Einstein's equations is false. More in the [physics guide](/ref/moc-ai-and-physics).
 
 [History is starting too](/posts/2026-12-19-after-maths-the-humanities).
 

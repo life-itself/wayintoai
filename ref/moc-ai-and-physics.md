@@ -49,7 +49,7 @@ Brian Greene, a physicist at Columbia, says he gave ChatGPT a problem from a pap
 
 <video controls preload="metadata" poster="/assets/brian-greene-chatgpt-graduate-student.jpg" src="/assets/brian-greene-chatgpt-graduate-student.mp4"></video>
 
-*One-minute clip, [shared on X](https://x.com/RimonR23/status/2138656354072240613) on 31 December 2026.*
+*From [StarTalk with Neil deGrasse Tyson](https://startalkmedia.com/show/exploring-hidden-dimensions-with-brian-greene/), 31 March 2026, so this is the ChatGPT of last spring. Clip [via X](https://x.com/RimonR23/status/2138656354072240613).*
 
 It's as if you have "the greatest graduate student known to humankind, even an army of them, at your disposal", he says. "So what is it going to be like in five years?"
 
