@@ -1,0 +1,2 @@
+problem,solved,result,with_ai,who_or_what,proof,written_proof,lean_proof,source,note
+Hadwiger-Nelson problem,2026-12-31,resolved,yes,OpenAI (unnamed internal model): the plane needs exactly seven colours,written and Lean,https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf,https://github.com/openai/math/blob/main/lean/docs/158.md,https://github.com/openai/math/blob/main/CONTENTS.md#family-158,"Added to OpenAI's repository on 31 Dec 2026 without a mention in its release notes; paper dated 9 Dec"

@@ -23,12 +23,12 @@ newsletter_url: https://wayintoai.com/weekly/2026-w53
 
 It still gets only half of them right. The 40 hours is a rough figure from newer, harder tests, so it isn't on this chart. [How the measure works](#1-how-fast-are-its-abilities-growing)
 
-### Humans cracked about 4 famous maths problems a year. In 2026 it was 23
+### As many top maths problems fell in 2026 as in the 50 years before
 
-![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer. Thick rings mark Millennium Prize problems: one in 2000 to 2025, three in 2026](/assets/maths-problems-solved-2000-2026-millennium.svg)
-*One square is one problem. Thick ring: a Millennium Prize problem. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026).*
+![Ten by ten grid of the 100 most-studied open maths problems. 53 were solved in 2026: 52 orange, solved with AI, and one black, solved by people alone](/assets/maths-top-100-solved-2026-12-31.svg)
+*The 100 open problems mathematicians wrote about most, as of 1 January 2026. Data from [Damon Binder](https://defensesindepth.bio/mathocalypse-tracker/), plus one we added. [All 100, with proofs](/ref/maths-top-100).*
 
-AI was used in 22 of them. Three were Millennium Prize problems; people had solved one in the 26 years before. The Riemann hypothesis stood for 167 years; one mathematician and Claude took six weeks. [Maths and other fields](#2-is-it-passing-human-experts)
+From 1976 to 2025, 53 problems were solved from the top 100 of their year. In 2026 alone it was 53, and AI was used in 52. Three were Millennium Prize problems; people had solved one in the 26 years before. [Maths and other fields](#2-is-it-passing-human-experts)
 
 ### AI is now building AI
 
@@ -120,7 +120,7 @@ For single tests and release dates, see [[moc-frontier-model-releases]].
 
 An index can hide the moment AI overtakes people in a field. Maths is the clearest case.
 
-From 2000 to 2025, people solved about four famous problems a year ([chart](#humans-cracked-about-4-famous-maths-problems-a-year-in-2026-it-was-23)). In 2026 the count was 23, and AI was used in 22 of them. Three are Millennium Prize problems: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer.
+From 1976 to 2025, people solved about one a year of the 100 most-studied open problems ([chart](#as-many-top-maths-problems-fell-in-2026-as-in-the-50-years-before)). In 2026 the count was 53, and AI was used in 52 of them. Three are Millennium Prize problems: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer.
 
 **Read it with care.** Wikipedia's editors decide what is famous, and may add AI results faster than others. Outsiders have checked some of these proofs, including Riemann, but not all.
 

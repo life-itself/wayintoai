@@ -1,0 +1,53 @@
+year,solved,with_ai,problems
+1975,1,0,Blattner conjecture
+1976,2,0,Four color theorem; Serre problem on projective modules
+1977,1,0,Singular cardinals hypothesis
+1978,1,0,Smith conjecture
+1979,0,0,
+1980,2,0,Van der Waerden conjecture (permanents); Normal Moore space conjecture
+1981,1,0,Littlewood conjecture (L1 norm)
+1982,1,0,Segal conjecture
+1983,3,0,Classification of finite simple groups; Mordell conjecture; Gauss class number problem
+1984,4,0,Bieberbach conjecture; Mertens conjecture; Iwasawa main conjecture; Yamabe problem
+1985,2,0,Ehrenfeucht conjecture; Brauer-Thrall conjectures
+1986,1,0,Schottky problem
+1987,0,0,
+1988,0,0,
+1989,2,0,Projective plane of order 10; Restricted Burnside problem
+1990,0,0,
+1991,2,0,Frobenius conjecture (solutions of x^n = 1); Dulac problem
+1992,1,0,Keller conjecture (cube tilings)
+1993,1,0,Borsuk conjecture
+1994,1,0,Fermat's last theorem
+1995,0,0,
+1996,0,0,
+1997,0,0,
+1998,3,0,Gromov-Lawson-Rosenberg conjecture; Kepler conjecture; Isomorphism problem for integral group rings
+1999,1,0,Taniyama-Shimura conjecture
+2000,1,0,Macdonald conjectures
+2001,1,0,Kato square root problem
+2002,2,0,Strong perfect graph conjecture; Catalan conjecture
+2003,3,0,Poincaré conjecture; Geometrization conjecture; Property P conjecture
+2004,0,0,
+2005,0,0,
+2006,0,0,
+2007,0,0,
+2008,4,0,Serre modularity conjecture; Fundamental lemma; Bloch-Kato conjecture (norm residue); Quillen-Lichtenbaum conjecture
+2009,0,0,
+2010,0,0,
+2011,0,0,
+2012,1,0,AGT conjecture
+2013,3,0,Lusztig conjecture; Kadison-Singer problem; Ternary Goldbach conjecture
+2014,0,0,
+2015,0,0,
+2016,2,0,Stanley depth conjecture; Direct summand conjecture
+2017,1,0,Zassenhaus conjecture
+2018,0,0,
+2019,1,0,Thompson conjecture
+2020,2,0,Connes embedding problem; Brumer-Stark conjecture
+2021,1,0,André-Oort conjecture
+2022,0,0,
+2023,1,0,McKay conjecture
+2024,1,0,Slicing conjecture
+2025,0,0,
+2026,53,52,see top-100.csv

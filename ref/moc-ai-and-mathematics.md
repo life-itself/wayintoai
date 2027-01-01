@@ -2,9 +2,9 @@
 
 Major discoveries and milestones where AI systems have contributed to — or independently produced — mathematical proofs, conjecture disproofs, and original research. For OpenAI's releases alone, with a timeline, see [[moc-openai-mathematics]].
 
-![Chart with one square per famous maths problem solved, 2000 to 2026. Grey squares, solved by people, run at 1 to 7 a year until 2025. In 2026 there are 23, and 22 are orange, solved with AI: among them the Jacobian conjecture, Navier–Stokes, the Riemann hypothesis, Poincaré in 4D, abc, and Birch and Swinnerton-Dyer. Thick rings mark Millennium Prize problems: one in 2000 to 2025, three in 2026](/assets/maths-problems-solved-2000-2026-millennium.svg)
+![Ten by ten grid of the 100 most-studied open maths problems. 53 were solved in 2026: 52 orange, solved with AI, and one black, solved by people alone](/assets/maths-top-100-solved-2026-12-31.svg)
 
-*One square is one problem. Grey: solved by people. Orange: solved with AI. Thick ring: a Millennium Prize problem. Our count from [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics), CC BY-SA, plus three it covers elsewhere (25 Dec 2026). Not every 2026 proof has been checked by outsiders.*
+*The 100 open problems mathematicians wrote about most, as of 1 January 2026. Thick outline: a Millennium Prize problem. Data from [Damon Binder's tracker](https://defensesindepth.bio/mathocalypse-tracker/), plus one we added. Not every proof has been checked by outsiders. [See all 100, with links to the proofs](/ref/maths-top-100).*
 
 ## 2025–2026: The acceleration
 

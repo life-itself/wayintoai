@@ -19,9 +19,11 @@ https://wayintoai.com/ref/moc-ai-acceleration-evidence
 
 **2.** Media: maths chart (screenshot)
 
-Humans used to crack about 4 famous maths problems a year.
+Take the 100 most-studied open maths problems.
 
-2026: 23. AI was in on 22 of them.
+1976 to 2025: 53 solved, in 50 years.
+
+2026: 53, in one. AI was in on 52 of them.
 
 The Riemann hypothesis stood for 167 years. One mathematician and Claude took six weeks.
 
@@ -61,9 +63,9 @@ Prove me wrong: https://wayintoai.com/ref/moc-ai-acceleration-evidence
 
 **A.** Media: maths chart
 
-2025: humans solve 4 famous maths problems.
+50 years to 2025: 53 of the top maths problems solved.
 
-2026: AI helps solve 22.
+2026 alone: 53, and AI was in on 52.
 
 Still think #AI is hype?
 
@@ -87,7 +89,7 @@ Receipts: https://wayintoai.com/ref/moc-ai-acceleration-evidence
 | Tweet | File |
 |---|---|
 | 1 | [Answers tree](https://wayintoai.com/assets/ai-advance-answers-tree-2026-12.svg) |
-| 2 | [Maths chart](https://wayintoai.com/assets/maths-problems-solved-2000-2026-millennium.svg) |
+| 2 | [Maths chart](https://wayintoai.com/assets/maths-top-100-solved-2026-12-31.svg) |
 | 3 | [Task length chart](https://wayintoai.com/assets/ai-task-length-metr-2026-12.svg) |
 | 4 | [Pelican, start of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-4-5.mp4) (15 seconds) and [end of 2026](https://wayintoai.com/assets/pelican-bicycle-opus-5-6.mp4) (112 seconds, sound). Or quote [the original post](https://x.com/alexalbert__/status/2135100921264971953), which is sharper |
 | 5 | [Anthropic chart](https://wayintoai.com/assets/anthropic-rsi-pace-fig1-aeci-frontier.png) |

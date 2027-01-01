@@ -108,7 +108,7 @@ Look at what those brakes were: a regulator that has to approve it, an insurer t
 
 And on the question that matters here, Hinton was too slow. He used to think that AI smarter than people was ["30 to 50 years or even longer away"](https://en.wikipedia.org/wiki/Geoffrey_Hinton). He changed his mind because it came on so much faster than he expected. So his warning today comes from finding out that he'd been *too relaxed*. The people who quote radiologists at him never mention that one.
 
-Even the people sounding the alarm didn't see it all coming. [AI 2027](/ref/ai-2027-scorecard-2026) was the most famous alarming forecast of 2025. Its technical predictions have mostly held up. But it said nothing about AI solving the great open problems of mathematics. This year, by our count, AI [helped to solve 22 of them](/ref/moc-ai-acceleration-evidence), including the Riemann hypothesis, which had stood for 167 years. (Not all the proofs have been checked by outsiders yet. [Riemann's has](/ref/riemann-hypothesis-proved).)
+Even the people sounding the alarm didn't see it all coming. [AI 2027](/ref/ai-2027-scorecard-2026) was the most famous alarming forecast of 2025. Its technical predictions have mostly held up. But it said nothing about AI solving the great open problems of mathematics. This year, by our count, AI [helped to solve 52 of the 100 most-studied](/ref/maths-top-100), including the Riemann hypothesis, which had stood for 167 years. (Not all the proofs have been checked by outsiders yet. [Riemann's has](/ref/riemann-hypothesis-proved).)
 
 So yes, the experts keep getting AI wrong. Now ask which way.
 
