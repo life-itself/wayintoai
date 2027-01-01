@@ -45,6 +45,10 @@ And they never said a parrot was harmless. The paper is called "On the Dangers o
 | **3. So it isn't really intelligent, and doesn't understand** | Open. It depends what you mean by the words |
 | **4. So it's no great danger** | Doesn't follow, even if 3 is true |
 
+Here it is as a picture:
+
+![The parrot argument as a tree. At the top, the conclusion: so AI is no great danger. A broken line separates it from the reasons below, because danger depends on what AI can do, not on whether it understands. Of the three reasons, "AI learned patterns from human text" holds, "so all it can do is echo them back" is crossed out as false, and "so it doesn't really understand" is open.](/assets/stochastic-parrot-argument-tree-2027-01.svg)
+
 Hasbun's post stops at the third: it's not intelligence. He doesn't say AI is harmless. But the argument often ends up there, so I'll take the last three in turn.
 
 ## Does it only echo?
